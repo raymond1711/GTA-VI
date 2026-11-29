@@ -74,7 +74,10 @@
  const tabIcon=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${tabIcons[id]}</svg>`;
  const morePages=[['start','Start'],['intro','Introductie'],['challenges','Uitdagingen'],['trophies','Trofeeën'],['progress','Voortgang'],['journal','Fotodagboek']];
  nav.innerHTML=[['explore','Verkennen'],['collectibles','Collecties'],['activities','Activiteiten'],['area-guide','Gebieden']].map(([id,name])=>`<button type="button" data-page="${id}">${tabIcon(id)}<span>${name}</span></button>`).join('')+`<button type="button" id="nav-more" aria-haspopup="dialog" aria-expanded="false">${tabIcon('more')}<span>Meer</span></button>`;
- const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML='<h2>Meer</h2><div class="more-grid">'+morePages.map(([id,name])=>`<button type="button" data-page="${id}">${name}</button>`).join('')+'<button type="button" data-more-action="help">Info &amp; instellingen</button><button type="button" data-more-action="update">Controleer op updates</button><button type="button" data-more-action="backup">Back-upbeheer</button></div><button type="button" class="quiet" data-more-close>Sluiten</button>';document.body.append(more);
+ const moreIcons={start:'<path d="m3 10 9-7 9 7v11H3zM9 21v-8h6v8"/>',intro:'<path d="M4 4h7v16H4zM13 4h7v16h-7z"/>',challenges:'<path d="m13 2-9 12h7l-1 8 10-12h-8z"/>',trophies:'<path d="M7 3h10v8a5 5 0 0 1-10 0zM7 5H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4M12 16v5m-5 0h10"/>',progress:'<path d="M4 20V12m5 8V8m5 12V4m5 16V2"/>',journal:'<rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12" r="4"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>',update:'<path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/>',backup:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>'};
+ const moreIcon=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${moreIcons[id]}</svg>`;
+ const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML=`<div class="more-handle" aria-hidden="true"></div><header class="more-heading"><div><small>LEONIDA EXPLORER</small><h2>Meer</h2></div><button type="button" data-more-close aria-label="Sluiten">×</button></header><p class="more-section-title">Onderdelen</p><div class="more-grid">${morePages.map(([id,name])=>`<button type="button" data-page="${id}">${moreIcon(id)}<span>${name}</span></button>`).join('')}</div><p class="more-section-title">Beheer</p><div class="more-actions">${[['help','Info & instellingen'],['update','Controleer op updates'],['backup','Back-upbeheer']].map(([id,name])=>`<button type="button" data-more-action="${id}">${moreIcon(id)}<span>${name}</span><b aria-hidden="true">›</b></button>`).join('')}</div>`;document.body.append(more);
+ more.addEventListener('click',e=>{if(e.target===more){const r=more.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)more.close();}});
  const moreButton=nav.querySelector('#nav-more');moreButton.onclick=()=>{more.showModal();moreButton.setAttribute('aria-expanded','true')};more.addEventListener('close',()=>moreButton.setAttribute('aria-expanded','false'));
  more.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-more-close'))more.close();if(b.dataset.moreAction){more.close();if(b.dataset.moreAction==='help')document.querySelector('#help').click();else{footer.scrollIntoView({block:'start'});if(b.dataset.moreAction==='update')document.querySelector('#check-update').click();}}});
  const activeTitle=document.createElement('span');activeTitle.className='active-page-title';document.querySelector('.top').append(activeTitle);
@@ -756,12 +759,12 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.20',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.21',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
  const atlasFrames={kalaga:[75,0,300,285],port:[0,120,235,235],ambrosia:[165,140,270,250],city:[185,245,255,245],grass:[75,345,285,250],keys:[40,485,345,195]};
- const atlasPositions={kalaga:[130,128],port:[36,221],ambrosia:[186,237],city:[290,334],grass:[142,497],keys:[117,595]};
+ const atlasPositions={kalaga:[130,128],port:[36,221],ambrosia:[186,260],city:[290,334],grass:[142,497],keys:[117,595]};
  const atlasRoots=[explore.querySelector('.map-wrap'),collectibles.querySelector('#collect-map .map-wrap'),activityMap,guideMap].map(map=>map.querySelector('svg.leonida-map'));
  const atlasOriginal=new Map(atlasRoots.map(svg=>[svg,[...svg.querySelectorAll('.map-region-labels [data-area]')].map(label=>[label,label.querySelector('.region-name').getAttribute('transform')]) ]));
  function setAtlasRoot(){
@@ -937,7 +940,13 @@
   const frame=guideRegionFrames[region.id];
   const regionArt=frame?guideMap.querySelector(`.map-region[aria-hidden="true"][data-area="${region.id}"]`)?.innerHTML.replaceAll('url(#guide-map-city-blocks)','url(#guide-layer-grid)'):'';
   const water=region.id==='keys'||region.id==='port'?'#397988':'#346d79';
-  return `<svg class="guide-district-map guide-layer-map" style="--area-color:${region.color}" viewBox="0 0 500 430" role="group" aria-label="${esc(region.name)}">
+  const width=cols===3?116:152;
+  const anchors=nodes.map((node,index)=>{const p=geo&&geoPoint(node);return p?[(p[0]-geo[0])*500/geo[2],(p[1]-geo[1])*430/geo[3]]:(guideMarkerPosition(region,nodes,index,cameraTrail.length)||[250,215]);});
+  const positions=core.layoutMapLabels(anchors,width);
+  const overflow=!positions;
+  const placed=positions||anchors.map((_,i)=>[(i%3+.5)*500/3,469+Math.floor(i/3)*62]);
+  const mapHeight=overflow?430+Math.ceil(nodes.length/3)*62:430;
+  return `<svg class="guide-district-map guide-layer-map" style="--area-color:${region.color}" viewBox="0 0 500 ${mapHeight}" role="group" aria-label="${esc(region.name)}">
    <defs><pattern id="guide-layer-grid" width="10" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
     <path d="M0 0H10M0 0V12" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
    </pattern></defs>
@@ -947,12 +956,10 @@
     regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
     ${!atlasReady&&art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#ffe4bf" stroke-width="2.4" opacity=".8"/>`:''}
    </g>
+   ${anchors.map(([ax,ay],i)=>{const [x,y]=placed[i];return geo&&geoPoint(nodes[i])&&Math.hypot(x-ax,y-ay)>12?`<g class="guide-label-leader" aria-hidden="true"><path d="M${ax} ${ay}L${x} ${y}"/><circle cx="${ax}" cy="${ay}" r="3"/></g>`:'';}).join('')}
    ${nodes.map((node,index)=>{
-    const row=Math.floor(index/cols),col=index%cols;
-    const rowSize=Math.min(cols,nodes.length-row*cols);
     const point=geo&&geoPoint(node);
-    const [x,y]=point?[Math.max(78,Math.min(422,(point[0]-geo[0])*500/geo[2])),Math.max(35,Math.min(395,(point[1]-geo[1])*430/geo[3]))]:guideMarkerPosition(region,nodes,index,cameraTrail.length);
-    const width=cols===3?116:152;
+    const [x,y]=placed[index];
     const words=node.name.split(' ');
     const split=Math.ceil(words.length/2);
     const lines=node.name.length>(cols===3?15:20)&&words.length>1?[words.slice(0,split).join(' '),words.slice(split).join(' ')]:[node.name];
@@ -960,7 +967,7 @@
     const badgeWidth=Math.max(20,String(total).length*8+10);
     return `<g class="guide-layer-marker${selectedLeaf?.key===node.key?' is-selected':''}" aria-pressed="${selectedLeaf?.key===node.key}" role="button" tabindex="0" data-guide-node="${node.key}" aria-label="${esc(node.name)}, ${total} openstaand${geo&&!point?', positie onbekend':''}" transform="translate(${x} ${y})">
      <rect class="guide-layer-label" x="${-width/2}" y="-19" width="${width}" height="38" rx="8"/>
-     ${lines.map((line,i)=>`<text y="${lines.length===1?5:-3+i*15}">${esc(line)}</text>`).join('')}
+     ${lines.map((line,i)=>`<text y="${lines.length===1?5:-3+i*15}"${line.length*7.5>width-12?` textLength="${width-12}" lengthAdjust="spacingAndGlyphs"`:""}>${esc(line)}</text>`).join('')}
      <g class="guide-map-badge" aria-hidden="true" transform="translate(${width/2-badgeWidth/2-2} -27)">
       <rect x="${-badgeWidth/2}" y="-8" width="${badgeWidth}" height="16" rx="8"/><text y="4">${total}</text>
      </g>

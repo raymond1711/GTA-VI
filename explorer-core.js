@@ -41,6 +41,24 @@
   return {chapter:input.chapter??1,area:input.region==='gellhorn'?'port':input.region,custom:input.items.map(x=>({...x,id:id(x.id),area:x.region==='gellhorn'?'port':x.region,category:x.category==='secrets'?'sights':x.category,source:/^https?:\/\//i.test(x.source)?x.source:'',...(!/^https?:\/\//i.test(x.source)&&x.source?{sourceNote:x.source}:{}),type:'personal'})),checked:input.checked.map(id),notes:{}};
  }
  const shouldAutoExplore=(introIds,checked)=>introIds.length>0&&introIds.every(id=>new Set(checked).has(id));
- const api={saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
+ // Place labels near their anchors, reserving the badge and a safety margin.
+ function layoutMapLabels(anchors,width,height,W=500,H=430){
+  const hw=width/2+4, top=39, bottom=23, step=8;
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const placed=[];
+  const fits=(x,y)=>placed.every(p=>Math.abs(x-p[0])>=2*hw||y+bottom<=p[1]-top||y-top>=p[1]+bottom);
+  for(const [ax,ay] of anchors){
+   const x=clamp(ax,hw,W-hw),y=clamp(ay,top,H-bottom);
+   const candidates=[[x,y]];
+   for(let yy=top;yy<=H-bottom;yy+=step)for(let xx=hw;xx<=W-hw;xx+=step)candidates.push([xx,yy]);
+   candidates.sort((a,b)=>(a[0]-x)**2+(a[1]-y)**2-((b[0]-x)**2+(b[1]-y)**2));
+   const hit=candidates.find(p=>fits(...p));if(!hit){
+    const cols=Math.max(1,Math.floor(W/(2*hw))),rows=Math.ceil(anchors.length/cols);
+    if(rows*(top+bottom)>H)return null;
+    return anchors.map((_,i)=>[(i%cols+.5)*W/cols,top+Math.floor(i/cols)*(top+bottom)]);
+   }placed.push(hit);
+  }return placed;
+ }
+ const api={layoutMapLabels,saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ExplorerCore=api;
 })(typeof window!=='undefined'?window:this);
