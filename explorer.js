@@ -759,12 +759,12 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.21',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.22',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
  const atlasFrames={kalaga:[75,0,300,285],port:[0,120,235,235],ambrosia:[165,140,270,250],city:[185,245,255,245],grass:[75,345,285,250],keys:[40,485,345,195]};
- const atlasPositions={kalaga:[130,128],port:[36,221],ambrosia:[186,260],city:[290,334],grass:[142,497],keys:[117,595]};
+ const atlasPositions={"city": [296.36, 368.66], "port": [114.79, 230.68], "ambrosia": [233.3, 220.07], "kalaga": [227.6, 92.57], "grass": [229.23, 521.91], "keys": [175, 610]};
  const atlasRoots=[explore.querySelector('.map-wrap'),collectibles.querySelector('#collect-map .map-wrap'),activityMap,guideMap].map(map=>map.querySelector('svg.leonida-map'));
  const atlasOriginal=new Map(atlasRoots.map(svg=>[svg,[...svg.querySelectorAll('.map-region-labels [data-area]')].map(label=>[label,label.querySelector('.region-name').getAttribute('transform')]) ]));
  function setAtlasRoot(){
@@ -916,9 +916,25 @@
   const cols=nodes.length>8?3:2, row=Math.floor(index/cols),col=index%cols;
   return [(col+1)*500/(Math.min(cols,nodes.length-row*cols)+1),(row+1)*430/(Math.ceil(nodes.length/cols)+1)];
  }
- const atlasGeoPoints={"Abismo Key": [160.25, 646.36], "Allied Crystal": [235.54, 235.71], "Ambrosia": [233.29, 220.07], "Ambrosia Raceway Park": [232.6, 198.59], "Balsero": [272.35, 349.15], "Bayside": [320.14, 334.02], "Belpoint": [65.94, 390.97], "Belville": [286.48, 264.25], "Big Pine": [153.32, 435.87], "Bluegrass": [248.12, 462.92], "Bobcat Bight": [89.12, 421.73], "Bobcat Key": [115.83, 447.21], "Boone Speedway": [228.59, 498.04], "Borrachero Sound": [61.43, 270.03], "Buckskin Swamp": [203.4, 318.74], "Capri": [102.21, 365.14], "Capri Sound": [61.88, 339.0], "Catalan Key": [323.25, 446.25], "Corsair Key": [290.65, 541.82], "Cottonmouth Lake": [215.69, 551.37], "Crosstown": [311.1, 328.57], "Crude Islands": [50.39, 286.56], "Dalton Island": [390.45, 423.64], "Dawson Dam": [235.98, 117.07], "Decor District": [323.35, 292.74], "Downtown": [310.64, 377.8], "Draper Island": [90.59, 188.82], "Emerald River": [183.54, 298.73], "Emerald Springs": [188.69, 288.23], "Frampton Islands": [277.18, 63.81], "Gambit Bay": [239.29, 568.17], "Gloriana Key": [352.1, 428.27], "Goose Key": [111.19, 611.77], "Grassrivers Visitor Center": [242.95, 550.18], "Grayson": [141.92, 118.42], "Gullet Marsh": [209.0, 506.97], "Hamlet": [242.64, 493.62], "Hyde Island": [240.08, 42.04], "Kalaga Reservoir": [235.16, 120.94], "Kelly County": [162.24, 242.15], "Key Lento": [250.78, 591.6], "La Perle": [302.38, 317.27], "Lake Leonida": [266.37, 195.33], "Lake Tallaloko": [275.01, 105.92], "Leaf Links": [348.08, 279.1], "Leith River": [341.53, 217.45], "Leonard County": [296.45, 207.88], "Leonida Straits": [245.03, 671.5], "Little Cuba": [293.06, 368.48], "Little Hardin Island": [352.8, 133.92], "Manifest Canyon": [164.85, 180.56], "Maroon Key": [187.28, 628.08], "Marshland Animal Park": [212.19, 476.64], "Mile Zero Air Station": [98.65, 611.77], "Millport": [295.88, 129.79], "Millport Basin": [326.16, 116.47], "Moreau": [201.4, 76.26], "Moreau River": [244.68, 64.26], "Mount Kalaga National Park": [227.6, 92.57], "Nehrling River": [124.33, 388.84], "Ocean Beach": [391.45, 343.47], "Partridge Bay": [260.1, 38.34], "Peacock Bay": [292.4, 442.78], "Pelican River": [200.86, 492.59], "Peregrine Bay": [279.36, 503.66], "Permit Keys": [138.48, 610.16], "Port Gellhorn": [114.79, 230.68], "Port Vice City": [352.96, 391.1], "Rialto Islands": [350.02, 325.48], "Richard Barebone State Park": [329.51, 150.1], "Riquezas Keys": [60.73, 574.96], "Rockridge": [290.9, 341.71], "Saint Attaway Islands": [226.58, 54.09], "Salton": [285.07, 393.88], "San Malo Bay": [138.17, 106.69], "Shoeless Keys": [251.6, 554.04], "Southside": [273.16, 449.23], "Southwind": [119.57, 611.6], "Starfish Island": [357.92, 354.85], "Stockyard": [321.02, 305.56], "Tequesta": [302.5, 410.82], "Tequesta Retreat": [325.27, 412.86], "Tola Bay": [136.2, 447.96], "Tortoise Lake": [113.74, 359.55], "Vice Beach": [389.72, 330.34], "Waning Sands": [333.66, 235.17], "Washington Beach": [395.42, 296.42], "Washington Island": [382.0, 300.67], "Watson Bay": [164.86, 495.27], "Wetman Bay": [185.36, 550.71], "Wild Hog Point": [83.7, 247.22], "Zephyr Islands": [71.1, 159.69], "VCIA": [260.58, 399.39]};
+ const atlasGeoPoints={"La Perle": [302.38, 317.27], "Balsero": [272.35, 349.15], "Rockridge": [290.9, 341.71], "Stockyard": [321.02, 305.56], "Crosstown": [311.1, 328.57], "Bayside": [320.14, 334.02], "Decor District": [323.36, 292.74], "Leaf Links": [348.08, 279.1], "Downtown": [310.64, 377.8], "Little Cuba": [293.06, 368.48], "Salton": [285.07, 393.88], "Southside": [273.16, 449.23], "Peacock Bay": [292.4, 442.78], "Tequesta": [302.5, 410.82], "Tequesta Retreat": [325.27, 412.86], "Port Vice City": [352.96, 391.1], "Catalan Key": [323.25, 446.25], "Gloriana Key": [352.1, 428.27], "Dalton Island": [390.45, 423.64], "Hamlet": [242.64, 493.62], "Boone Speedway": [228.59, 498.04], "Bluegrass": [248.12, 462.92], "Vice Beach": [389.72, 330.34], "Ocean Beach": [391.45, 343.47], "Washington Beach": [395.42, 296.42], "Washington Island": [382.0, 300.67], "Rialto Islands": [350.02, 325.48], "Starfish Island": [357.92, 354.85], "VCIA": [260.58, 399.39], "Key Lento": [250.78, 591.6], "Gambit Bay": [239.29, 568.17], "Shoeless Keys": [251.6, 554.04], "Corsair Key": [290.65, 541.82], "Peregrine Bay": [279.36, 503.66], "Leonida Straits": [245.03, 671.5], "Southwind": [119.57, 611.6], "Permit Keys": [138.48, 610.16], "Maroon Key": [187.28, 628.08], "Abismo Key": [160.25, 646.36], "Riquezas Keys": [60.74, 574.96], "Goose Key": [111.19, 611.77], "Mile Zero Air Station": [98.65, 611.77], "Cottonmouth Lake": [215.69, 551.37], "Wetman Bay": [185.36, 550.71], "Gullet Marsh": [209.0, 506.97], "Pelican River": [200.86, 492.59], "Grassrivers Visitor Center": [242.95, 550.18], "Tola Bay": [136.2, 447.96], "Marshland Animal Park": [212.19, 476.64], "Watson Bay": [164.86, 495.27], "Bobcat Key": [115.83, 447.21], "Bobcat Bight": [89.12, 421.73], "Capri": [102.21, 365.14], "Belpoint": [65.94, 390.97], "Capri Sound": [61.88, 339.0], "Tortoise Lake": [113.74, 359.55], "Big Pine": [153.32, 435.87], "Nehrling River": [124.33, 388.84], "Port Gellhorn": [114.79, 230.68], "Gellhorn": [114.79, 230.68], "Wild Hog Point": [83.7, 247.22], "Borrachero Sound": [61.43, 270.03], "Crude Islands": [50.39, 286.56], "The Sandbars": [21.23, 252.14], "Draper Island": [90.59, 188.82], "Kelly County": [162.24, 242.15], "Manifest Canyon": [164.85, 180.56], "Buckskin Swamp": [203.4, 318.74], "Emerald River": [183.54, 298.73], "Emerald Springs": [188.69, 288.23], "Ambrosia": [233.3, 220.07], "Ambrosia Raceway Park": [232.6, 198.59], "Allied Crystal": [235.54, 235.71], "Leonard County": [296.45, 207.88], "Belville": [286.48, 264.25], "Waning Sands": [333.67, 235.17], "Lake Leonida": [266.37, 195.33], "Richard Barebone State Park": [329.51, 150.1], "Little Hardin Island": [352.8, 133.92], "Leith River": [341.53, 217.45], "Mount Kalaga National Park": [227.6, 92.57], "Zephyr Islands": [71.1, 159.69], "Grayson": [141.92, 118.42], "San Malo Bay": [138.17, 106.69], "Moreau": [201.4, 76.26], "Moreau River": [244.68, 64.26], "Hyde Island": [240.08, 42.04], "Saint Attaway Islands": [226.58, 54.09], "Lake Tallaloko": [275.02, 105.92], "Kalaga Reservoir": [235.16, 120.94], "Dawson Dam": [235.98, 117.07], "Partridge Bay": [260.1, 38.34], "Frampton Islands": [277.18, 63.81], "Millport": [295.88, 129.79], "Millport Basin": [326.16, 116.47], "Vice City": [296.36, 368.66], "Grassrivers": [229.23, 521.91], "Gellhorn International Raceway": [111.72, 296.38]};
  function geoPoint(node){if(atlasGeoPoints[node.name])return atlasGeoPoints[node.name];const points=node.children.map(geoPoint).filter(Boolean);return points.length?[points.reduce((a,p)=>a+p[0],0)/points.length,points.reduce((a,p)=>a+p[1],0)/points.length]:null;}
- function geoFrame(region,trail){const node=trail.at(-1);const nodes=node?node.children:guideBranches[region.id];const points=[...nodes.map(geoPoint),node&&geoPoint(node)].filter(Boolean);if(!points.length)return atlasFrames[region.id];const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);const w=Math.max(node?50:105,Math.max(...xs)-Math.min(...xs)+60,(Math.max(...ys)-Math.min(...ys)+50)*500/430);const h=w*430/500;return [(Math.min(...xs)+Math.max(...xs)-w)/2,(Math.min(...ys)+Math.max(...ys)-h)/2,w,h];}
+ // Geographic camera always contains every known descendant; unknown branches retain parent frame.
+ function geoDescendantPoints(node){return [atlasGeoPoints[node.name],...node.children.flatMap(geoDescendantPoints)].filter(Boolean);}
+ function geoFrame(region,trail){
+  let frame=[0,0,440,440*430/500];
+  const fit=(points,padding,minWidth,parent)=>{
+   if(!points.length)return parent;
+   const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+   const w=Math.max(minWidth,Math.max(...xs)-Math.min(...xs)+padding*2,(Math.max(...ys)-Math.min(...ys)+padding*2)*500/430),h=w*430/500;
+   const x0=(Math.min(...xs)+Math.max(...xs)-w)/2,y0=(Math.min(...ys)+Math.max(...ys)-h)/2;
+   const x=w<=440?Math.max(0,Math.min(440-w,x0)):x0,y=h<=680?Math.max(0,Math.min(680-h,y0)):y0;
+   return [x,y,w,h];
+  };
+  const rootPoints=guideBranches[region.id].flatMap(geoDescendantPoints).concat([atlasPositions[region.id]]);
+  frame=fit(rootPoints,35,125,atlasFrames[region.id]);
+  for(const node of trail)frame=fit(geoDescendantPoints(node),Math.max(18,30-node.key.split('.').length*4),65,frame);
+  return frame;
+ }
  function guideCamera(region,trail){
   let x=250,y=215,scale=1,nodes=guideBranches[region.id];
   trail.forEach((node,depth)=>{
@@ -942,10 +958,15 @@
   const water=region.id==='keys'||region.id==='port'?'#397988':'#346d79';
   const width=cols===3?116:152;
   const anchors=nodes.map((node,index)=>{const p=geo&&geoPoint(node);return p?[(p[0]-geo[0])*500/geo[2],(p[1]-geo[1])*430/geo[3]]:(guideMarkerPosition(region,nodes,index,cameraTrail.length)||[250,215]);});
-  const positions=core.layoutMapLabels(anchors,width);
+  const known=nodes.map((node,i)=>!geo||geoPoint(node)?i:-1).filter(i=>i>=0);
+  const unknown=nodes.map((node,i)=>geo&&!geoPoint(node)?i:-1).filter(i=>i>=0);
+  const positions=core.layoutMapLabels(known.map(i=>anchors[i]),width);
   const overflow=!positions;
-  const placed=positions||anchors.map((_,i)=>[(i%3+.5)*500/3,469+Math.floor(i/3)*62]);
-  const mapHeight=overflow?430+Math.ceil(nodes.length/3)*62:430;
+  const placed=[];
+  known.forEach((i,j)=>placed[i]=positions?positions[j]:[(j%3+.5)*500/3,469+Math.floor(j/3)*62]);
+  const base=overflow?430+Math.ceil(known.length/3)*62:430;
+  unknown.forEach((i,j)=>placed[i]=[(j%2+.5)*250,base+67+Math.floor(j/2)*62]);
+  const mapHeight=base+(unknown.length?40+Math.ceil(unknown.length/2)*62:0);
   return `<svg class="guide-district-map guide-layer-map" style="--area-color:${region.color}" viewBox="0 0 500 ${mapHeight}" role="group" aria-label="${esc(region.name)}">
    <defs><pattern id="guide-layer-grid" width="10" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
     <path d="M0 0H10M0 0V12" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
@@ -956,6 +977,7 @@
     regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
     ${!atlasReady&&art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#ffe4bf" stroke-width="2.4" opacity=".8"/>`:''}
    </g>
+   ${unknown.length?`<text x="250" y="${base+15}" text-anchor="middle" fill="#fff" font-size="13">Positie nog niet bevestigd</text>`:""}
    ${anchors.map(([ax,ay],i)=>{const [x,y]=placed[i];return geo&&geoPoint(nodes[i])&&Math.hypot(x-ax,y-ay)>12?`<g class="guide-label-leader" aria-hidden="true"><path d="M${ax} ${ay}L${x} ${y}"/><circle cx="${ax}" cy="${ay}" r="3"/></g>`:'';}).join('')}
    ${nodes.map((node,index)=>{
     const point=geo&&geoPoint(node);
