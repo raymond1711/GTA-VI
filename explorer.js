@@ -70,14 +70,14 @@
  const leonidaMap=`<svg class="leonida-map" role="group" aria-label="Aanklikbare gebiedskaart van Leonida" viewBox="0 0 440 680">
   <defs>
     <linearGradient id="map-ocean" x2="0.85" y2="1">
-      <stop stop-color="#235970"/>
-      <stop offset="1" stop-color="#173951"/>
+      <stop stop-color="#263b48"/>
+      <stop offset="1" stop-color="#263b48"/>
     </linearGradient>
     <pattern id="map-grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#a8d9dc" stroke-opacity=".14"/>
+      <path d="M36 0H0V36" fill="none" stroke="#a8d9dc" stroke-opacity=".035"/>
     </pattern>
-    <pattern id="map-city-blocks" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
-      <rect width="8" height="8" rx="1" fill="#f4e5de" fill-opacity=".55"/>
+    <pattern id="map-city-blocks" width="8" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+      <rect width="5.5" height="6" rx=".3" fill="#9da5a6" fill-opacity=".58"/>
     </pattern>
   </defs>
   <rect width="440" height="660" fill="url(#map-ocean)"/>
@@ -88,7 +88,7 @@
 
   <!-- Adjacent regions reuse their shared edges. Detailed contours and road lines are illustrative. -->
   <g class="map-region" data-area="kalaga" style="--area-color:${areas.find(area=>area.id==='kalaga').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#779b75" d="M91 137Q73 123 81 105L101 92 94 74 117 56 142 54 151 34 181 45 203 34 221 49 253 40 274 57 301 53 325 70 352 76 359 99 374 111 364 137 372 161L323 175 268 156 223 162 170 149 132 158Z"/>
+    <path class="region-land" fill="#779b75" d="M91 137Q73 123 81 105L92 98 101 92 96 82 94 74 105 62 117 56 129 59 142 54 148 43 151 34 163 37 181 45 190 40 203 34 215 39 221 49 237 44 253 40 265 45 274 57 291 58 301 53 313 61 325 70 340 68 352 76 355 90 359 99 370 104 374 111 370 124 364 137 369 149 372 161L323 175 268 156 223 162 170 149 132 158Z"/>
     <g class="map-art" fill="none" stroke="#435f51" stroke-width="1.5">
       <path d="M110 96q28 8 48-12t52-9q21 9 47-5t65 12M104 109q39 10 62-14t47-6q26 13 55-6t75 17M108 121q24 10 49-4t42-17q22 2 41 11t45-14q22-13 45 2t22 14M150 130q32-4 46-18t42 5q25 14 55-10t54 17M260 132q24 0 45-13t43 13"/>
       <path d="m127 101 21-34 15 22 8-10 18 22m59-2 19-33 17 23 9-17 23 28" stroke="#f2efcc" stroke-width="3"/>
@@ -190,7 +190,7 @@
     </g>
   </g>
 </svg>`;
- const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div><div class="chapter-field"><label for="current-chapter">Ik speel hoofdstuk <output id="chapter-value" for="current-chapter">1</output></label><input id="current-chapter" type="range" min="1" max="${lastChapter}" step="1"><div class="chapter-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><small class="chapter-note">Je keuze blijft bewaard. Latere onderdelen blijven verborgen.</small></div><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · KAART V6</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#3c8998"></i>Water</span><span><i style="background:#b9a5ab"></i>Stad</span><span><i style="background:#79a684"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Gebiedsgrenzen en wegen zijn indicatief.</p><div id="chosen-area"></div>`;
+ const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div><div class="chapter-field"><label for="current-chapter">Ik speel hoofdstuk <output id="chapter-value" for="current-chapter">1</output></label><input id="current-chapter" type="range" min="1" max="${lastChapter}" step="1"><div class="chapter-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><small class="chapter-note">Je keuze blijft bewaard. Latere onderdelen blijven verborgen.</small></div><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · ATLAS</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#263b48"></i>Water</span><span><i style="background:#7a8287"></i>Stad</span><span><i style="background:#657364"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Gebiedsgrenzen en wegen zijn indicatief.</p><div id="chosen-area"></div>`;
  const missionHub=document.createElement('section');missionHub.id='mission-hub';missionHub.className='mission-hub';missionHub.setAttribute('aria-label','Missies en overvallocaties in alle gebieden');explore.querySelector('.map-wrap').before(missionHub);
  const overview=document.createElement('section');overview.id='progress-view';
  const collectibles=document.createElement('section');
@@ -893,16 +893,16 @@
   const spacing=430/(rows+1);
   const frame=guideRegionFrames[region.id];
   const regionArt=frame?guideMap.querySelector(`.map-region[aria-hidden="true"][data-area="${region.id}"]`)?.innerHTML.replaceAll('url(#guide-map-city-blocks)','url(#guide-layer-grid)'):'';
-  const water=region.id==='keys'||region.id==='port'?'#397988':'#346d79';
+  const water='#263b48';
   return `<svg class="guide-district-map guide-layer-map" viewBox="0 0 500 430" role="group" aria-label="${esc(region.name)}">
-   <defs><pattern id="guide-layer-grid" width="17" height="21" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
-    <path d="M0 0H17M0 0V21" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
+   <defs><pattern id="guide-layer-grid" width="10" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+    <path d="M0 0H10M0 0V12" fill="none" stroke="#d3d7d6" stroke-opacity=".25"/>
    </pattern></defs>
    <rect width="500" height="430" fill="${water}"/>
    <g class="guide-layer-art" aria-hidden="true" transform="${guideCamera(region,cameraTrail)}">
-    ${art.length?art.map(([,,,fill,shape])=>`<path fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
+    ${art.length?art.map(([,,,fill,shape])=>`<path class="guide-terrain guide-terrain--${region.id}" fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
     regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
-    ${art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#ffe4bf" stroke-width="3" opacity=".58"/>`:''}
+    ${art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#dce0dc" stroke-width="2.4" opacity=".8"/>`:''}
    </g>
    ${nodes.map((node,index)=>{
     const row=Math.floor(index/cols),col=index%cols;
