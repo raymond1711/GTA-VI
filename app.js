@@ -14,23 +14,9 @@ $('#notes').value=state.notes;$('#notes').addEventListener('input',()=>{state.no
 $('#export').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='leonida-voortgang.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 $('#import').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>100000)throw Error();const incoming=validate(JSON.parse(await file.text()));state.checked=[...new Set([...state.checked,...incoming.checked])];state.notes=[state.notes,incoming.notes].filter((x,i,a)=>x&&a.indexOf(x)===i).join('\n\n').slice(0,10000);$('#notes').value=state.notes;save();render();notify('Back-up samengevoegd met je voortgang.');}catch{notify('Deze back-up is ongeldig. Kies een Leonida JSON-back-up.');}e.target.value='';};
 render();if(!storageOK)$('#save-status').textContent='Opgeslagen gegevens niet beschikbaar. Download een back-up om je voortgang te bewaren.';
-const APP_CACHE='leonida-v3.11.0';
-async function offlineStatus(){try{await navigator.serviceWorker.ready;const names=await caches.keys();$('#offline-status').textContent=names.includes(APP_CACHE)?'✓ Offline gereed':'Update voorbereiden';}catch{$('#offline-status').textContent='Offline opslag niet beschikbaar';}}
-const native=window.Capacitor?.isNativePlatform?.();
-if('serviceWorker' in navigator&&!native&&location.protocol!=='file:'){
- const sw=navigator.serviceWorker;let hadController=!!sw.controller,reloading=false;
- sw.addEventListener('controllerchange',()=>{
-  if(hadController&&!reloading){reloading=true;location.reload();return;}
-  hadController=!!sw.controller;offlineStatus();
- });
- sw.register('./sw.js',{updateViaCache:'none'}).then(async reg=>{
-  let checking=false;
-  const checkForUpdate=async()=>{if(checking||document.hidden||!navigator.onLine)return;checking=true;try{await reg.update();}catch{}finally{checking=false;}};
-  window.addEventListener('online',checkForUpdate);
-  window.addEventListener('pageshow',checkForUpdate);
-  window.addEventListener('focus',checkForUpdate);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkForUpdate();});
-  setInterval(checkForUpdate,60000);
-  checkForUpdate();await sw.ready;offlineStatus();
- }).catch(()=>$('#offline-status').textContent='Offline niet gereed · open via HTTPS of localhost');
-}else $('#offline-status').textContent=native?'✓ Native app · lokaal beschikbaar':'Gebruik localhost of HTTPS voor offline installatie';
+async function offlineStatus(){try{await navigator.serviceWorker.ready;const names=await caches.keys();$('#offline-status').textContent=names.includes('leonida-v3.12.0')?'✓ Offline gereed':'Update voorbereiden · sluit de app en open opnieuw';}catch{$('#offline-status').textContent='Offline opslag niet beschikbaar';}}
+const native=window.Capacitor?.isNativePlatform?.();if('serviceWorker' in navigator&&!native&&location.protocol!=='file:'){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(async reg=>{
+ const checkForUpdate=()=>reg.update().catch(()=>{});
+ window.addEventListener('online',checkForUpdate);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkForUpdate();});
+ checkForUpdate();navigator.serviceWorker.addEventListener('controllerchange',offlineStatus);if(reg.installing)reg.installing.addEventListener('statechange',()=>{if(reg.installing===null)offlineStatus();});await navigator.serviceWorker.ready;offlineStatus();}).catch(()=>$('#offline-status').textContent='Offline niet gereed · open via HTTPS of localhost');}else $('#offline-status').textContent=native?'✓ Native app · lokaal beschikbaar':'Gebruik localhost of HTTPS voor offline installatie';
