@@ -59,6 +59,17 @@
    }placed.push(hit);
   }return placed;
  }
- const api={layoutMapLabels,saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
+ // Remove only redundant single-child paths with identical item ID sets.
+ function compactGuide(nodes,byKey){
+  function visit(node){
+   const direct=unique(byKey.get(node.key)||[]);
+   const children=node.children.map(visit).filter(n=>n.items.length);
+   const items=unique([...direct,...children.flatMap(n=>n.items)]);
+   if(children.length===1&&children[0].items.length===items.length)return children[0];
+   return {...node,children,direct,items};
+  }
+  return nodes.map(visit).filter(n=>n.items.length);
+ }
+ const api={compactGuide,layoutMapLabels,saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ExplorerCore=api;
 })(typeof window!=='undefined'?window:this);
