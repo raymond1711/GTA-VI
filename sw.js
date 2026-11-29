@@ -1,4 +1,4 @@
-const CACHE='leonida-v3.08.0';const ASSETS=['./','./index.html','./styles.css','./data.js','./app.js','./journal.js','./journal.css','./explorer-core.js','./explorer-data.js','./explorer.js','./explorer.css','./manifest.webmanifest','./assets/leonida-atlas.webp','./assets/sunset.svg','./assets/favicon-skyline.png','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png'];
+const CACHE='leonida-v3.09.0';const ASSETS=['./','./index.html','./styles.css','./data.js','./app.js','./journal.js','./journal.css','./explorer-core.js','./explorer-data.js','./explorer.js','./explorer.css','./manifest.webmanifest','./assets/leonida-atlas.webp','./assets/sunset.svg','./assets/favicon-skyline.png','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png'];
 const scope=new URL(self.registration.scope);
 const entryUrl=new URL('./index.html',scope).href;
 self.addEventListener('install',event=>{
@@ -25,6 +25,11 @@ self.addEventListener('activate',event=>{
   const keys=await caches.keys();
   await Promise.all(keys.filter(key=>key.startsWith('leonida-')&&key!==CACHE).map(key=>caches.delete(key)));
   await self.clients.claim();
+  // One-time migration: older app code only refreshed the offline status.
+  if(keys.includes('leonida-v3.08.0')){
+   const clients=await self.clients.matchAll({type:'window'});
+   await Promise.allSettled(clients.map(client=>client.navigate(client.url)));
+  }
  })());
 });
 self.addEventListener('fetch',event=>{
