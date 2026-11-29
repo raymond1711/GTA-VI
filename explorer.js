@@ -67,130 +67,29 @@
  const nav=document.createElement('nav');nav.id='app-menu';nav.className='app-nav';nav.setAttribute('aria-label','Hoofdnavigatie');nav.innerHTML=[['start','Start'],['intro','Introductie'],['explore','Verkennen'],['area-guide','Gebiedsgids'],['collectibles','Collectibles'],['activities','Activiteiten'],['challenges','Uitdagingen'],['trophies','Trofeeën'],['progress','Voortgang'],['journal','Fotodagboek']].map(([id,name])=>`<button type="button" data-page="${id}">${name}</button>`).join('');
  const home=document.createElement('section');home.id='start-view';home.innerHTML="<div class=\"welcome\"><h1 class=\"welcome-title\">Leonida Explorer</h1><p>Kies waar je vandaag zin in hebt.</p></div><div class=\"mode-grid\"><button type=\"button\" class=\"mode-card\" data-page=\"intro\"><strong>Introductie</strong><span>Volg de route voor je eerste middag.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"explore\"><strong>Verkennen</strong><span>Kies je hoofdstuk en gebied.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"collectibles\"><strong>Collectibles</strong><span>Bekijk de verzamelobjecten en hun vindplekken.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"activities\"><strong>Activiteiten</strong><span>Vink stunts, meditaties en andere activiteiten af.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"progress\"><strong>Voortgang</strong><span>Bekijk je vinkjes per hoofdstuk, gebied en categorie.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"journal\"><strong>Fotodagboek</strong><span>Bewaar foto’s en notities van je ontdekkingen.</span><em aria-hidden=\"true\">↗</em></button></div>";
  home.querySelector("[data-page=progress]").insertAdjacentHTML("beforebegin",'<button type="button" class="mode-card" data-page="trophies"><strong>Trofeeën</strong><span>Bekijk je voortgang op PlayStation en Xbox.</span></button>');
- const leonidaMap=`<svg class="leonida-map" role="group" aria-label="Aanklikbare gebiedskaart van Leonida" viewBox="0 0 440 680">
-  <defs>
-    <linearGradient id="map-ocean" x2="0.85" y2="1">
-      <stop stop-color="#263b48"/>
-      <stop offset="1" stop-color="#263b48"/>
-    </linearGradient>
-    <pattern id="map-grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#a8d9dc" stroke-opacity=".035"/>
-    </pattern>
-    <pattern id="map-city-blocks" width="8" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
-      <rect width="5.5" height="6" rx=".3" fill="#9da5a6" fill-opacity=".58"/>
-    </pattern>
-  </defs>
-  <rect width="440" height="660" fill="url(#map-ocean)"/>
-  <rect width="440" height="660" fill="url(#map-grid)"/>
-  <g class="map-art" fill="none" stroke="#73c2c1" stroke-opacity=".23">
-    <path d="M43 185q-31 35-2 74t65 52m-70-112q-32 47 7 83t58 38M429 310q14 80-44 132m43-24q-19 30-53 49M129 475q-27 16-13 39t48 32m180-80q-5 56-116 78"/>
-  </g>
-
-  <!-- Adjacent regions reuse their shared edges. Detailed contours and road lines are illustrative. -->
-  <g class="map-region" data-area="kalaga" style="--area-color:${areas.find(area=>area.id==='kalaga').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#779b75" d="M91 137Q73 123 81 105L92 98 101 92 96 82 94 74 105 62 117 56 129 59 142 54 148 43 151 34 163 37 181 45 190 40 203 34 215 39 221 49 237 44 253 40 265 45 274 57 291 58 301 53 313 61 325 70 340 68 352 76 355 90 359 99 370 104 374 111 370 124 364 137 369 149 372 161L323 175 268 156 223 162 170 149 132 158Z"/>
-    <g class="map-art" fill="none" stroke="#435f51" stroke-width="1.5">
-      <path d="M110 96q28 8 48-12t52-9q21 9 47-5t65 12M104 109q39 10 62-14t47-6q26 13 55-6t75 17M108 121q24 10 49-4t42-17q22 2 41 11t45-14q22-13 45 2t22 14M150 130q32-4 46-18t42 5q25 14 55-10t54 17M260 132q24 0 45-13t43 13"/>
-      <path d="m127 101 21-34 15 22 8-10 18 22m59-2 19-33 17 23 9-17 23 28" stroke="#f2efcc" stroke-width="3"/>
-    </g>
-  </g>
-
-  <g class="map-region" data-area="port" style="--area-color:${areas.find(area=>area.id==='port').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#bda47f" d="M91 137L132 158 170 149 223 162 198 212 175 267 127 300 108 288 101 269 80 254 88 236 69 226 76 213 62 200 73 181 89 170 83 153Z M45 163l6-11 8-3 2-7 13-4 5 8-5 8 3 6-10 10-17 5Z"/>
-    <g class="map-art" fill="url(#map-city-blocks)"><path d="M80 190l34-14 61 3 13 24-22 38-41 27-21-21 6-21-29-13Z"/></g>
-    <g class="map-art" fill="none" stroke="#f9deb7" stroke-width="2.4" stroke-linecap="round">
-      <path d="M71 166l16 12m19 67-23 6m19 5-13 4m22 2-12 8M100 187q22 23 59 25l22 22"/>
-    </g>
-  </g>
-
-  <g class="map-region" data-area="ambrosia" style="--area-color:${areas.find(area=>area.id==='ambrosia').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#a0aa78" d="M223 162L268 156 323 175 372 161 367 183 382 204 373 229 384 260 351 286 311 293 280 308 266 338 216 346 171 327 138 329 129 314 127 300 175 267 198 212Z"/>
-    <g class="map-art" fill="#d4cb8e" stroke="#859560" stroke-width="2">
-      <path d="m186 247 32 9-6 15-32-9zM179 265l31 9-8 15-29-9zM221 257l24 8-8 16-23-8zM215 275l21 9-8 17-22-10zM321 184l39-5 2 16-35 5zM328 204l35-5 1 12-32 9z"/>
-    </g>
-    <path class="region-land map-lake-detail" fill="#3c8998" stroke="#a1d5c1" d="M242 203q11-14 26-14l15-4 14 8 13 2 9 14-3 16 9 8-6 11-13 3-14-5-13 8-18-4-13-14-11-7Z"/>
-    <g class="map-art" fill="none" stroke="#f9deb7" stroke-width="2.5" stroke-linecap="round">
-      <path d="M204 212q20 14 20 37t36 33q30 4 75-18M322 192q13 22 12 45t12 32"/>
-    </g>
-    <text class="landmark-name" x="280" y="223">Lake Leonida</text>
-  </g>
-
-  <g class="map-region" data-area="grass" style="--area-color:${areas.find(area=>area.id==='grass').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#79a684" d="M138 329L171 327 216 346 266 338 280 379 269 419 271 450 252 467 230 460 216 469 199 456 181 459 170 446 152 444 153 427 137 422 144 405 129 394 134 375 119 366 125 351Z M118 404l8 3 5 10-9 6-8-9Z M156 459l11 1 5 8-11 5-7-7Z"/>
-    <g class="map-art" fill="none" stroke-linecap="round">
-      <path d="M132 357q31-2 34 17t24 17q28-5 35 20t31 28M142 400q21-15 35 3t9 37M249 350q-21 12-15 23t27 9M222 446q-1-18-17-24" stroke="#387c80" stroke-width="5"/>
-      <path d="M142 345l14 3m26 5 14 3m5 13 19 5m-63 43 12 4m59 20 15 4m-44 4 10 3m38-51 12 5m-107-35 10 3" stroke="#d4dfaa" stroke-width="2.6"/>
-    </g>
-  </g>
-
-  <g class="map-region" data-area="city" style="--area-color:${areas.find(area=>area.id==='city').color}" aria-hidden="true" aria-pressed="false">
-    <path class="region-land" fill="#b9a5ab" d="M384 260L387 278 379 298 391 318 388 340 397 359 388 375 387 391 374 409 358 418 349 437 328 448 309 445 291 457 271 450 269 419 280 379 266 338 280 308 311 293 351 286Z M402 319l8 14 4 24-7 27-14 18 1-15 9-23-6-22Z M384 411l10-8 4 7-7 12-13 3Z"/>
-    <g class="map-art" fill="url(#map-city-blocks)">
-      <path d="M349 296l24-15-7 25 15 18-3 23 8 18-13 24-1 14-24 15-27 17-20-9 12-29-9-23 17-22 9-37Z"/>
-    </g>
-    <g class="map-art" fill="none" stroke="#ffe4bf" stroke-linecap="round">
-      <path d="M326 313q14 18 10 43t19 37m5-53 42 5m-41 43 43-18m-69 28-18 24-24 13" stroke-width="2.6"/>
-      <path d="M288 343l19-21m-13 23 22-24m-13 14-14-6" stroke="#605663" stroke-width="2.6"/>
-    </g>
-  </g>
-
-  <g class="map-art map-detail" aria-hidden="true">
-    <path class="map-link" d="M106 136Q126 154 117 187T147 247L178 281Q173 309 213 331L263 355Q289 373 310 413L323 449M184 145Q216 143 233 170T321 185Q351 187 348 214L365 276"/>
-    <path class="map-waterway" d="M248 244q-10 22-1 39t-7 39M302 246q29 12 31 38"/>
-    <path class="map-shallows" d="M161 474q36 21 97 2m-68 5q34 18 76 3M395 317q23 23 24 47"/>
-    <g class="map-labels">
-      <circle cx="124" cy="116" r="2"/><text x="123" y="107">Grayson</text>
-      <circle cx="331" cy="118" r="2"/><text x="333" y="108">Millport</text>
-      <path class="map-landmark" d="M81 247l21-7m-18 14 21-7m-17 14 21-7"/><circle cx="59" cy="154" r="2"/><text x="49" y="131">Draper Island</text>
-      <circle cx="222" cy="435" r="2"/><text x="212" y="448">Watson Bay</text>
-      <circle cx="266" cy="413" r="2"/><text x="270" y="402">Hamlet</text>
-      <path class="map-landmark" d="m291 345 22-25m-18 25 22-25m-25 18 9 7"/><circle cx="306" cy="334" r="2"/><text x="309" y="319">VCIA</text>
-      <circle cx="404" cy="340" r="2"/><text x="395" y="325">Vice Beach</text>
-    </g>
-  </g>
-  <g class="map-region" data-area="keys" style="--area-color:${areas.find(area=>area.id==='keys').color}" aria-hidden="true" aria-pressed="false">
-    <path class="map-art" d="M339 460Q381 508 314 566T115 642Q53 636 52 603" fill="none" stroke="#58a9ab" stroke-width="35" stroke-linecap="round" opacity=".27"/>
-    <path class="region-land" fill="#c4b781" d="M304 477l13-13 18 1 15 10 10 20-8 12-16 6-9-9-16-3-10-12Z M317 519l13-5 12 8-7 12-5 11-17 6-12-6 1-10Z M277 550l15-7 11 7-5 10-12 13-19 4-11-8 8-12Z M227 576l15-9 14 5-1 13-13 10-19 3-8-7Z M178 597l17-9 13 4 3 11-14 12-24 3-7-8Z M127 609l19-8 15 4 1 12-12 11-26 4-10-9Z M79 612l17-10 14 4 3 14-17 9-21-2-7-9Z"/>
-    <path class="map-art" d="M321 449Q334 469 335 490L321 533 278 561 235 583 189 603 139 616 91 617" fill="none" stroke="#fff0c9" stroke-width="3.4" stroke-linecap="round"/>
-    <g class="map-art map-detail">
-      <path d="m84 620 21-9m-20 13 15-7" fill="none" stroke="#61586a" stroke-width="2"/>
-      <g class="map-labels">
-        <text x="358" y="469">Key Lento</text>
-        <text x="357" y="558">Maroon Key</text>
-        <text x="187" y="637">Southwind</text>
-        <text x="78" y="648">Mile Zero</text>
-      </g>
-    </g>
-  </g>
-
-  <g class="map-art" aria-hidden="true">
-    <text class="sea-name" x="49" y="338" transform="rotate(-90 49 338)">WESTKUST</text>
-    <text class="sea-name" x="418" y="244" transform="rotate(-90 418 244)">ATLANTISCHE OCEAAN</text>
-    <path d="m395 61 8-20 8 20-8-4Z" fill="#e8f5ed"/>
-    <text class="sea-name" x="403" y="35">N</text>
-  </g>
+ const leonidaMap=`<svg class="leonida-map" role="group" aria-label="Aanklikbare gebiedskaart van Leonida" viewBox="0 0 440 680"><rect width="440" height="680" fill="#3c8998"/><image href="assets/leonida-atlas.webp" width="440" height="680" preserveAspectRatio="xMidYMid meet"/>
   <g class="map-region-labels">
     <g class="map-region" data-area="kalaga" style="--area-color:${areas.find(area=>area.id==='kalaga').color}" role="button" tabindex="0" aria-label="Mount Kalaga" aria-pressed="false">
-      <g class="region-name" transform="translate(143 112)"><rect width="153" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.mountain}</svg><text x="34" y="23">Mount Kalaga</text></g>
+      <g class="region-name" transform="translate(145 105)"><rect width="153" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.mountain}</svg><text x="34" y="23">Mount Kalaga</text></g>
     </g>
     <g class="map-region" data-area="port" style="--area-color:${areas.find(area=>area.id==='port').color}" role="button" tabindex="0" aria-label="Port Gellhorn" aria-pressed="false">
-      <g class="region-name" transform="translate(36 207)"><rect width="149" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.crane}</svg><text x="34" y="23">Port Gellhorn</text></g>
+      <g class="region-name" transform="translate(25 235)"><rect width="149" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.crane}</svg><text x="34" y="23">Port Gellhorn</text></g>
     </g>
     <g class="map-region" data-area="ambrosia" style="--area-color:${areas.find(area=>area.id==='ambrosia').color}" role="button" tabindex="0" aria-label="Ambrosia" aria-pressed="false">
-      <g class="region-name" transform="translate(156 289)"><rect width="123" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.factory}</svg><text x="34" y="23">Ambrosia</text></g>
+      <g class="region-name" transform="translate(185 250)"><rect width="123" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.factory}</svg><text x="34" y="23">Ambrosia</text></g>
     </g>
     <g class="map-region" data-area="grass" style="--area-color:${areas.find(area=>area.id==='grass').color}" role="button" tabindex="0" aria-label="Grassrivers" aria-pressed="false">
-      <g class="region-name" transform="translate(123 379)"><rect width="137" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.reeds}</svg><text x="34" y="23">Grassrivers</text></g>
+      <g class="region-name" transform="translate(120 475)"><rect width="137" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.reeds}</svg><text x="34" y="23">Grassrivers</text></g>
     </g>
     <g class="map-region" data-area="city" style="--area-color:${areas.find(area=>area.id==='city').color}" role="button" tabindex="0" aria-label="Vice City" aria-pressed="false">
-      <g class="region-name" transform="translate(292 351)"><rect width="112" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.skyline}</svg><text x="34" y="23">Vice City</text></g>
+      <g class="region-name" transform="translate(300 340)"><rect width="112" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.skyline}</svg><text x="34" y="23">Vice City</text></g>
     </g>
     <g class="map-region" data-area="keys" style="--area-color:${areas.find(area=>area.id==='keys').color}" role="button" tabindex="0" aria-label="Leonida Keys" aria-pressed="false">
-      <g class="region-name" transform="translate(44 505)"><rect width="153" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.island}</svg><text x="34" y="23">Leonida Keys</text><path d="M121 36l30 36" fill="none" stroke-width="1.5"/></g>
+      <g class="region-name" transform="translate(90 580)"><rect width="153" height="36" rx="11"/><svg x="7" y="7" width="22" height="22" viewBox="0 0 48 48">${svgIcons.island}</svg><text x="34" y="23">Leonida Keys</text><path d="M121 36l30 36" fill="none" stroke-width="1.5"/></g>
     </g>
   </g>
 </svg>`;
- const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div><div class="chapter-field"><label for="current-chapter">Ik speel hoofdstuk <output id="chapter-value" for="current-chapter">1</output></label><input id="current-chapter" type="range" min="1" max="${lastChapter}" step="1"><div class="chapter-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><small class="chapter-note">Je keuze blijft bewaard. Latere onderdelen blijven verborgen.</small></div><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · ATLAS</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#263b48"></i>Water</span><span><i style="background:#7a8287"></i>Stad</span><span><i style="background:#657364"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Gebiedsgrenzen en wegen zijn indicatief.</p><div id="chosen-area"></div>`;
+ const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div><div class="chapter-field"><label for="current-chapter">Ik speel hoofdstuk <output id="chapter-value" for="current-chapter">1</output></label><input id="current-chapter" type="range" min="1" max="${lastChapter}" step="1"><div class="chapter-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><small class="chapter-note">Je keuze blijft bewaard. Latere onderdelen blijven verborgen.</small></div><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · YANIS V18</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#3c8998"></i>Water</span><span><i style="background:#b9a5ab"></i>Stad</span><span><i style="background:#79a684"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Communitykaart Yanis V18 · GTADB · CC BY 4.0. Gebiedsselecties zijn indicatief.</p><div id="chosen-area"></div>`;
  const missionHub=document.createElement('section');missionHub.id='mission-hub';missionHub.className='mission-hub';missionHub.setAttribute('aria-label','Missies en overvallocaties in alle gebieden');explore.querySelector('.map-wrap').before(missionHub);
  const overview=document.createElement('section');overview.id='progress-view';
  const collectibles=document.createElement('section');
@@ -858,52 +757,26 @@
   }
   return matches;
  }
- const guideShapes={city:districtShapes,keys:keyShapes,grass:grassShapes};
- const guideRegionFrames={port:[31,121,205,191],ambrosia:[103,143,301,221],kalaga:[61,16,323,177]};
- const guideAreaAnchors={
-  city:[[186,140],[416,160],[98,302],[285,54]],
-  keys:[[367,118],[151,302]],
-  grass:[[299,135],[152,327],[96,220],[145,69]],
-  port:[[216,209],[137,320],[303,108]],
-  ambrosia:[[310,118],[170,292]],
-  kalaga:[[210,214],[88,125],[207,60],[340,132],[401,248]]
- };
- // Schematic camera: keep the background zoomed while labels stay readable.
+ const atlasFrames={city:[210,190,210,250],keys:[20,425,300,160],grass:[75,325,250,200],port:[0,90,190,240],ambrosia:[155,150,180,190],kalaga:[65,0,290,230]};
  function guideMarkerPosition(region,nodes,index,depth){
-  if(!depth)return guideAreaAnchors[region.id][index];
-  const cols=nodes.length>8?3:2, row=Math.floor(index/cols),col=index%cols;
+  const cols=nodes.length>8?3:2,row=Math.floor(index/cols),col=index%cols;
   return [(col+1)*500/(Math.min(cols,nodes.length-row*cols)+1),(row+1)*430/(Math.ceil(nodes.length/cols)+1)];
  }
  function guideCamera(region,trail){
-  let x=250,y=215,scale=1,nodes=guideBranches[region.id];
-  trail.forEach((node,depth)=>{
+  let [x,y,w,h]=atlasFrames[region.id],nodes=guideBranches[region.id];
+  const aspect=500/430;if(w/h>aspect){let nh=w/aspect;y-=(nh-h)/2;h=nh;}else{let nw=h*aspect;x-=(nw-w)/2;w=nw;}
+  for(const [depth,node] of trail.entries()){
    const [px,py]=guideMarkerPosition(region,nodes,nodes.findIndex(n=>n.key===node.key),depth);
-   const next=scale*1.65;
-   x=Math.max(250/next,Math.min(500-250/next,x+(px-250)/scale));
-   y=Math.max(215/next,Math.min(430-215/next,y+(py-215)/scale));
-   scale=next;nodes=node.children;
-  });
-  return `translate(250 215) scale(${scale}) translate(${-x} ${-y})`;
+   const nw=w/1.65,nh=h/1.65;x+=Math.max(0,Math.min(w-nw,px/500*w-nw/2));y+=Math.max(0,Math.min(h-nh,py/430*h-nh/2));w=nw;h=nh;nodes=node.children;
+  }
+  return [x,y,w,h].join(' ');
  }
  function guideLayerMap(region,nodes,remaining,selectedLeaf){
   const cameraTrail=selectedLeaf?guideTrail.slice(0,-1):guideTrail;
-  const art=guideShapes[region.id]||[];
   const cols=nodes.length>8?3:2;
-  const rows=Math.max(1,Math.ceil(nodes.length/cols));
-  const spacing=430/(rows+1);
-  const frame=guideRegionFrames[region.id];
-  const regionArt=frame?guideMap.querySelector(`.map-region[aria-hidden="true"][data-area="${region.id}"]`)?.innerHTML.replaceAll('url(#guide-map-city-blocks)','url(#guide-layer-grid)'):'';
-  const water='#263b48';
   return `<svg class="guide-district-map guide-layer-map" viewBox="0 0 500 430" role="group" aria-label="${esc(region.name)}">
-   <defs><pattern id="guide-layer-grid" width="10" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
-    <path d="M0 0H10M0 0V12" fill="none" stroke="#d3d7d6" stroke-opacity=".25"/>
-   </pattern></defs>
-   <rect width="500" height="430" fill="${water}"/>
-   <g class="guide-layer-art" aria-hidden="true" transform="${guideCamera(region,cameraTrail)}">
-    ${art.length?art.map(([,,,fill,shape])=>`<path class="guide-terrain guide-terrain--${region.id}" fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
-    regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
-    ${art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#dce0dc" stroke-width="2.4" opacity=".8"/>`:''}
-   </g>
+   <rect width="500" height="430" fill="#3c8998"/>
+   <svg width="500" height="430" viewBox="${guideCamera(region,cameraTrail)}" aria-hidden="true"><image href="assets/leonida-atlas.webp" width="420" height="585"/></svg>
    ${nodes.map((node,index)=>{
     const row=Math.floor(index/cols),col=index%cols;
     const rowSize=Math.min(cols,nodes.length-row*cols);
