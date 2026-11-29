@@ -759,7 +759,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.24',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.25',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -853,8 +853,8 @@
    ['Noordelijke rand',[['Big Pine en North Mariana County','Big Pine|Nehrling River|North Mariana County']]]
   ],
   port:[
-   ['Stad en haven',[['Gellhorn en havenomgeving','Port Gellhorn|Gellhorn|Wild Hog Point|Borrachero Sound']]],
-   ['Kust en eilanden',[['Haveneilanden','Crude Islands|The Sandbars'],['Draper Island','Draper Island|Draper Bay']]],
+   ['Port Gellhorn',[['Port Gellhorn','Port Gellhorn'],['Kustplaatsen','Wild Hog Point|Borrachero Sound']]],
+   ['Kust en eilanden',[['Crude Islands en The Sandbars','Crude Islands|The Sandbars'],['Draper Island','Draper Island|Draper Bay']]],
    ['Kelly County',[['North Kelly County','Frogswater|Manifest Canyon'],['South Kelly County','Buckskin Swamp|Emerald River|Emerald Springs']]]
   ],
   ambrosia:[
@@ -875,7 +875,7 @@
   ]
  };
  const guidePlaceAliases={
-  'Cottonmouth Lake':['Cottomouth Lake'],'Mile Zero Air Station':['Mile Zero'],
+  'Port Gellhorn':['Gellhorn'],'Cottonmouth Lake':['Cottomouth Lake'],'Mile Zero Air Station':['Mile Zero'],
   'The Sandbars':['Sandbars'],'Emerald Springs':['Emerland Springs'],
   'Mount Kalaga National Park':['Mount Kalaga'],'Luchthaventerminal':['VCIA Terminal','centrale terminal','luchthaventerminal'],
   'Vliegveldterrein':['VCIA runway','VCIA landingsbaan'],'Police Impound':['Ambrosia Police Impound']
@@ -1082,7 +1082,7 @@
   }
   const levels=['Gebied','Subgebied','Wijk of locatie'];
   guideResults.innerHTML=`<nav class="guide-map-navigation" aria-label="Kaartnavigatie">
-   <button type="button" class="quiet" data-guide-back>← ${esc(guideTrail.length-(selectedLeaf?1:0)>1?guideTrail.at(selectedLeaf?-3:-2).name:guideTrail.length-(selectedLeaf?1:0)?region.name:'Leonida')}</button>
+   <button type="button" class="guide-back-button" data-guide-back><span aria-hidden="true" class="guide-back-arrow">←</span><span><small>Een niveau terug</small><strong>${esc(guideTrail.length-(selectedLeaf?1:0)>1?guideTrail.at(selectedLeaf?-3:-2).name:guideTrail.length-(selectedLeaf?1:0)?region.name:'Leonida')}</strong></span></button>
   </nav>
   <h2 class="map-result-heading">${[region.name,...guideTrail.map(node=>node.name)].map(esc).join(' › ')}</h2>
   ${`<p class="scope-note">${children.length?(levels[Math.min(2,guideTrail.length)]||'Locatie')+' kiezen':'Geselecteerde locatie'} · ${atlasReady?'geografische kaart':'schematische kaart'}</p>
