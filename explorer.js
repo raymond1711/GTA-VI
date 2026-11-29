@@ -742,7 +742,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.15',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.16',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -892,7 +892,7 @@
  };
  // Schematic camera: keep the background zoomed while labels stay readable.
  function guideMarkerPosition(region,nodes,index,depth){
-  if(!depth)return guideAreaAnchors[region.id][index];
+  if(!depth)return guideAreaAnchors[region.id][Number(nodes[index].key)];
   const cols=nodes.length>8?3:2, row=Math.floor(index/cols),col=index%cols;
   return [(col+1)*500/(Math.min(cols,nodes.length-row*cols)+1),(row+1)*430/(Math.ceil(nodes.length/cols)+1)];
  }
@@ -947,15 +947,14 @@
   </svg>`;
  }
  let guideArea=null,guideTrail=[],guideOpenOnly=true;
+ let guideHasChildren=()=>false;
  function renderAreaGuide(){
   const region=areas.find(item=>item.id===guideArea);
   guideMap.parentElement.hidden=Boolean(region);
   if(!region){guideResults.innerHTML=chooseAreaPrompt;return;}
   const branches=guideBranches[guideArea];
   const selected=guideTrail.at(-1);
-  const children=selected?selected.children:branches;
-  const selectedLeaf=selected&&!children.length?selected:null;
-  const mapNodes=selectedLeaf?guideTrail.at(-2).children:children;
+
   const byKey=new Map();
   const loose=[];
   const unassigned=[];
@@ -989,6 +988,10 @@
    : activityDone(item,found);
   const remaining=items=>items.filter(item=>!done(item)).length;
   const assigned=node=>core.unique(guideNodes([node]).flatMap(child=>byKey.get(child.key)||[]));
+  guideHasChildren=node=>node.children.some(child=>assigned(child).length>0);
+  const children=selected?selected.children.filter(child=>assigned(child).length>0):branches.filter(child=>assigned(child).length>0);
+  const selectedLeaf=selected&&!children.length?selected:null;
+  const mapNodes=selectedLeaf?(guideTrail.at(-2)?.children||branches).filter(child=>assigned(child).length>0):children;
   const rows=selected?(byKey.get(selected.key)||[]):[];
   const collapsed=new Set([...guideResults.querySelectorAll('details[data-guide-group]')]
    .filter(node=>!node.open).map(node=>node.dataset.guideGroup));
@@ -1009,7 +1012,7 @@
    <button type="button" class="quiet" data-guide-back>← ${esc(guideTrail.length>1?guideTrail.at(-2).name:guideTrail.length?region.name:'Leonida')}</button>
   </nav>
   <h2 class="map-result-heading">${[region.name,...guideTrail.map(node=>node.name)].map(esc).join(' › ')}</h2>
-  ${`<p class="scope-note">${children.length?levels[guideTrail.length]+' kiezen':'Geselecteerde locatie'} · schematische kaart</p>
+  ${`<p class="scope-note">${children.length?levels[guideTrail.length]+' kiezen':'Geselecteerde locatie'} · ${atlasReady?'geografische kaart':'schematische kaart'}</p>
    <div class="guide-map-stage">${guideLayerMap(region,mapNodes,node=>remaining(assigned(node)),selectedLeaf)}</div>`}
   <label class="task"><input type="checkbox" data-guide-filter ${guideOpenOnly?'checked':''}><span>Alleen openstaand</span></label>
   ${selected&&(rows.length||!children.length)?renderRows(rows):''}
@@ -1044,7 +1047,7 @@
   const targetRect=(marker||region)?.getBoundingClientRect();
   const origin=targetRect&&previousRect.width?`${(targetRect.left+targetRect.width/2-previousRect.left)/previousRect.width*100}% ${(targetRect.top+targetRect.height/2-previousRect.top)/previousRect.height*100}%`:'50% 50%';
   const parent=guideTrail.at(-1);
-  const wasLeaf=parent&&!parent.children.length;
+  const wasLeaf=parent&&!guideHasChildren(parent);
   let selectionOnly=false;
   if(region){
    guideArea=region.dataset.area;
@@ -1053,10 +1056,10 @@
    if(parent){guideTrail.pop();selectionOnly=Boolean(wasLeaf);}
    else guideArea=null;
   }else{
-   const node=(wasLeaf?guideTrail.at(-2).children:parent?parent.children:guideBranches[guideArea]).find(entry=>entry.key===marker.dataset.guideNode);
+   const node=(wasLeaf?(guideTrail.at(-2)?.children||guideBranches[guideArea]):parent?parent.children:guideBranches[guideArea]).find(entry=>entry.key===marker.dataset.guideNode);
    if(!node)return;
    if(wasLeaf)guideTrail.pop();
-   selectionOnly=!node.children.length;
+   selectionOnly=!guideHasChildren(node);
    guideTrail.push(node);
   }
   renderAreaGuide();
