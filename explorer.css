@@ -358,3 +358,10 @@ html{scroll-padding-top:calc(44px + env(safe-area-inset-top,0px))}
 html,body,body > header.top,body > #app-menu.bottom-nav, #more-menu, dialog::backdrop, #more-menu::backdrop {backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
 body > #app-menu.bottom-nav{background:#191428!important;}
 body > header.top{isolation:auto;}
+
+/* v3.30: icon beside title, two-column start grid. */
+#start-view .mode-card{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:9px;min-height:76px;padding:10px;text-align:left}
+#start-view .mode-card>svg{width:24px;height:24px;margin:0;flex:0 0 24px}
+#start-view .mode-copy{min-width:0;flex:1}
+#start-view .mode-copy strong{display:block;font-size:clamp(12px,3.5vw,19px);margin:0 0 3px;line-height:1.2}
+#start-view .mode-copy span{display:block;font-size:11px;line-height:1.3}
