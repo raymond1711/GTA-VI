@@ -742,12 +742,12 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.16',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.17',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
  const atlasFrames={kalaga:[75,0,300,285],port:[0,120,235,235],ambrosia:[165,140,270,250],city:[185,245,255,245],grass:[75,345,285,250],keys:[40,485,345,195]};
- const atlasPositions={kalaga:[140,125],port:[24,215],ambrosia:[230,220],city:[295,335],grass:[130,490],keys:[120,590]};
+ const atlasPositions={kalaga:[130,128],port:[36,221],ambrosia:[186,237],city:[290,334],grass:[142,497],keys:[117,595]};
  const rootSvg=guideMap.querySelector('svg');
  const originalRoot=rootSvg.innerHTML;
  function setAtlasRoot(){
@@ -951,9 +951,9 @@
  function renderAreaGuide(){
   const region=areas.find(item=>item.id===guideArea);
   guideMap.parentElement.hidden=Boolean(region);
-  if(!region){guideResults.innerHTML=chooseAreaPrompt;return;}
   const branches=guideBranches[guideArea];
   const selected=guideTrail.at(-1);
+  const rootMembership=new Map();
 
   const byKey=new Map();
   const loose=[];
@@ -971,6 +971,7 @@
    });
    if(item.id==='guide-card-jack-of-hearts-01')matches.push(...guideFindTargets('Gullet Marsh',new Set(['grass'])));
    if(item.id==='guide-card-wrestling-07')matches.push(...guideFindTargets('Manatee Motel',new Set(['grass'])));
+   rootMembership.set(item.id,new Set([...knownRegions,...matches.map(target=>target.region)]));
    const keys=new Set(matches.filter(target=>target.region===guideArea).map(target=>target.node.key));
    for(const key of keys){
     if(!byKey.has(key))byKey.set(key,[]);
@@ -987,6 +988,10 @@
    ? readingChecked(item,found)&&(!item.kentonSet||found.has(kentonId(item)))
    : activityDone(item,found);
   const remaining=items=>items.filter(item=>!done(item)).length;
+  if(!region){
+   showRemainingByArea(guideMap,core.unique(visible),(item,id)=>rootMembership.get(item.id)?.has(id),done);
+   guideResults.innerHTML=chooseAreaPrompt;return;
+  }
   const assigned=node=>core.unique(guideNodes([node]).flatMap(child=>byKey.get(child.key)||[]));
   guideHasChildren=node=>node.children.some(child=>assigned(child).length>0);
   const children=selected?selected.children.filter(child=>assigned(child).length>0):branches.filter(child=>assigned(child).length>0);
