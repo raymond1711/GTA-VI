@@ -313,3 +313,11 @@ footer span{color:#dfc4e0}
 .guide-layer-marker.is-selected .guide-layer-label{fill:#72516e;stroke:#fff0d6;stroke-width:3}
 
 .atlas-preview{margin:1rem 0;padding:.8rem;border:1px solid #72516e;border-radius:14px}.atlas-preview summary{cursor:pointer;font-weight:700;padding:.4rem 0}.atlas-preview img{display:block;width:100%;height:auto;border-radius:10px}.atlas-preview img[hidden]{display:none}.atlas-status{font-size:.85rem}.atlas-preview a{color:inherit;text-decoration:underline}
+
+/* Region colours remain consistent across the shared atlas and every guide level. */
+.leonida-map .region-name rect{fill:var(--area-color);stroke:#182e40;stroke-width:1.5}
+.leonida-map .region-name text{fill:#182e40}
+.leonida-map .region-name svg,.leonida-map .region-name path{stroke:#182e40}
+.guide-layer-marker .guide-layer-label{fill:var(--area-color);stroke:#182e40}
+.guide-layer-marker>text{fill:#182e40}
+.guide-layer-marker.is-selected .guide-layer-label{fill:var(--area-color);stroke:#fff0d6;stroke-width:4}

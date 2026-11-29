@@ -742,24 +742,26 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.17',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.18',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
  const atlasFrames={kalaga:[75,0,300,285],port:[0,120,235,235],ambrosia:[165,140,270,250],city:[185,245,255,245],grass:[75,345,285,250],keys:[40,485,345,195]};
  const atlasPositions={kalaga:[130,128],port:[36,221],ambrosia:[186,237],city:[290,334],grass:[142,497],keys:[117,595]};
- const rootSvg=guideMap.querySelector('svg');
- const originalRoot=rootSvg.innerHTML;
+ const atlasRoots=[explore.querySelector('.map-wrap'),collectibles.querySelector('#collect-map .map-wrap'),activityMap,guideMap].map(map=>map.querySelector('svg.leonida-map'));
+ const atlasOriginal=new Map(atlasRoots.map(svg=>[svg,[...svg.querySelectorAll('.map-region-labels [data-area]')].map(label=>[label,label.querySelector('.region-name').getAttribute('transform')]) ]));
  function setAtlasRoot(){
-  rootSvg.innerHTML=originalRoot;
-  if(!atlasReady)return;
-  const labels=rootSvg.querySelector('.map-region-labels');
-  for(const child of [...rootSvg.children])if(child!==labels)child.remove();
-  labels.insertAdjacentHTML('beforebegin',`<image href="${atlasURL}" width="440" height="680" preserveAspectRatio="none"/>`);
-  for(const label of labels.querySelectorAll('[data-area]'))label.querySelector('.region-name').setAttribute('transform',`translate(${atlasPositions[label.dataset.area].join(' ')})`);
+  for(const svg of atlasRoots){
+   const labels=svg.querySelector('.map-region-labels');
+   svg.querySelector('.atlas-root-image')?.remove();
+   for(const child of [...svg.children])if(child!==labels)child.style.display=atlasReady?'none':'';
+   svg.classList.toggle('atlas-active',atlasReady);
+   if(atlasReady)labels.insertAdjacentHTML('beforebegin',`<image class="atlas-root-image" href="${atlasURL}" width="440" height="680" preserveAspectRatio="none" pointer-events="none"/>`);
+   for(const [label,original] of atlasOriginal.get(svg))label.querySelector('.region-name').setAttribute('transform',atlasReady?`translate(${atlasPositions[label.dataset.area].join(' ')})`:original);
+  }
  }
  atlasToggle.onclick=()=>{atlasReady=!atlasReady;setAtlasRoot();atlasToggle.textContent=atlasReady?'Schematische kaart gebruiken':'Geografische kaart gebruiken';renderAreaGuide();};
- const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · indicatieve labels';renderAreaGuide();};
+ const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · indicatieve labels en onbevestigde regiogrenzen';renderAreaGuide();};
  atlasProbe.onerror=()=>{atlasStatus.textContent='Atlas niet beschikbaar; schematische kaart actief.';};
  atlasProbe.src=atlasURL;
  const guideResults=areaGuide.querySelector('.guide-results');
@@ -916,7 +918,7 @@
   const frame=guideRegionFrames[region.id];
   const regionArt=frame?guideMap.querySelector(`.map-region[aria-hidden="true"][data-area="${region.id}"]`)?.innerHTML.replaceAll('url(#guide-map-city-blocks)','url(#guide-layer-grid)'):'';
   const water=region.id==='keys'||region.id==='port'?'#397988':'#346d79';
-  return `<svg class="guide-district-map guide-layer-map" viewBox="0 0 500 430" role="group" aria-label="${esc(region.name)}">
+  return `<svg class="guide-district-map guide-layer-map" style="--area-color:${region.color}" viewBox="0 0 500 430" role="group" aria-label="${esc(region.name)}">
    <defs><pattern id="guide-layer-grid" width="10" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
     <path d="M0 0H10M0 0V12" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
    </pattern></defs>
@@ -1014,7 +1016,7 @@
   }
   const levels=['Gebied','Subgebied','Wijk of locatie'];
   guideResults.innerHTML=`<nav class="guide-map-navigation" aria-label="Kaartnavigatie">
-   <button type="button" class="quiet" data-guide-back>← ${esc(guideTrail.length>1?guideTrail.at(-2).name:guideTrail.length?region.name:'Leonida')}</button>
+   <button type="button" class="quiet" data-guide-back>← ${esc(guideTrail.length-(selectedLeaf?1:0)>1?guideTrail.at(selectedLeaf?-3:-2).name:guideTrail.length-(selectedLeaf?1:0)?region.name:'Leonida')}</button>
   </nav>
   <h2 class="map-result-heading">${[region.name,...guideTrail.map(node=>node.name)].map(esc).join(' › ')}</h2>
   ${`<p class="scope-note">${children.length?levels[guideTrail.length]+' kiezen':'Geselecteerde locatie'} · ${atlasReady?'geografische kaart':'schematische kaart'}</p>
@@ -1058,7 +1060,8 @@
    guideArea=region.dataset.area;
    guideTrail=[];
   }else if(back){
-   if(parent){guideTrail.pop();selectionOnly=Boolean(wasLeaf);}
+   if(wasLeaf)guideTrail.pop();
+   if(guideTrail.length)guideTrail.pop();
    else guideArea=null;
   }else{
    const node=(wasLeaf?(guideTrail.at(-2)?.children||guideBranches[guideArea]):parent?parent.children:guideBranches[guideArea]).find(entry=>entry.key===marker.dataset.guideNode);
