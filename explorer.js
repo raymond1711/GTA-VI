@@ -398,7 +398,8 @@
   const collectMap=collectibles.querySelector('#collect-map');
   markEmptyRegions(collectMap,area=>list.some(item=>collectibleInArea(item,area)));
   collectMap.querySelector('.map-unassigned').hidden=!list.some(item=>collectibleInArea(item,'unknown'));
-  const matches=list.filter(item=>(!item.readingId||item.readingId===item.id)&&collectibleArea&&collectibleInArea(item,collectibleArea));
+  const scope=filteredMap(collectibles,collectMap,collectibleArea,list,collectibleInArea,item=>readingChecked(item,new Set(checked()))&&(!item.kentonSet||checked().includes(kentonId(item))));
+  const matches=list.filter(item=>scope(item)&&(!item.readingId||item.readingId===item.id)&&collectibleArea&&collectibleInArea(item,collectibleArea));
   const found=new Set(checked());
   const collectibleDone=item=>readingChecked(item,found)&&(!item.kentonSet||found.has(kentonId(item)));
   showRemainingByArea(collectMap,core.unique(list).filter(item=>!item.readingId||item.readingId===item.id),collectibleInArea,collectibleDone);
@@ -445,8 +446,9 @@
  }
  function chooseCollectibleArea(button){
   if(button.getAttribute('aria-disabled')==='true')return;
-  collectibleArea=button.dataset.collectArea||button.dataset.area;
+  collectibleArea=button.dataset.collectArea||button.dataset.area;filteredTrails.delete(collectibles);
   renderCollectibles();
+  animateFilteredEntry(collectibles);
  }
  collectibles.addEventListener('click',event=>{
   const button=event.target.closest('[data-collect-area],[data-area]');
@@ -458,7 +460,7 @@
  });
  collectibles.addEventListener('change',event=>{
   const input=event.target;
-  if(input.id==='collect-series')collectibleArea=null;
+  if(input.id==='collect-series'){collectibleArea=null;filteredTrails.delete(collectibles);}
   if(input.matches('[data-collect-record]')){
    const id=input.dataset.collectRecord;
    const reading=trusted.find(item=>item.id===id&&item.readingId);
@@ -514,12 +516,12 @@
  activities.querySelector('#activity-map').append(activityMap);
  const activityKind=activities.querySelector('#activity-kind');
  makeDownwardPicker(activityKind);
- let activityArea=null;
+ let activityArea=null,activityScope=()=>true;
  const activityMissing=activities.querySelector('#activity-missing');
  const activityList=activities.querySelector('#activity-list');
  const activityEmpty=activities.querySelector('#activity-empty');
  function matchesActivityArea(item){
-  return activityArea==='unknown'?hasNoRegion(item):activityArea&&inArea(item,activityArea);
+  return (activityArea==='unknown'?hasNoRegion(item):activityArea&&inArea(item,activityArea))&&activityScope(item);
  }
  const selectedActivities=()=>activityKind.value==='Optionele taken'
   ? core.visible(optionalTasks.filter(item=>!item.referenceOnly&&item.collection!=='Meditaties'&&!item.meditationParent),model.chapter)
@@ -614,6 +616,7 @@
   const mapItems=activityKind.value==='Basketbalringen'?[...items,...activityReferences]:items;
   markEmptyRegions(activityMap,area=>mapItems.some(item=>inArea(item,area)));
   activityMap.querySelector('.map-unassigned').hidden=!items.some(hasNoRegion)&&!(activityKind.value==='Basketbalringen'&&activityReferences.some(hasNoRegion));
+  activityScope=filteredMap(activities,activityMap,activityArea,mapItems,inArea,item=>activityDone(item,new Set(checked())));
   const heading=activities.querySelector('#activity-area-heading');
   heading.hidden=!activityArea;
   heading.textContent=areas.find(area=>area.id===activityArea)?.name||(activityArea?'Overige vindplekken':'');
@@ -671,14 +674,15 @@
    if(!control.matches('.map-region')||!['Enter',' '].includes(event.key))return;
    event.preventDefault();
   }
-  activityArea=control.dataset.area||control.dataset.activityArea;
+  activityArea=control.dataset.area||control.dataset.activityArea;filteredTrails.delete(activities);
   renderActivities();
+  animateFilteredEntry(activities);
  }
  activities.addEventListener('click',chooseActivityArea);
  activityMap.addEventListener('keydown',chooseActivityArea);
  activities.addEventListener('change',event=>{
   const input=event.target;
-  if(input===activityKind)activityArea=null;
+  if(input===activityKind){activityArea=null;filteredTrails.delete(activities);}
   const {activityRecord,activityMedal}=input.dataset;
   if(!activityRecord&&!activityMedal){renderActivities();return;}
   if(activityMedal){
@@ -765,7 +769,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.40',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.41',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -796,8 +800,8 @@
    if(atlasReady)labels.insertAdjacentHTML('afterbegin',`<g class="atlas-root-leaders guide-label-leader" pointer-events="none" aria-hidden="true">${leaders.join('')}</g>`);
   }
  }
- atlasToggle.onclick=()=>{atlasReady=!atlasReady;setAtlasRoot();atlasToggle.textContent=atlasReady?'Schematische kaart gebruiken':'Geografische kaart gebruiken';renderAreaGuide();};
- const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · communitycoördinaten · regiocontouren: indicatief, op referentiekaart gebaseerd';renderAreaGuide();};
+ atlasToggle.onclick=()=>{atlasReady=!atlasReady;setAtlasRoot();atlasToggle.textContent=atlasReady?'Schematische kaart gebruiken':'Geografische kaart gebruiken';renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();};
+ const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · communitycoördinaten · regiocontouren: indicatief, op referentiekaart gebaseerd';renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();};
  atlasProbe.onerror=()=>{atlasStatus.textContent='Atlas niet beschikbaar; schematische kaart actief.';};
  atlasProbe.src=atlasURL;
  const guideResults=areaGuide.querySelector('.guide-results');
@@ -961,8 +965,8 @@
   for(const node of trail)frame=fit(geoDescendantPoints(node),Math.max(18,30-node.key.split('.').length*4),65,frame);
   return frame;
  }
- function guideCamera(region,trail){
-  let x=250,y=215,scale=1,nodes=guideVisibleBranches;
+ function guideCamera(region,trail,roots=guideVisibleBranches){
+  let x=250,y=215,scale=1,nodes=roots;
   trail.forEach((node,depth)=>{
    const [px,py]=guideMarkerPosition(region,nodes,nodes.findIndex(n=>n.key===node.key),depth);
    const next=scale*1.65;
@@ -972,8 +976,8 @@
   });
   return `translate(250 215) scale(${scale}) translate(${-x} ${-y})`;
  }
- function guideLayerMap(region,nodes,remaining,selectedLeaf){
-  const cameraTrail=selectedLeaf?guideTrail.slice(0,-1):guideTrail;
+ function guideLayerMap(region,nodes,remaining,selectedLeaf,trail=guideTrail,roots=guideVisibleBranches){
+  const cameraTrail=selectedLeaf?trail.slice(0,-1):trail;
   const geo=atlasReady?geoFrame(region,cameraTrail):null;
   const art=guideShapes[region.id]||[];
   const cols=nodes.length>8?3:2;
@@ -998,7 +1002,7 @@
     <path d="M0 0H10M0 0V12" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
    </pattern></defs>
    <rect width="500" height="430" fill="${water}"/>
-   <g class="guide-layer-art" aria-hidden="true" transform="${geo?'':guideCamera(region,cameraTrail)}">
+   <g class="guide-layer-art" aria-hidden="true" transform="${geo?'':guideCamera(region,cameraTrail,roots)}">
     ${atlasReady?`<svg width="500" height="430" viewBox="${geo.join(' ')}" preserveAspectRatio="xMidYMid slice"><image href="${atlasURL}" width="440" height="680" preserveAspectRatio="none"/>${regionOutline(region.id,region.color)}</svg>`:art.length?art.map(([,,,fill,shape])=>`<path class="guide-terrain guide-terrain--${region.id}" fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
     regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
     ${!atlasReady&&art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#ffe4bf" stroke-width="2.4" opacity=".8"/>`:''}
@@ -1022,6 +1026,37 @@
     </g>`;
    }).join('')}
   </svg>`;
+ }
+ function animateFilteredEntry(view){const map=view.querySelector('.filtered-map-panel:not([hidden]) svg');if(map&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches)map.animate([{transform:'scale(.8)',opacity:.3},{transform:'scale(1)',opacity:1}],{duration:580,easing:'cubic-bezier(.4,0,.2,1)'});}
+ const filteredTrails=new Map();
+ function filteredMap(view,root,area,items,belongs,done){
+  const region=areas.find(a=>a.id===area);
+  let panel=root.parentElement.querySelector('.filtered-map-panel');
+  if(!panel){panel=document.createElement('div');panel.className='filtered-map-panel';root.after(panel);}
+  root.hidden=!!region;panel.hidden=!region;
+  if(!region){panel.replaceChildren();return ()=>true;}
+  const byKey=new Map();
+  for(const item of items){if(!belongs(item,area))continue;
+   const targets=[item,...readingLocations(item)].flatMap(place=>guideFindTargets(place.sourceLocation,new Set([area]))).filter(t=>t.region===area);
+   for(const key of new Set(targets.map(t=>t.node.key))){if(!byKey.has(key))byKey.set(key,[]);byKey.get(key).push(item);}
+  }
+  const roots=core.compactGuide(guideBranches[area],byKey),trail=[];let candidates=roots;
+  for(const key of filteredTrails.get(view)||[]){const node=candidates.find(n=>n.key===key);if(!node)break;trail.push(node);candidates=node.children;}
+  const selected=trail.at(-1),leaf=selected&&!selected.children.length?selected:null;
+  const nodes=leaf?(trail.at(-2)?.children||roots):candidates;
+  panel.innerHTML=`<nav class="guide-map-navigation"><button type="button" class="guide-back-button" data-filter-back><span class="guide-back-arrow" aria-hidden="true">←</span><span><small>Een niveau terug</small><strong>${esc(trail.length?(trail.at(-2)?.name||region.name):'Leonida')}</strong></span></button></nav><h2 class="map-result-heading">${[region.name,...trail.map(n=>n.name)].map(esc).join(' › ')}</h2><div class="guide-map-stage">${guideLayerMap(region,nodes,n=>n.items.filter(i=>!i.referenceOnly&&!done(i)).length,leaf,trail,roots)}</div>`;
+  const pattern=panel.querySelector('pattern[id="guide-layer-grid"]');if(pattern){const id=view===collectibles?'collect-layer-grid':'activity-layer-grid';pattern.id=id;panel.querySelectorAll('[fill="url(#guide-layer-grid)"]').forEach(el=>el.setAttribute('fill',`url(#${id})`));}
+  panel.onclick=e=>{const back=e.target.closest('[data-filter-back]'),marker=e.target.closest('[data-guide-node]');if(!back&&!marker)return;
+   const old=panel.querySelector('svg.guide-layer-map');const copy=old?.cloneNode(true);let keys=trail.map(n=>n.key);let zoom=true;
+   if(back){if(keys.length)keys.pop();else{if(view===collectibles)collectibleArea=null;else activityArea=null;}}
+   else{const node=nodes.find(n=>n.key===marker.dataset.guideNode);if(!node)return;if(leaf)keys.pop();keys.push(node.key);zoom=!!node.children.length;}
+   filteredTrails.set(view,keys);if(view===collectibles)renderCollectibles();else renderActivities();
+   const map=panel.hidden?root.querySelector('svg.leonida-map'):panel.querySelector('svg.guide-layer-map');
+   if(zoom&&map&&copy&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){map.animate([{transform:back?'scale(1.3)':'scale(.8)',opacity:.35},{transform:'scale(1)',opacity:1}],{duration:580,easing:'cubic-bezier(.4,0,.2,1)'});}
+  };
+  panel.onkeydown=e=>{if(e.target.matches('[data-guide-node]')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}};
+  const ids=selected?new Set(selected.items.map(i=>i.id)):null;
+  return item=>!ids||ids.has(item.id);
  }
  let guideArea=null,guideTrail=[],guideOpenOnly=true;
  let guideHasChildren=()=>false,guideVisibleBranches=[];
