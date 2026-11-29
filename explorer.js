@@ -15,7 +15,12 @@
  const evidenceLegend=`<div class="evidence-legend" aria-label="Bronstatus"><span>${evidenceIcon(1)} Vermeld in bronnen</span><span>${evidenceIcon(2)} Bevestigd in het spel</span></div>`;
  const lastChapter=5;
  const {added,overrides,info,coverage}=window.EXPLORER_RELEASE_ADDITIONS;
- const trusted=[...window.EXPLORER_DISCOVERIES.map(item=>overrides[item.id]||item),...added];
+ const countyRegion=item=>{
+  if(!/\b(?:Leonard County|Belville|Waning Sands|Lake Leonida|Richard Barebone State Park|Little Hardin Island|Leith River)\b/i.test(item.sourceLocation||''))return item;
+  const remap=a=>a==='city'?'ambrosia':a;
+  return {...item,area:remap(item.area)||'ambrosia',extraArea:remap(item.extraArea),additionalAreas:item.additionalAreas?.map(remap)};
+ };
+ const trusted=[...window.EXPLORER_DISCOVERIES.map(item=>overrides[item.id]||item),...added].map(countyRegion);
  const initial=()=>({chapter:1,area:null,custom:[],checked:[],notes:{}});
  let model=initial(),page='start';
  function validModel(input){return core.validateModel(input?.items?core.migrateLegacy(input):input,areas,types,trusted)}
@@ -26,7 +31,7 @@
  const legacy=cats.flatMap(c=>c.tasks.map(t=>({...t,area:['city','keys','grass'].includes(c.id)?c.id:null,category:/screenshot|herinnering|uitzicht|favoriete|omgeving/.test((t.title+' '+t.detail).toLowerCase())?'sights':'activities',chapter:1,source:'',type:'personal'})));
  const activeDiscoveries=trusted.filter(item=>!item.pendingActivity&&item.category!=='trophies');
  const activeReferences=info.filter(item=>!item.pendingActivity&&!item.collection?.includes('gidsverwijzingen')&&!item.collection?.includes('alternatieve vindplekken'));
- const alternateReadings=info.filter(item=>item.collection?.includes('alternatieve vindplekken'));
+ const alternateReadings=info.map(countyRegion).filter(item=>item.collection?.includes('alternatieve vindplekken'));
  const readingTitleKey=title=>title.normalize('NFD').toLowerCase().replace(/\(?issue\s+\d+\)?/g,'').replace(/[^a-z0-9]/g,'');
  function readingLocations(item){
   if(!item.readingId)return [];
@@ -751,7 +756,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.19',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.20',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -770,7 +775,7 @@
   }
  }
  atlasToggle.onclick=()=>{atlasReady=!atlasReady;setAtlasRoot();atlasToggle.textContent=atlasReady?'Schematische kaart gebruiken':'Geografische kaart gebruiken';renderAreaGuide();};
- const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · indicatieve labels en onbevestigde regiogrenzen';renderAreaGuide();};
+ const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · communitycoördinaten (indicatief) en onbevestigde regiogrenzen';renderAreaGuide();};
  atlasProbe.onerror=()=>{atlasStatus.textContent='Atlas niet beschikbaar; schematische kaart actief.';};
  atlasProbe.src=atlasURL;
  const guideResults=areaGuide.querySelector('.guide-results');
@@ -819,12 +824,8 @@
     ['Rialto Islands','Catalan Island|Vespucci Island|Casanova Island'],
     ['Overige eilanden in de baai','Starfish Island|Waxman Island']
    ]],
-   ['VCIA',[['Luchthaven en omgeving','Luchthaventerminal|Vliegveldterrein']]],
-   ['Leonard County',[
-    ['Steden','Belville|Waning Sands'],
-    ['Noord en aan het meer','North Leonard County|Lake Leonida|Richard Barebone State Park|Little Hardin Island'],
-    ['Zuid en aan de rivier','South Leonard County|Leith River']
-   ]]
+   ['VCIA',[['Luchthaven en omgeving','Luchthaventerminal|Vliegveldterrein']]]
+
   ],
   keys:[
    ['Oostelijke Keys',[['Key Lento','Key Lento|Gambit Bay'],['Eilanden en zeestraten','Shoeless Keys|Corsair Key|Peregrine Bay|Leonida Straits']]],
@@ -843,7 +844,12 @@
   ],
   ambrosia:[
    ['Stad en omgeving',[['Ambrosia-stad','Ambrosia|Hog Stars Garage|The Thirsty Wolf Biker Clubhouse|Police Impound'],['Rodeo en racecircuit','Ambrosia Rodeo Association|Ambrosia Raceway Park']]],
-   ['Industrie en landbouw',[['Raffinaderij','Allied Crystal'],['Boerderijen en landgoederen','Tucker’s Citrus Farms|Chateau Cellerica']]]
+   ['Industrie en landbouw',[['Raffinaderij','Allied Crystal'],['Boerderijen en landgoederen','Tucker’s Citrus Farms|Chateau Cellerica']]],
+   ['Leonard County',[
+    ['Steden','Belville|Waning Sands'],
+    ['Noord en aan het meer','North Leonard County|Lake Leonida|Richard Barebone State Park|Little Hardin Island'],
+    ['Zuid en aan de rivier','South Leonard County|Leith River']
+   ]]
   ],
   kalaga:[
    ['Mount Kalaga National Park',[['Park en zuidwestelijke rand','Mount Kalaga Visitor Center|Zephyr Islands|South West Lummox County']]],
@@ -898,7 +904,7 @@
   keys:[[367,118],[151,302]],
   grass:[[299,135],[152,327],[96,220],[145,69]],
   port:[[216,209],[137,320],[303,108]],
-  ambrosia:[[310,118],[170,292]],
+  ambrosia:[[310,118],[170,292],[365,260]],
   kalaga:[[210,214],[88,125],[207,60],[340,132],[401,248]]
  };
  // Schematic camera: keep the background zoomed while labels stay readable.
@@ -907,6 +913,9 @@
   const cols=nodes.length>8?3:2, row=Math.floor(index/cols),col=index%cols;
   return [(col+1)*500/(Math.min(cols,nodes.length-row*cols)+1),(row+1)*430/(Math.ceil(nodes.length/cols)+1)];
  }
+ const atlasGeoPoints={"Abismo Key": [160.25, 646.36], "Allied Crystal": [235.54, 235.71], "Ambrosia": [233.29, 220.07], "Ambrosia Raceway Park": [232.6, 198.59], "Balsero": [272.35, 349.15], "Bayside": [320.14, 334.02], "Belpoint": [65.94, 390.97], "Belville": [286.48, 264.25], "Big Pine": [153.32, 435.87], "Bluegrass": [248.12, 462.92], "Bobcat Bight": [89.12, 421.73], "Bobcat Key": [115.83, 447.21], "Boone Speedway": [228.59, 498.04], "Borrachero Sound": [61.43, 270.03], "Buckskin Swamp": [203.4, 318.74], "Capri": [102.21, 365.14], "Capri Sound": [61.88, 339.0], "Catalan Key": [323.25, 446.25], "Corsair Key": [290.65, 541.82], "Cottonmouth Lake": [215.69, 551.37], "Crosstown": [311.1, 328.57], "Crude Islands": [50.39, 286.56], "Dalton Island": [390.45, 423.64], "Dawson Dam": [235.98, 117.07], "Decor District": [323.35, 292.74], "Downtown": [310.64, 377.8], "Draper Island": [90.59, 188.82], "Emerald River": [183.54, 298.73], "Emerald Springs": [188.69, 288.23], "Frampton Islands": [277.18, 63.81], "Gambit Bay": [239.29, 568.17], "Gloriana Key": [352.1, 428.27], "Goose Key": [111.19, 611.77], "Grassrivers Visitor Center": [242.95, 550.18], "Grayson": [141.92, 118.42], "Gullet Marsh": [209.0, 506.97], "Hamlet": [242.64, 493.62], "Hyde Island": [240.08, 42.04], "Kalaga Reservoir": [235.16, 120.94], "Kelly County": [162.24, 242.15], "Key Lento": [250.78, 591.6], "La Perle": [302.38, 317.27], "Lake Leonida": [266.37, 195.33], "Lake Tallaloko": [275.01, 105.92], "Leaf Links": [348.08, 279.1], "Leith River": [341.53, 217.45], "Leonard County": [296.45, 207.88], "Leonida Straits": [245.03, 671.5], "Little Cuba": [293.06, 368.48], "Little Hardin Island": [352.8, 133.92], "Manifest Canyon": [164.85, 180.56], "Maroon Key": [187.28, 628.08], "Marshland Animal Park": [212.19, 476.64], "Mile Zero Air Station": [98.65, 611.77], "Millport": [295.88, 129.79], "Millport Basin": [326.16, 116.47], "Moreau": [201.4, 76.26], "Moreau River": [244.68, 64.26], "Mount Kalaga National Park": [227.6, 92.57], "Nehrling River": [124.33, 388.84], "Ocean Beach": [391.45, 343.47], "Partridge Bay": [260.1, 38.34], "Peacock Bay": [292.4, 442.78], "Pelican River": [200.86, 492.59], "Peregrine Bay": [279.36, 503.66], "Permit Keys": [138.48, 610.16], "Port Gellhorn": [114.79, 230.68], "Port Vice City": [352.96, 391.1], "Rialto Islands": [350.02, 325.48], "Richard Barebone State Park": [329.51, 150.1], "Riquezas Keys": [60.73, 574.96], "Rockridge": [290.9, 341.71], "Saint Attaway Islands": [226.58, 54.09], "Salton": [285.07, 393.88], "San Malo Bay": [138.17, 106.69], "Shoeless Keys": [251.6, 554.04], "Southside": [273.16, 449.23], "Southwind": [119.57, 611.6], "Starfish Island": [357.92, 354.85], "Stockyard": [321.02, 305.56], "Tequesta": [302.5, 410.82], "Tequesta Retreat": [325.27, 412.86], "Tola Bay": [136.2, 447.96], "Tortoise Lake": [113.74, 359.55], "Vice Beach": [389.72, 330.34], "Waning Sands": [333.66, 235.17], "Washington Beach": [395.42, 296.42], "Washington Island": [382.0, 300.67], "Watson Bay": [164.86, 495.27], "Wetman Bay": [185.36, 550.71], "Wild Hog Point": [83.7, 247.22], "Zephyr Islands": [71.1, 159.69], "VCIA": [260.58, 399.39]};
+ function geoPoint(node){if(atlasGeoPoints[node.name])return atlasGeoPoints[node.name];const points=node.children.map(geoPoint).filter(Boolean);return points.length?[points.reduce((a,p)=>a+p[0],0)/points.length,points.reduce((a,p)=>a+p[1],0)/points.length]:null;}
+ function geoFrame(region,trail){const node=trail.at(-1);const nodes=node?node.children:guideBranches[region.id];const points=[...nodes.map(geoPoint),node&&geoPoint(node)].filter(Boolean);if(!points.length)return atlasFrames[region.id];const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);const w=Math.max(node?50:105,Math.max(...xs)-Math.min(...xs)+60,(Math.max(...ys)-Math.min(...ys)+50)*500/430);const h=w*430/500;return [(Math.min(...xs)+Math.max(...xs)-w)/2,(Math.min(...ys)+Math.max(...ys)-h)/2,w,h];}
  function guideCamera(region,trail){
   let x=250,y=215,scale=1,nodes=guideBranches[region.id];
   trail.forEach((node,depth)=>{
@@ -920,6 +929,7 @@
  }
  function guideLayerMap(region,nodes,remaining,selectedLeaf){
   const cameraTrail=selectedLeaf?guideTrail.slice(0,-1):guideTrail;
+  const geo=atlasReady?geoFrame(region,cameraTrail):null;
   const art=guideShapes[region.id]||[];
   const cols=nodes.length>8?3:2;
   const rows=Math.max(1,Math.ceil(nodes.length/cols));
@@ -932,22 +942,23 @@
     <path d="M0 0H10M0 0V12" fill="none" stroke="#ffebce" stroke-opacity=".36"/>
    </pattern></defs>
    <rect width="500" height="430" fill="${water}"/>
-   <g class="guide-layer-art" aria-hidden="true" transform="${guideCamera(region,cameraTrail)}">
-    ${atlasReady?`<svg width="500" height="430" viewBox="${atlasFrames[region.id].join(' ')}" preserveAspectRatio="xMidYMid slice"><image href="${atlasURL}" width="440" height="680" preserveAspectRatio="none"/></svg>`:art.length?art.map(([,,,fill,shape])=>`<path class="guide-terrain guide-terrain--${region.id}" fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
+   <g class="guide-layer-art" aria-hidden="true" transform="${geo?'':guideCamera(region,cameraTrail)}">
+    ${atlasReady?`<svg width="500" height="430" viewBox="${geo.join(' ')}" preserveAspectRatio="xMidYMid slice"><image href="${atlasURL}" width="440" height="680" preserveAspectRatio="none"/></svg>`:art.length?art.map(([,,,fill,shape])=>`<path class="guide-terrain guide-terrain--${region.id}" fill="${fill}" d="${shape}"/><path fill="url(#guide-layer-grid)" d="${shape}"/>`).join(''):
     regionArt?`<svg width="500" height="430" viewBox="${frame.join(' ')}" preserveAspectRatio="xMidYMid meet">${regionArt}</svg>`:''}
     ${!atlasReady&&art.length?`<path d="M32 350Q132 217 230 233T462 67M57 83Q144 167 230 233T425 355" fill="none" stroke="#ffe4bf" stroke-width="2.4" opacity=".8"/>`:''}
    </g>
    ${nodes.map((node,index)=>{
     const row=Math.floor(index/cols),col=index%cols;
     const rowSize=Math.min(cols,nodes.length-row*cols);
-    const [x,y]=guideMarkerPosition(region,nodes,index,cameraTrail.length);
+    const point=geo&&geoPoint(node);
+    const [x,y]=point?[Math.max(78,Math.min(422,(point[0]-geo[0])*500/geo[2])),Math.max(35,Math.min(395,(point[1]-geo[1])*430/geo[3]))]:guideMarkerPosition(region,nodes,index,cameraTrail.length);
     const width=cols===3?116:152;
     const words=node.name.split(' ');
     const split=Math.ceil(words.length/2);
     const lines=node.name.length>(cols===3?15:20)&&words.length>1?[words.slice(0,split).join(' '),words.slice(split).join(' ')]:[node.name];
     const total=remaining(node);
     const badgeWidth=Math.max(20,String(total).length*8+10);
-    return `<g class="guide-layer-marker${selectedLeaf?.key===node.key?' is-selected':''}" aria-pressed="${selectedLeaf?.key===node.key}" role="button" tabindex="0" data-guide-node="${node.key}" aria-label="${esc(node.name)}, ${total} openstaand" transform="translate(${x} ${y})">
+    return `<g class="guide-layer-marker${selectedLeaf?.key===node.key?' is-selected':''}" aria-pressed="${selectedLeaf?.key===node.key}" role="button" tabindex="0" data-guide-node="${node.key}" aria-label="${esc(node.name)}, ${total} openstaand${geo&&!point?', positie onbekend':''}" transform="translate(${x} ${y})">
      <rect class="guide-layer-label" x="${-width/2}" y="-19" width="${width}" height="38" rx="8"/>
      ${lines.map((line,i)=>`<text y="${lines.length===1?5:-3+i*15}">${esc(line)}</text>`).join('')}
      <g class="guide-map-badge" aria-hidden="true" transform="translate(${width/2-badgeWidth/2-2} -27)">
@@ -1137,7 +1148,7 @@
   window.scrollTo({top,behavior:'instant'});
  });
  home.querySelector('[data-page=progress]').insertAdjacentHTML('beforebegin','<button type="button" class="mode-card" data-page="area-guide"><strong>Gebiedsgids</strong><span>Bekijk wat je per gebied kunt vinden.</span></button>');
- main.prepend(nav,home,intro,explore,areaGuide,collectibles,activities,challenges,trophies,overview);journal.id='journal-view';
+ document.body.append(nav);main.prepend(home,intro,explore,areaGuide,collectibles,activities,challenges,trophies,overview);journal.id='journal-view';
  const editor=document.createElement('dialog');editor.id='discovery-editor';editor.innerHTML=`<button type="button" class="close" id="close-editor" aria-label="Sluiten">×</button><p class="eyebrow">VOEG JOUW VONDST TOE</p><h2>Eigen ontdekking</h2><p>Leg zelf vast wat je tegenkomt. Jouw hoofdstuk is de eerste beschikbaarheid voor deze persoonlijke checklist.</p><form class="entry-form" id="discovery-form"><label>Naam<input name="title" maxlength="150" required></label><label>Omschrijving<textarea name="detail" maxlength="2000"></textarea></label><div class="entry-columns"><label>Gebied<select name="area">${areas.map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join('')}</select></label><label>Categorie<select name="category">${exploreTypes.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select></label></div><label>Vanaf hoofdstuk<input name="chapter" type="number" min="1" max="99" step="1" required></label><label>Bronlink (optioneel)<input name="source" type="url" maxlength="1000" placeholder="https://…"></label><p id="entry-error" role="status"></p><button type="submit" class="primary">Ontdekking opslaan</button></form>`;document.body.append(editor);
  function go(next){if(!['start','intro','explore','area-guide','collectibles','activities','challenges','trophies','progress','journal'].includes(next))next='start';page=next;nav.hidden=false;if(more.open)more.close();activeTitle.textContent=({start:"Start",intro:"Introductie",explore:"Verkennen",collectibles:"Collectibles",activities:"Activiteiten","area-guide":"Gebiedsgids",challenges:"Uitdagingen",trophies:"Trofeeën",progress:"Voortgang",journal:"Fotodagboek"})[page];for(const [id,node] of Object.entries({start:home,intro,explore,'area-guide':areaGuide,collectibles,activities,challenges,trophies,progress:overview,journal}))node.hidden=id!==page;nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview();window.scrollTo({top:0,behavior:'instant'});}
  document.addEventListener('click',e=>{const target=e.target.closest('[data-page]');if(target){e.preventDefault();go(target.dataset.page)}});
