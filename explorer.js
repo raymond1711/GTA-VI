@@ -213,7 +213,7 @@
     </g>
   </g>
 </svg>`;
- const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div><div class="chapter-field"><label for="current-chapter">Ik speel hoofdstuk <output id="chapter-value" for="current-chapter">1</output></label><input id="current-chapter" type="range" min="1" max="${lastChapter}" step="1"><div class="chapter-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><small class="chapter-note">Je keuze blijft bewaard. Latere onderdelen blijven verborgen.</small></div><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · ATLAS</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#3c8998"></i>Water</span><span><i style="background:#b9a5ab"></i>Stad</span><span><i style="background:#79a684"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Gebiedsgrenzen en wegen zijn indicatief.</p><div id="chosen-area"></div>`;
+ const explore=document.createElement('section');explore.id='explorer-view';explore.innerHTML=`<header class="page-heading page-heading--explore"><p class="eyebrow">VOLG JE NIEUWSGIERIGHEID</p><h1>Verkennen</h1></header>${evidenceLegend}<div class="chapter-panel"><div id="chapter-stats" class="chapter-stats"></div></div><div class="map-wrap"><div class="map-caption"><span>KIES EEN GEBIED</span><span>LEONIDA · ATLAS</span></div>${leonidaMap}</div><div class="map-legend"><span><i style="background:#3c8998"></i>Water</span><span><i style="background:#b9a5ab"></i>Stad</span><span><i style="background:#79a684"></i>Natuur</span></div><p class="map-note">Kies een gebied op de kaart. Gebiedsgrenzen en wegen zijn indicatief.</p><div id="chosen-area"></div>`;
  const missionHub=document.createElement('section');missionHub.id='mission-hub';missionHub.className='mission-hub';missionHub.setAttribute('aria-label','Missies en overvallocaties in alle gebieden');explore.querySelector('.map-wrap').before(missionHub);
  const overview=document.createElement('section');overview.id='progress-view';
  const collectibles=document.createElement('section');
@@ -842,10 +842,10 @@
     ['Centrum en west','Downtown|Little Cuba|Salton'],
     ['Zuidelijke wijken','Southside|Peacock Bay|Peacock Estates|Tequesta|Tequesta Retreat'],
     ['Haven en Catalan Bay','Port Vice City|Catalan Key|Gloriana Key|Dalton Island'],
-    ['Zuidwestelijke rand','Hamlet|Boone Speedway|Bluegrass']
+    ['Zuidwestelijke rand','Hamlet|Boone Speedway|Bluegrass|Police Impound – Hamlet']
    ]],
    ['Vice Beach',[
-    ['Strandwijken','Ocean Beach|Washington Beach'],
+    ['Strandwijken','Ocean Beach|Washington Beach|Police Impound – Ocean Beach'],
     ['Noordelijke eilanden','Washington Island|Oldby Island|Penmarch Isle'],
     ['Rialto Islands','Catalan Island|Vespucci Island|Casanova Island'],
     ['Overige eilanden in de baai','Starfish Island|Waxman Island']
@@ -854,7 +854,7 @@
 
   ],
   keys:[
-   ['Oostelijke Keys',[['Key Lento','Key Lento|Gambit Bay'],['Eilanden en zeestraten','Shoeless Keys|Corsair Key|Peregrine Bay|Leonida Straits']]],
+   ['Oostelijke Keys',[['Key Lento','Key Lento|Gambit Bay|Police Impound – Key Lento'],['Eilanden en zeestraten','Shoeless Keys|Corsair Key|Peregrine Bay|Leonida Straits']]],
    ['Westelijke Keys',[['Southwind en de baaien','Southwind|Permit Keys|Maroon Key|Abismo Key|Leonida Bay'],['Uiteinde van de eilandketen','Riquezas Keys|Goose Key|Mile Zero Air Station']]]
   ],
   grass:[
@@ -864,13 +864,13 @@
   ],
   port:[
    ['Capri en Belpoint',[['Capri en Belpoint','Capri|Belpoint|Capri Sound|Tortoise Lake']]],
-   ['Port Gellhorn',[['Port Gellhorn','Port Gellhorn|Gellhorn'],['Kustplaatsen','Wild Hog Point|Borrachero Sound']]],
+   ['Port Gellhorn',[['Port Gellhorn','Port Gellhorn|Gellhorn|Police Impound – Port Gellhorn'],['Kustplaatsen','Wild Hog Point|Borrachero Sound']]],
    ['Kust en eilanden',[['Crude Islands en The Sandbars','Crude Islands|The Sandbars'],['Draper Island','Draper Island|Draper Bay']]],
-   ['Kelly County',[['North Kelly County','Frogswater|Manifest Canyon'],['South Kelly County','Buckskin Swamp|Emerald River|Emerald Springs']]]
+   ['Kelly County',[['North Kelly County','Frogswater|Manifest Canyon'],['South Kelly County','Buckskin Swamp|Emerald River|Emerald Springs|Tucker’s Citrus Farms']]]
   ],
   ambrosia:[
    ['Stad en omgeving',[['Ambrosia-stad','Ambrosia|Hog Stars Garage|The Thirsty Wolf Biker Clubhouse|Police Impound'],['Rodeo en racecircuit','Ambrosia Rodeo Association|Ambrosia Raceway Park']]],
-   ['Industrie en landbouw',[['Raffinaderij','Allied Crystal'],['Boerderijen en landgoederen','Tucker’s Citrus Farms|Chateau Cellerica']]],
+   ['Industrie en landbouw',[['Raffinaderij','Allied Crystal'],['Boerderijen en landgoederen','Chateau Cellerica']]],
    ['Leonard County',[
     ['Steden','Belville|Waning Sands'],
     ['Noord en aan het meer','North Leonard County|Lake Leonida|Richard Barebone State Park|Little Hardin Island'],
@@ -896,13 +896,13 @@
  function normalizeGuidePlace(value){
   return String(value||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  }
- function makeGuideBranches(areas){
-  return areas.map(([name,sections],areaIndex)=>({name,key:String(areaIndex),children:sections.map(([name,places],sectionIndex)=>{
+ function makeGuideBranches(areas,region){
+  return areas.map(([name,sections],areaIndex)=>({name,region,key:String(areaIndex),children:sections.map(([name,places],sectionIndex)=>{
    const key=areaIndex+'.'+sectionIndex;
-   return {name,key,children:places.split('|').map((name,index)=>({name,key:key+'.'+index,children:[]}))};
+   return {name,region,key,children:places.split('|').map((name,index)=>({name,region,key:key+'.'+index,children:[]}))};
   })}));
  }
- const guideBranches=Object.fromEntries(Object.entries(guideTree).map(([region,areas])=>[region,makeGuideBranches(areas)]));
+ const guideBranches=Object.fromEntries(Object.entries(guideTree).map(([region,areas])=>[region,makeGuideBranches(areas,region)]));
  function guideNodes(nodes){
   return nodes.flatMap(node=>[node,...guideNodes(node.children)]);
  }
@@ -947,9 +947,11 @@
  const atlasShorelines={"Goose Key":[[82.5,623.5],[87.0,615.5],[91.0,602.5],[95.5,591.5],[103.5,584.0],[106.5,577.0],[112.5,574.0],[118.5,576.5],[123.5,584.0],[125.5,591.0],[132.0,597.5],[132.5,604.0],[126.5,610.0],[127.0,616.5],[123.0,627.0],[116.5,631.5],[107.0,635.0],[97.5,633.0],[89.0,630.5]],"Key Lento":[[225.5,614.5],[231.5,607.0],[239.5,599.5],[245.5,591.5],[249.5,581.5],[255.5,575.5],[261.5,569.5],[263.5,562.5],[266.0,555.0],[271.5,554.5],[276.5,560.0],[277.0,566.5],[271.5,575.0],[266.0,580.5],[262.0,590.0],[254.0,599.0],[244.5,607.5],[235.5,614.0],[228.5,617.0]],"Vice Beach":[[375.0,263.0],[381.0,266.5],[386.5,274.0],[394.0,279.5],[400.0,286.5],[405.0,290.5],[407.0,300.5],[410.5,310.0],[410.5,324.0],[408.5,336.0],[407.5,349.5],[408.0,365.0],[409.5,379.0],[408.5,395.5],[402.0,387.5],[395.0,381.0],[389.0,373.5],[383.5,365.5],[380.0,355.5],[378.0,345.0],[374.5,335.5],[376.0,327.5],[381.0,317.5],[382.0,308.0],[379.5,301.0],[383.5,296.0],[382.0,287.0],[378.0,280.5],[373.0,272.5]]};
  function shorelineShape(name,color){const p=atlasShorelines[name];return p?`<polygon points="${p.map(v=>v.join(',')).join(' ')}" fill="${color}" fill-opacity=".035" stroke="${color}" stroke-width="1.25" stroke-linejoin="round" vector-effect="non-scaling-stroke" pointer-events="none"/>`:"";}
  function shorelineNode(node,color){return shorelineShape(node.name,color)||node.children.map(n=>shorelineNode(n,color)).join('');}
- function geoPoint(node){if(atlasGeoPoints[node.name])return atlasGeoPoints[node.name];const points=node.children.map(geoPoint).filter(Boolean);return points.length?[points.reduce((a,p)=>a+p[0],0)/points.length,points.reduce((a,p)=>a+p[1],0)/points.length]:null;}
+ const importedGeoPoints={"city":[296.36,368.66],"city/0":[302.38,391.1],"city/0/0":[306.49,317.27],"city/0/0/0":[302.38,317.27],"city/0/0/1":[272.35,349.15],"city/0/0/2":[290.9,341.71],"city/0/0/3":[321.02,305.56],"city/0/0/4":[311.1,328.57],"city/0/0/5":[320.14,334.02],"city/0/0/6":[323.36,292.74],"city/0/0/7":[348.08,279.1],"city/0/0/8":[299.09,316.37],"city/0/0/9":[306.49,308.44],"city/0/0/10":[254.98,325.55],"city/0/1":[293.06,377.8],"city/0/1/0":[310.64,377.8],"city/0/1/1":[293.06,368.48],"city/0/1/2":[285.07,393.88],"city/0/2":[292.4,442.78],"city/0/2/0":[273.16,449.23],"city/0/2/1":[292.4,442.78],"city/0/2/2":[291.51,462.88],"city/0/2/3":[302.5,410.82],"city/0/2/4":[325.27,412.86],"city/0/3":[352.53,425.96],"city/0/3/0":[352.96,391.1],"city/0/3/1":[323.26,446.25],"city/0/3/2":[352.1,428.27],"city/0/3/3":[390.45,423.64],"city/0/4":[243.21,495.83],"city/0/4/0":[242.64,493.62],"city/0/4/1":[228.59,498.04],"city/0/4/2":[248.12,462.92],"city/1":[395.0,330.0],"city/1/0":[391.45,343.47],"city/1/0/0":[391.45,343.47],"city/1/0/1":[395.42,296.42],"city/1/1":[380.49,300.67],"city/1/1/0":[382.0,300.67],"city/1/1/1":[380.49,303.46],"city/1/1/2":[361.62,291.92],"city/1/2":[350.02,325.48],"city/1/2/0":[335.33,323.37],"city/1/2/1":[348.96,326.68],"city/1/2/2":[359.48,316.36],"city/1/3":[352.62,358.94],"city/1/3/0":[357.92,354.85],"city/1/3/1":[347.32,363.02],"city/2":[260.58,399.39],"city/2/0":[245.46,399.08],"city/2/0/0":[254.21,401.28],"city/2/0/1":[236.71,396.88],"keys":[198.0,601.0],"keys/0":[251.6,568.17],"keys/0/0":[254.0,587.0],"keys/0/0/0":[254.0,587.0],"keys/0/0/1":[239.29,568.17],"keys/0/1":[271.12,547.93],"keys/0/1/0":[251.6,554.04],"keys/0/1/1":[290.65,541.82],"keys/0/1/2":[292.47,525.41],"keys/0/1/3":[245.03,671.5],"keys/1":[129.02,610.88],"keys/1/0":[148.28,611.6],"keys/1/0/0":[119.57,611.6],"keys/1/0/1":[138.48,610.16],"keys/1/0/2":[187.28,628.08],"keys/1/0/3":[160.25,646.36],"keys/1/0/4":[148.28,545.21],"keys/1/1":[98.65,607.0],"keys/1/1/0":[60.74,574.96],"keys/1/1/1":[107.0,607.0],"keys/1/1/2":[98.65,611.77],"grass":[229.23,521.91],"grass/0":[209.0,506.97],"grass/0/0":[209.0,523.0],"grass/0/0/0":[215.69,551.37],"grass/0/0/1":[185.36,550.71],"grass/0/0/2":[209.0,506.97],"grass/0/0/3":[200.86,492.59],"grass/0/0/4":[233.0,523.0],"grass/0/1":[204.1,478.72],"grass/0/1/0":[242.95,550.18],"grass/0/1/1":[196.0,480.79],"grass/0/1/2":[136.2,447.96],"grass/0/1/3":[212.19,476.64],"grass/1":[114.56,429.43],"grass/1/0":[164.86,495.27],"grass/1/0/0":[164.86,495.27],"grass/1/0/1":[114.56,429.43],"grass/1/0/2":[89.12,421.73],"grass/2":[153.07,416.01],"grass/2/0":[153.07,416.01],"grass/2/0/0":[153.33,435.87],"grass/2/0/1":[124.33,388.84],"grass/2/0/2":[153.07,416.01],"port":[114.79,230.68],"port/0":[84.07,362.34],"port/0/0":[84.07,362.34],"port/0/0/0":[102.21,365.14],"port/0/0/1":[65.94,390.97],"port/0/0/2":[61.88,339.0],"port/0/0/3":[113.74,359.55],"port/1":[114.79,230.68],"port/1/0":[114.79,230.68],"port/1/0/0":[114.79,230.68],"port/1/0/1":[136.54,296.0],"port/1/1":[69.83,259.9],"port/1/1/0":[78.23,249.76],"port/1/1/1":[61.43,270.03],"port/2":[68.36,236.3],"port/2/0":[35.81,269.35],"port/2/0/0":[50.39,286.56],"port/2/0/1":[21.23,252.14],"port/2/1":[90.59,188.82],"port/2/1/0":[90.59,188.82],"port/2/1/1":[86.33,220.45],"port/3":[162.24,242.15],"port/3/0":[172.96,204.82],"port/3/0/0":[181.08,229.08],"port/3/0/1":[164.85,180.56],"port/3/1":[188.69,298.73],"port/3/1/0":[203.4,318.74],"port/3/1/1":[183.54,298.73],"port/3/1/2":[188.69,288.23],"ambrosia":[233.3,220.07],"ambrosia/0":[235.3,216.41],"ambrosia/0/0":[238.6,220.22],"ambrosia/0/0/0":[233.3,220.07],"ambrosia/0/0/1":[239.9,220.36],"ambrosia/0/0/2":[264.7,226.28],"ambrosia/0/0/3":[237.29,212.75],"ambrosia/0/1":[229.0,202.53],"ambrosia/0/1/0":[225.39,206.47],"ambrosia/0/1/1":[232.6,198.59],"ambrosia/1":[235.54,245.33],"ambrosia/1/0":[235.54,235.71],"ambrosia/1/0/0":[235.54,235.71],"ambrosia/1/1":[242.14,253.68],"ambrosia/2":[296.45,207.88],"ambrosia/2/0":[310.08,249.71],"ambrosia/2/0/0":[286.48,264.25],"ambrosia/2/0/1":[333.67,235.17],"ambrosia/2/1":[297.94,147.58],"ambrosia/2/1/0":[261.18,145.07],"ambrosia/2/1/1":[266.37,195.33],"ambrosia/2/1/2":[329.51,150.1],"ambrosia/2/1/3":[352.8,133.92],"ambrosia/2/2":[303.05,252.05],"ambrosia/2/2/0":[264.58,286.65],"ambrosia/2/2/1":[341.53,217.45],"kalaga":[210.0,145.0],"kalaga/0":[227.6,92.57],"kalaga/0/0":[152.07,137.06],"kalaga/0/0/0":[224.0,116.31],"kalaga/0/0/1":[71.1,159.69],"kalaga/0/0/2":[152.07,137.06],"kalaga/1":[141.92,106.69],"kalaga/1/0":[141.92,106.69],"kalaga/1/0/0":[141.92,118.42],"kalaga/1/0/1":[138.17,106.69],"kalaga/1/0/2":[150.63,71.62],"kalaga/2":[208.0,62.7],"kalaga/2/0":[201.4,64.26],"kalaga/2/0/0":[208.0,62.7],"kalaga/2/0/1":[201.4,76.26],"kalaga/2/0/2":[244.68,64.26],"kalaga/2/0/3":[180.65,44.94],"kalaga/2/0/4":[196.25,80.86],"kalaga/2/1":[233.33,48.06],"kalaga/2/1/0":[240.08,42.04],"kalaga/2/1/1":[226.58,54.09],"kalaga/3":[263.38,90.87],"kalaga/3/0":[249.68,111.5],"kalaga/3/0/0":[275.02,105.92],"kalaga/3/0/1":[263.38,90.87],"kalaga/3/0/2":[235.16,120.94],"kalaga/3/0/3":[235.98,117.07],"kalaga/3/1":[277.18,63.81],"kalaga/3/1/0":[280.71,85.78],"kalaga/3/1/1":[260.1,38.34],"kalaga/3/1/2":[277.18,63.81],"kalaga/4":[295.88,129.79],"kalaga/4/0":[311.02,123.13],"kalaga/4/0/0":[295.88,129.79],"kalaga/4/0/1":[326.16,116.47],"Gellhorn International Raceway":[106.16,285.33],"nieuw/impound/hamlet":[243.78,504.37],"nieuw/impound/port-gellhorn":[123.8,258.04],"nieuw/impound/ocean-beach":[383.2,357.33],"nieuw/impound/key-lento":[239.33,607.19],"port/3/1/3":[206.51,262.04],"ambrosia/1/1/0":[277.77,245.33],"city/0/4/3":[243.78,504.37],"city/1/0/2":[383.2,357.33],"keys/0/0/2":[239.33,607.19],"port/1/0/2":[123.8,258.04]};
+ function directGeoPoint(node){return importedGeoPoints[node.region+"/"+node.key.replaceAll(".","/")]||atlasGeoPoints[node.name];}
+ function geoPoint(node){if(directGeoPoint(node))return directGeoPoint(node);const points=node.children.map(geoPoint).filter(Boolean);return points.length?[points.reduce((a,p)=>a+p[0],0)/points.length,points.reduce((a,p)=>a+p[1],0)/points.length]:null;}
  // Geographic camera always contains every known descendant; unknown branches retain parent frame.
- function geoDescendantPoints(node){return [atlasGeoPoints[node.name],...node.children.flatMap(geoDescendantPoints)].filter(Boolean);}
+ function geoDescendantPoints(node){return [directGeoPoint(node),...node.children.flatMap(geoDescendantPoints)].filter(Boolean);}
  function geoFrame(region,trail){
   let frame=[0,0,440,440*430/500];
   const fit=(points,padding,minWidth,parent)=>{
@@ -990,7 +992,7 @@
   const anchors=nodes.map((node,index)=>{const p=geo&&geoPoint(node);return p?[(p[0]-geo[0])*500/geo[2],(p[1]-geo[1])*430/geo[3]]:(guideMarkerPosition(region,nodes,index,cameraTrail.length)||[250,215]);});
   const known=nodes.map((node,i)=>!geo||geoPoint(node)?i:-1).filter(i=>i>=0);
   const unknown=nodes.map((node,i)=>geo&&!geoPoint(node)?i:-1).filter(i=>i>=0);
-  const positions=core.layoutMapLabels(known.map(i=>anchors[i]),width);
+  const positions=core.layoutMapLabels(known.map(i=>anchors[i]),width)||known.map(i=>[Math.max(width/2,Math.min(500-width/2,anchors[i][0])),Math.max(39,Math.min(407,anchors[i][1]))]);
   const overflow=!positions;
   const placed=[];
   known.forEach((i,j)=>placed[i]=positions?positions[j]:[(j%3+.5)*500/3,469+Math.floor(j/3)*62]);
@@ -1075,7 +1077,7 @@
   for(const item of visible){
    const knownRegions=new Set(areas.filter(area=>collectibleInArea(item,area.id)).map(area=>area.id));
    const matches=[item,...readingLocations(item)].flatMap(place=>{
-    const fromLocation=guideFindTargets(place.sourceLocation,knownRegions);
+    const fromLocation=guideFindTargets(place.id==='guide-loot-stick-up-candidate-tuckers-citrus-farms'||place.id==='excel-86db7b1db80f35a2fda3'?'Tucker’s Citrus Farms':place.sourceLocation,knownRegions);
     if(fromLocation.length)return fromLocation;
     const fromDetail=guideFindTargets([place.title,place.detail].filter(Boolean).join(' '),knownRegions)
      .filter(target=>knownRegions.has(target.region));
@@ -1102,9 +1104,10 @@
   const remaining=items=>items.filter(item=>!done(item)).length;
   if(!region){
    showRemainingByArea(guideMap,core.unique(visible),(item,id)=>rootMembership.get(item.id)?.has(id),done);
+   for(const el of guideMap.querySelectorAll('.map-region[data-area]'))el.style.display=visible.some(item=>rootMembership.get(item.id)?.has(el.dataset.area))?'':'none';
    guideResults.innerHTML=chooseAreaPrompt;return;
   }
-  guideVisibleBranches=core.compactGuide(branches,byKey);
+  guideVisibleBranches=core.compactGuide(branches,byKey,true,true);
   // Rebind navigation after chapter/data changes; never keep obsolete projected nodes.
   const nextTrail=[];let candidates=guideVisibleBranches;
   for(const old of guideTrail){const current=candidates.find(n=>n.key===old.key);if(!current)break;nextTrail.push(current);candidates=current.children;}
@@ -1187,7 +1190,7 @@
   }
   renderAreaGuide();
   const map=guideResults.querySelector('.guide-map-stage svg')||(!guideArea?guideMap:null);
-  if(map&&!selectionOnly&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  if(map&&!selectionOnly){
    const stage=map.parentElement;
    stage.classList.add('guide-transition-stage');
    previousImage.removeAttribute('id');
@@ -1202,7 +1205,7 @@
    previousImage.classList.add('guide-transition-old');
    previousImage.style.transformOrigin=origin;
    stage.append(previousImage);
-   const options={duration:580,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'};
+   const options={duration:window.matchMedia('(prefers-reduced-motion: reduce)').matches?180:580,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'};
    const animation=previousImage.animate([{transform:'scale(1)',opacity:1},{transform:back?'scale(.61)':'scale(1.65)',opacity:0}],options);
    animation.onfinish=()=>previousImage.remove();
    animation.oncancel=()=>previousImage.remove();
@@ -1250,21 +1253,17 @@
  function go(next){if(next==='backup'){if(more.open)more.close();document.querySelector('#backup-dialog').showModal();return;}if(!['start','intro','explore','area-guide','collectibles','activities','challenges','trophies','progress','journal'].includes(next))next='start';page=next;nav.hidden=false;if(more.open)more.close();activeTitle.textContent=({start:"Start",intro:"Introductie",explore:"Verkennen",collectibles:"Collectibles",activities:"Activiteiten","area-guide":"Gebiedsgids",challenges:"Uitdagingen",trophies:"Trofeeën",progress:"Voortgang",journal:"Fotodagboek"})[page];for(const [id,node] of Object.entries({start:home,intro,explore,'area-guide':areaGuide,collectibles,activities,challenges,trophies,progress:overview,journal}))node.hidden=id!==page;nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview();window.scrollTo({top:0,behavior:'instant'});}
  document.addEventListener('click',e=>{const target=e.target.closest('[data-page]');if(target){e.preventDefault();go(target.dataset.page)}});
  document.querySelector('.brand').onclick=e=>{e.preventDefault();go('start')};
- const chapterInput=explore.querySelector('#current-chapter');
- const chapterValue=explore.querySelector('#chapter-value');
- function syncChapterSlider(){
-  chapterInput.value=Math.min(model.chapter,lastChapter);
-  chapterValue.value=chapterInput.value;
-  chapterInput.setAttribute('aria-valuetext','Hoofdstuk '+chapterInput.value);
- }
- chapterInput.addEventListener('input',()=>{
-  model.chapter=Number(chapterInput.value);
-  syncChapterSlider();
-  persist();
-  renderExplore();
- });
- model.chapter=Math.min(model.chapter,lastChapter);
- syncChapterSlider();
+ const chapterButton=document.createElement('button');chapterButton.type='button';chapterButton.className='quiet global-chapter';document.querySelector('.top').append(chapterButton);
+ const chapterDialog=document.createElement('dialog');chapterDialog.id='global-chapter-dialog';chapterDialog.setAttribute('aria-labelledby','global-chapter-title');document.body.append(chapterDialog);
+ let pendingChapter=model.chapter;
+ function syncChapterSlider(){chapterButton.textContent='Hoofdstuk '+model.chapter+' ▾';}
+ function applyChapter(complete){if(complete)model.checked=[...new Set([...model.checked,...core.previousMissionIds(exploreRecords(),pendingChapter)])];model.chapter=pendingChapter;persist();syncChapterSlider();chapterDialog.close();window.ExplorerApp.refresh();}
+ function openChapter(){if(chapterDialog.open)return;pendingChapter=model.chapter;chapterDialog.innerHTML=`<p class="eyebrow">VERHAALVOORTGANG</p><h2 id="global-chapter-title">Waar ben je in het verhaal?</h2><p>Kies je huidige hoofdstuk.</p><div class="global-chapter-options" role="group" aria-label="Hoofdstuk">${Array.from({length:lastChapter},(_,i)=>`<button type="button" class="quiet" data-chapter="${i+1}" aria-pressed="${i+1===pendingChapter}">${i+1}</button>`).join('')}</div><button type="button" class="primary" data-continue>Verder spelen</button>`;
+ chapterDialog.querySelectorAll('[data-chapter]').forEach(btn=>btn.onclick=()=>{pendingChapter=Number(btn.dataset.chapter);chapterDialog.querySelectorAll('[data-chapter]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.chapter)===pendingChapter)))});
+ chapterDialog.querySelector('[data-continue]').onclick=()=>{if(pendingChapter<=model.chapter){applyChapter(false);return;}const count=core.previousMissionIds(exploreRecords(),pendingChapter).filter(id=>!checked().includes(id)).length;chapterDialog.innerHTML=`<h2 id="global-chapter-title">Verhaalvoortgang bijwerken?</h2><p>Hoofdstuk ${pendingChapter}: wil je alle hoofdmissies uit hoofdstuk 1 t/m ${pendingChapter-1} afvinken? (${count} nog open.)</p><p>Zijmissies, collectibles en activiteiten blijven ongewijzigd.</p><div class="global-chapter-actions"><button class="primary" data-yes>Ja, hoofdmissies afvinken</button><button class="quiet" data-no>Nee, alleen hoofdstuk wijzigen</button></div>`;chapterDialog.querySelector('[data-yes]').onclick=()=>applyChapter(true);chapterDialog.querySelector('[data-no]').onclick=()=>applyChapter(false);};chapterDialog.showModal();}
+ chapterButton.onclick=openChapter;
+ model.chapter=Math.min(model.chapter,lastChapter);syncChapterSlider();
+ window.leonidaStartupReady.then(ready=>{if(ready)openChapter()});
  function selectArea(id){if(!areas.some(a=>a.id===id))return;model.area=id;persist();renderExplore();}
  explore.addEventListener('click',e=>{const area=e.target.closest('[data-area]');if(area)selectArea(area.dataset.area)});
  explore.querySelectorAll('.map-region').forEach(p=>p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectArea(p.dataset.area)}}));
