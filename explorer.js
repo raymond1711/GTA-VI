@@ -15,7 +15,9 @@
  const evidenceLegend=`<div class="evidence-legend" aria-label="Bronstatus"><span>${evidenceIcon(1)} Vermeld in bronnen</span><span>${evidenceIcon(2)} Bevestigd in het spel</span></div>`;
  const lastChapter=5;
  const {added,overrides,info,coverage}=window.EXPLORER_RELEASE_ADDITIONS;
+ const release=window.EXPLORER_COLLECTIBLE_UPDATE;
  const countyRegion=item=>{
+  if(item.mapLayers?.length)return item;
   if(/\b(?:Capri|Belpoint|Tortoise Lake)\b/i.test(item.sourceLocation||'')){
    const remap=a=>a==='grass'?'port':a;
    const area=remap(item.area)||'port';
@@ -26,10 +28,20 @@
   const remap=a=>a==='city'?'ambrosia':a;
   return {...item,area:remap(item.area)||'ambrosia',extraArea:remap(item.extraArea),additionalAreas:item.additionalAreas?.map(remap)};
  };
- const trusted=[...window.EXPLORER_DISCOVERIES.map(item=>overrides[item.id]||item),...added].map(countyRegion);
+ const catalog=[...window.EXPLORER_DISCOVERIES.map(item=>overrides[item.id]||item),...added,...release.added]
+  .map(item=>countyRegion(release.patches[item.id]||item));
+ const trusted=catalog.filter(item=>!item.duplicateOf);
+ const progressCatalog=[...catalog,...trusted.filter(item=>item.kentonSet).map(item=>({id:item.id+'-kenton'}))];
  const initial=()=>({chapter:1,area:null,custom:[],checked:[],notes:{}});
  let model=initial(),page='start';
- function validModel(input){return core.validateModel(input?.items?core.migrateLegacy(input):input,areas,types,trusted)}
+ function validModel(input){
+  const clean=core.validateModel(input?.items?core.migrateLegacy(input):input,areas,types,progressCatalog);
+  clean.checked=[...new Set(clean.checked.map(id=>release.aliases[id]||id))];
+  for(const [alias,id] of Object.entries(release.aliases)){
+   if(clean.notes[alias]&&!Object.hasOwn(clean.notes,id))clean.notes[id]=clean.notes[alias];
+  }
+  return clean;
+ }
 
  try{const raw=localStorage.getItem(STORE)||localStorage.getItem('leonida-explorer-discoveries-v1');if(raw)model=validModel(JSON.parse(raw))}catch{notify('Verkenningsgegevens konden niet worden gelezen. Je introductie blijft bewaard.');}
  function persist(){try{localStorage.setItem(STORE,JSON.stringify(model));return true}catch{notify('Verkenning opslaan lukt niet. Download een back-up.');return false}}
@@ -392,7 +404,7 @@
   const selection=collectibles.querySelector('#collect-series').value;
   const isFlamingo=selection===flamingoCollection;
   const coverageLine=collectibles.querySelector('#collect-coverage');
-  coverageLine.textContent=coverage[selection]||'';
+  coverageLine.textContent=isFlamingo?release.coverage:coverage[selection]||'';
   coverageLine.hidden=!coverageLine.textContent;
   const list=[...records(),...activeReferences].filter(item=>collectionOf(item)===selection&&(item.chapter!==lastChapter||model.chapter===lastChapter));
   const collectMap=collectibles.querySelector('#collect-map');
@@ -411,7 +423,7 @@
   const areaStatus=areaName+' · '+core.progress(matches,found).done+'/'+matches.length+(isFlamingo?' afgevinkt':' gevonden');
   const provisionalCount=isFlamingo?list.filter(item=>item.provisionalTip).length:0;
   collectibles.querySelector('#collect-status').textContent=isFlamingo
-   ? `${areaStatus} · ${done}/${list.length} in deze gids · ${list.length-provisionalCount}/125 figuren beschreven · ${provisionalCount} voorlopige zoektips`
+   ? `${areaStatus} · ${done}/${actionable.length} in de app · ${provisionalCount} voorlopige zoektips`
    : actionable.length ? `${areaStatus} · Collectie ${done}/${actionable.length}` : areaName+" · "+matches.length+" aanwijzingen";
   for(const button of collectibles.querySelectorAll('[data-area],[data-collect-area]'))button.setAttribute('aria-pressed',String((button.dataset.area||button.dataset.collectArea)===collectibleArea));
   const target=collectibles.querySelector('#collect-list');
@@ -433,6 +445,7 @@
    ${item.source?`<a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">${isFlamingo&&/#(?:hidden-package|cocaine-flamingo)-/.test(item.source)?'Open kaartpin':'Bron'}</a>`:''}
    ${item.extraSource?` · <a href="${esc(item.extraSource)}" target="_blank" rel="noopener noreferrer">${esc(item.extraSourceLabel||'Tweede bron')}</a>`:''}</details>`;
    const details=row.querySelector('details');
+   appendLocationEvidence(details,item);
    const alternatives=readingLocations(item);
    if(alternatives.length){
     const section=document.createElement('section');
@@ -769,7 +782,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.46',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.48',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -909,6 +922,17 @@
  const guideTargets=Object.entries(guideBranches).flatMap(([region,nodes])=>guideNodes(nodes).flatMap(node=>
   [node.name,...guidePlaceAliases[node.name]||[]].map(label=>({region,node,label:normalizeGuidePlace(label)}))
  )).sort((a,b)=>b.label.length-a.label.length||b.node.key.length-a.node.key.length);
+ function recordGuideTargets(item,regions){
+  const layers=item.mapLayers?.slice(1);
+  if(!layers?.length)return guideFindTargets(item.sourceLocation,regions);
+  let nodes=guideBranches[item.area]||[],node;
+  for(const name of layers){
+   node=nodes.find(candidate=>candidate.name===name);
+   if(!node)return [];
+   nodes=node.children;
+  }
+  return [{region:item.area,node}];
+ }
  function guideFindTargets(source,preferredRegions){
   const text=' '+normalizeGuidePlace(source)+' ';
   const matches=[];
@@ -1039,10 +1063,10 @@
   if(!region){panel.replaceChildren();return ()=>true;}
   const byKey=new Map();
   for(const item of items){if(!belongs(item,area))continue;
-   const targets=[item,...readingLocations(item)].flatMap(place=>guideFindTargets(place.sourceLocation,new Set([area]))).filter(t=>t.region===area);
+   const targets=[item,...readingLocations(item)].flatMap(place=>recordGuideTargets(place,new Set([area]))).filter(t=>t.region===area);
    for(const key of new Set(targets.map(t=>t.node.key))){if(!byKey.has(key))byKey.set(key,[]);byKey.get(key).push(item);}
   }
-  const roots=core.compactGuide(guideBranches[area],byKey),trail=[];let candidates=roots;
+  const roots=core.compactGuide(guideBranches[area],byKey,view===collectibles,true),trail=[];let candidates=roots;
   for(const key of filteredTrails.get(view)||[]){const node=candidates.find(n=>n.key===key);if(!node)break;trail.push(node);candidates=node.children;}
   const selected=trail.at(-1),leaf=selected&&!selected.children.length?selected:null;
   const nodes=leaf?(trail.at(-2)?.children||roots):candidates;
@@ -1077,7 +1101,8 @@
   for(const item of visible){
    const knownRegions=new Set(areas.filter(area=>collectibleInArea(item,area.id)).map(area=>area.id));
    const matches=[item,...readingLocations(item)].flatMap(place=>{
-    const fromLocation=guideFindTargets(place.id==='guide-loot-stick-up-candidate-tuckers-citrus-farms'||place.id==='excel-86db7b1db80f35a2fda3'?'Tucker’s Citrus Farms':place.sourceLocation,knownRegions);
+    const isTucker=['guide-loot-stick-up-candidate-tuckers-citrus-farms','excel-86db7b1db80f35a2fda3'].includes(place.id);
+    const fromLocation=recordGuideTargets(isTucker?{...place,sourceLocation:'Tucker’s Citrus Farms'}:place,knownRegions);
     if(fromLocation.length)return fromLocation;
     const fromDetail=guideFindTargets([place.title,place.detail].filter(Boolean).join(' '),knownRegions)
      .filter(target=>knownRegions.has(target.region));
@@ -1149,6 +1174,37 @@
   if(item.pendingActivity)return 'Activiteiten';
   return {collectibles:'Collectibles',missions:'Hoofdmissies',sidequests:'Zijmissies',loot:'Overvallen en loot'}[item.category]||'Overige vondsten';
  }
+ function evidenceLink(url,label){
+  const link=document.createElement('a');
+  link.href=url;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  link.textContent=label;
+  return link;
+ }
+ function appendLocationEvidence(details,item){
+  if(item.condition){
+   const requirements=document.createElement('p');
+   requirements.textContent=item.condition;
+   details.append(requirements);
+  }
+  if(item.mapSource){
+   const line=document.createElement('p');
+   line.append(evidenceLink(item.mapSource,'Open kaartpositie'));
+   details.append(line);
+  }
+  if(item.treasures?.length){
+   const list=document.createElement('ol');
+   for(const treasure of item.treasures){
+    const entry=document.createElement('li');
+    entry.textContent=treasure.name;
+    if(treasure.mapSource)entry.append(' · ',evidenceLink(treasure.mapSource,'Kaart'));
+    if(treasure.screenshot)entry.append(' · ',evidenceLink(treasure.screenshot,'Beeld'));
+    list.append(entry);
+   }
+   details.append(list);
+  }
+ }
  function guideCard(item,found){
   const id=esc(item.id);
   const checkbox=(key,label,on)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${on?'checked':''}><span>${label}</span></label>`;
@@ -1159,7 +1215,8 @@
   return `<article class="corker-card"><strong>${esc(item.title)}</strong><small>${esc(item.sourceLocation||'')}${item.collection?' · '+esc(item.collection):''}</small>
    ${controls}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):''}
    <details><summary>Uitleg en bron</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
-   ${item.source?`<a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open gids</a>`:''}</details></article>`;
+   ${item.source?`<a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open gids</a>`:''}
+   ${item.mapSource?`<p><a href="${esc(item.mapSource)}" target="_blank" rel="noopener noreferrer">Open kaartpositie</a></p>`:''}</details></article>`;
  }
  areaGuide.addEventListener('click',event=>{
   const region=event.target.closest('[data-area]');

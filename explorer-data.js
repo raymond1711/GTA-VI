@@ -93028,3 +93028,2570 @@ window.EXPLORER_RELEASE_ADDITIONS = {
     "Duikplekken en schatten": "Alle 33 onderwatervondsten hebben een kaartbeeld. Belpoint Strait en Bobcat Dive Site staan erbij als twee extra schatgebieden."
   }
 };
+
+// Updates uit het Excel-masterbestand 3.08.
+window.EXPLORER_COLLECTIBLE_UPDATE = {
+  "patches": {
+    "guide-flamingo-watson-kaarsenkamer": {
+      "id": "guide-flamingo-watson-kaarsenkamer",
+      "title": "Kamer vol kaarsen",
+      "area": "keys",
+      "sourceLocation": "Mile Zero Air Station",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Ga bunker D-207 in op het eiland ten westen van Mile Zero Air Station. Zoek in de donkere kaarsenkamer bij de deur met graffiti.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%201%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-024",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-001",
+      "sourceXY": [
+        208.11,
+        1169.87
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-07-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "sourceNumber": 1,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Mile Zero Air Station"
+      ]
+    },
+    "guide-flamingo-goose-key-rotsen": {
+      "id": "guide-flamingo-goose-key-rotsen",
+      "title": "Tussen de rotsen aan de oever",
+      "area": "keys",
+      "sourceLocation": "Mile Zero Air Station",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk in het ondiepe water tussen de oeverrotsen bij de brug ten oosten van Mile Zero Air Station.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%203%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "extraSource": "https://vicecitydb.org/collectibles/cocaine-flamingos",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-003",
+      "sourceXY": [
+        331.99,
+        1183.34
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-04-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "sourceNumber": 3,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Mile Zero Air Station"
+      ]
+    },
+    "guide-flamingo-abismo-brugstrand": {
+      "id": "guide-flamingo-abismo-brugstrand",
+      "title": "Strand bij de brug naar Key Lento",
+      "area": "keys",
+      "sourceLocation": "Abismo Key",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek op het strand van Abismo Key tussen de plastic flamingo’s bij de waterlijn.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%205%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "extraSource": "https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-005",
+      "sourceXY": [
+        467.3,
+        1211.96
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-27-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 5,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Southwind en de baaien",
+        "Abismo Key"
+      ]
+    },
+    "guide-flamingo-lento-oever-noordoost": {
+      "id": "guide-flamingo-lento-oever-noordoost",
+      "title": "Oever in het noordoosten",
+      "area": "keys",
+      "sourceLocation": "Gambit Bay",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek in het ondiepe water van de modderige lagune bij Gambit Bay, tussen de echte flamingo’s.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2011%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-011",
+      "sourceXY": [
+        632.94,
+        1042.3
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-30-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 11,
+      "extraSource": "https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Gambit Bay"
+      ]
+    },
+    "guide-flamingo-watson-grot": {
+      "id": "guide-flamingo-watson-grot",
+      "title": "Grot langs de weg",
+      "area": "grass",
+      "sourceLocation": "Watson Bay",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Ga bij de verkeersvaten het groene water in. Zoek vlak binnen de monding van de ondergelopen grot.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2021%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-38-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-070",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-021",
+      "sourceXY": [
+        426.03,
+        879.05
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 21,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    },
+    "guide-flamingo-capri-halloween": {
+      "id": "guide-flamingo-capri-halloween",
+      "title": "Tuin van het Halloween-huis",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek in de voortuin van het Halloweenhuis in Capri, bij de pompoenen, hooibalen en afzetlinten.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2022%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-073",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-39-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-022",
+      "sourceXY": [
+        300.42,
+        717.31
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 22,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    },
+    "guide-flamingo-capri-hotel": {
+      "id": "guide-flamingo-capri-hotel",
+      "title": "Tuin bij de ingang in Zuidwest-Capri",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk op het gazon voor restaurant La Costa in Capri.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2023%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-102",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-10-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-023",
+      "sourceXY": [
+        274.42,
+        711.02
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 23,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    },
+    "guide-flamingo-capri-barbecue": {
+      "id": "guide-flamingo-capri-barbecue",
+      "title": "Achter de barbecue",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk in de smalle doorgang langs de roze muur van het huis aan het water met zwembad en barbecue.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2025%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-40-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-068",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-025",
+      "sourceXY": [
+        264.95,
+        678.98
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 25,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    },
+    "guide-flamingo-gtabase-026": {
+      "id": "guide-flamingo-gtabase-026",
+      "title": "Buiten de winkel langs de weg",
+      "sourceLocation": "Capri",
+      "area": "port",
+      "detail": "Kijk tussen de bloempotten en tuinflamingo’s bij de winkeldeur met het bord Big Sale.",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Cocaïneflamingo’s",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2026%20Map",
+      "sourceName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-41-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-026",
+      "sourceXY": [
+        277.43,
+        680.85
+      ],
+      "sourceMapName": "Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 26,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#cocaine-flamingo-026",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "type": "verified",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    },
+    "guide-flamingo-belpoint-vuurtoren": {
+      "id": "guide-flamingo-belpoint-vuurtoren",
+      "title": "Platform boven in de vuurtoren",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Beklim de ladder van de vuurtoren ten westen van Capri. Kijk op de omloop rond de lamp.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2031%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-43-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-120",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-031",
+      "sourceXY": [
+        212.61,
+        753.78
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 31,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    },
+    "guide-flamingo-belpoint-gele-container": {
+      "id": "guide-flamingo-belpoint-gele-container",
+      "title": "Gele container in zee",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Klim op de zeecontainer in het water bij Belpoint.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2034%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-17-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-034",
+      "sourceXY": [
+        168.79,
+        744.35
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 34,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ]
+    },
+    "guide-flamingo-belpoint-noordelijke-steiger": {
+      "id": "guide-flamingo-belpoint-noordelijke-steiger",
+      "title": "Onder de noordelijke steiger",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk onder de houten steiger, tussen de kreeftenfuiken en kisten.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2036%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-45-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-054",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-036",
+      "sourceXY": [
+        161.26,
+        687.17
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 36,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ]
+    },
+    "guide-flamingo-southside-hartjes": {
+      "id": "guide-flamingo-southside-hartjes",
+      "title": "Voor het huis met hartjes",
+      "area": "city",
+      "sourceLocation": "Southside",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek in de voortuin van het witgemetselde huis met de twee rode harten in het zuiden van Vice-Dale.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2045%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-045",
+      "sourceXY": [
+        627.96,
+        848.07
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-24-sm.jpg",
+      "screenshotCredit": "Miami on YouTube via Leonida Guide",
+      "sourceNumber": 45,
+      "extraSource": "https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    },
+    "guide-flamingo-rockridge-winkel": {
+      "id": "guide-flamingo-rockridge-winkel",
+      "title": "Magazijn achter de winkel",
+      "area": "city",
+      "sourceLocation": "Rockridge",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Ga in Rockridge door de roldeur van de opslag en door het achterkamertje. Kijk bij de trap in de gang.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2053%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-21-sm.jpg",
+      "screenshotCredit": "Miami on YouTube via Leonida Guide",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-062",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-053",
+      "sourceXY": [
+        663.51,
+        674.79
+      ],
+      "sourceMapName": "Leonida Guide",
+      "sourceNumber": 53,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Rockridge"
+      ]
+    },
+    "guide-flamingo-gtabase-032": {
+      "id": "guide-flamingo-gtabase-032",
+      "title": "Achter de struik aan Bonita Court",
+      "sourceLocation": "Washington Beach",
+      "area": "city",
+      "detail": "Kijk in het perk bij de struiken vóór het huis in Washington Beach.",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Cocaïneflamingo’s",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2065%20Map",
+      "sourceName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-67-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-065",
+      "sourceXY": [
+        846.6,
+        586.27
+      ],
+      "sourceMapName": "Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 65,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#cocaine-flamingo-032",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "type": "verified",
+      "mapLayers": [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Washington Beach"
+      ]
+    },
+    "guide-flamingo-gtabase-022": {
+      "id": "guide-flamingo-gtabase-022",
+      "title": "Moeraskamp",
+      "area": "port",
+      "sourceLocation": "Emerald Springs",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Cocaïneflamingo’s",
+      "detail": "Kijk in het moeraskamp bij de oude fauteuil, de matras en de rommel.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2077%20Map",
+      "sourceName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-79-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-077",
+      "sourceXY": [
+        486.76,
+        630.91
+      ],
+      "sourceMapName": "Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 77,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#cocaine-flamingo-022",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "type": "verified",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Kelly County",
+        "South Kelly County",
+        "Emerald Springs"
+      ]
+    },
+    "guide-flamingo-map-review-57": {
+      "id": "guide-flamingo-map-review-57",
+      "title": "Port Gellhorn · pin 57",
+      "area": "port",
+      "sourceLocation": "Port Gellhorn",
+      "detail": "Kijk in het lege opzetzwembad in de achtertuin achter het witte hek.",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Cocaïneflamingo’s",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2094%20Map",
+      "sourceName": "Leonida Guide",
+      "provisionalTip": false,
+      "referenceOnly": true,
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-094",
+      "sourceXY": [
+        281.42,
+        474.03
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-96-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 94,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#cocaine-flamingo-057",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "type": "verified",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    },
+    "guide-flamingo-ambrosia-oude-boot": {
+      "id": "guide-flamingo-ambrosia-oude-boot",
+      "title": "Naast de oude boot",
+      "area": "ambrosia",
+      "sourceLocation": "Lake Leonida",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk bij het touw naast de oude houten roeiboot op de oever van Lake Leonida.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2099%20Map",
+      "sourceName": "Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "availabilityBasis": "Open wereld. De bron koppelt geen hoofdstuk aan deze plek.",
+      "collection": "Cocaïneflamingo’s",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-099",
+      "sourceXY": [
+        605.72,
+        382.95
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-101-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 99,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-173",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "mapLayers": [
+        "Ambrosia",
+        "Leonard County",
+        "Noord en aan het meer",
+        "Lake Leonida"
+      ]
+    },
+    "guide-flamingo-waning-sands-garage": {
+      "id": "guide-flamingo-waning-sands-garage",
+      "title": "Garage aan de zuidkust",
+      "area": "ambrosia",
+      "sourceLocation": "Waning Sands",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Ga de roze garage in Waning Sands in. Kijk op het werkblad bij de sneakers en cocktail.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%20107%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-133",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-107",
+      "sourceXY": [
+        795.48,
+        488.69
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-109-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 107,
+      "provisionalTip": false,
+      "mapLayers": [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ]
+    },
+    "guide-flamingo-gellhorn-container-bovenop": {
+      "id": "guide-flamingo-gellhorn-container-bovenop",
+      "title": "Bilgeco-container bij de Meerwunder",
+      "area": "kalaga",
+      "sourceLocation": "Featherstone Islands",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Klim via de naastgelegen container op de Bilgeco-container in het water, vlak bij nummer 111.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%20112%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "Open wereld. De bron koppelt geen hoofdstuk aan deze plek.",
+      "collection": "Cocaïneflamingo’s",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-112",
+      "sourceXY": [
+        395.73,
+        182.11
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-19-sm.jpg",
+      "screenshotCredit": "Postmode on YouTube via Leonida Guide",
+      "sourceNumber": 112,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-110",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "provisionalTip": false,
+      "mapLayers": [
+        "Mount Kalaga",
+        "Westelijk Lummox",
+        "Grayson en kust",
+        "Featherstone Islands"
+      ]
+    },
+    "guide-flamingo-map-review-59": {
+      "id": "guide-flamingo-map-review-59",
+      "title": "Ambrosia · bij de vuurplaats",
+      "area": "ambrosia",
+      "sourceLocation": "Lummox County · kamp bij de ligstoel",
+      "detail": "Kijk bij de witte houten ligstoel in het kamp, tussen betonblokken en een oude band.",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Cocaïneflamingo’s",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%20124%20Map",
+      "sourceName": "Leonida Guide",
+      "provisionalTip": false,
+      "referenceOnly": true,
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-124",
+      "sourceXY": [
+        486.39,
+        225.25
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-124-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 124,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#cocaine-flamingo-059",
+      "extraSourceLabel": "Oorspronkelijke bron",
+      "type": "verified",
+      "mapLayers": [
+        "Mount Kalaga"
+      ]
+    },
+    "guide-flamingo-watson-tafel-klein-gebouw": {
+      "id": "guide-flamingo-watson-tafel-klein-gebouw",
+      "title": "Tafel in een klein gebouw",
+      "area": "keys",
+      "sourceLocation": "Watson Bay",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "GTABase zet de tafel in Watson Bay. GTADB toont een vergelijkbare tafel bij de oostelijke brug van Mile Zero Air Station. Gebruik de kaartpin en vink alleen af als dit een andere vindplek is.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-041",
+      "sourceName": "GTABase",
+      "type": "uncertain",
+      "checkedOn": "2026-11-25",
+      "availabilityBasis": "De bronpin bestaat. De plek kan samenvallen met een bestaande vermelding.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "provisionalTip": true,
+      "screenshot": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-cocaine-flamingo-cocaine-flamingo-88c2cb95-320.webp",
+      "screenshotCredit": "GTABase (spelersbijdrage)",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000825",
+      "extraSourceLabel": "Andere gebiedsaanduiding",
+      "duplicateOf": "guide-flamingo-mile-zero-tafel",
+      "mapLayers": [
+        "Leonida Keys"
+      ]
+    },
+    "guide-underwater-1": {
+      "id": "guide-underwater-1",
+      "title": "Burg Facility 1",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mile Zero Air Station",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%231%3A%20Burg%20Facility%201",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-2.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Vaar ten westen van Mile Zero Air Station naar het gele platform en duik er recht onder.",
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Mile Zero Air Station"
+      ],
+      "sourceNumber": 1,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-1.jpg",
+      "checkedOn": "2026-11-30",
+      "extraSource": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#burg-facility-1-location",
+      "extraSourceLabel": "Route en herkenningspunt"
+    },
+    "guide-underwater-2": {
+      "id": "guide-underwater-2",
+      "title": "Wrecked Galleon",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%232%3A%20Wrecked%20Galleon",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-4.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Wrecked Galleon in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 2,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-3.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-3": {
+      "id": "guide-underwater-3",
+      "title": "Downed Private Jet",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%233%3A%20Downed%20Private%20Jet",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-6.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Downed Private Jet in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 3,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-5.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-4": {
+      "id": "guide-underwater-4",
+      "title": "Coral Farm",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%234%3A%20Coral%20Farm",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-8.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Coral Farm in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 4,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-7.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-dive-7e9eda9a853b519829f6": {
+      "id": "excel-dive-7e9eda9a853b519829f6",
+      "collection": "Duikplekken en schatten",
+      "title": "Nuestra Señora de la Ética Laxa",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Abismo Key",
+      "detail": "Ten zuiden van Key Lento, bij Abismo Key. Kies de zuidelijkste van de twee zoekcirkels.\n\n5 schatten\nAncient Snuff Box — Bij de mast aan de zuidwestkant, onder de paarse zeewaaier.\nGolden Pendant — In een kapotte krat in de romp, bereikbaar vanaf het zuiden.\nGolden Chalice — Op de bodem aan de zuidkant, naast een krat.\nCeremonial Spoon — Zoek met de detector in het zand ten zuidoosten.\nBattered Doubloon — In een kist bij het koraal verder ten zuiden.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%235%3A%20Nuestra%20Senora%20De%20Las%20%C3%89tica%20Laxa",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 1",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-10.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "kentonSet": 1,
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Southwind en de baaien",
+        "Abismo Key"
+      ],
+      "sourceNumber": 5,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-9.jpg",
+      "checkedOn": "2026-11-30",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Ancient Snuff Box",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-2-3.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-2-2.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Battered Doubloon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-3-3.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-3-2.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Ceremonial Spoon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-4-3.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-4-2.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Golden Chalice",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-5-3.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-5-2.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Golden Pendant",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-6-3.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-6-2.jpg"
+        }
+      ]
+    },
+    "excel-dive-be4cd4f47650b7110336": {
+      "id": "excel-dive-be4cd4f47650b7110336",
+      "collection": "Duikplekken en schatten",
+      "title": "Nuestra Señora de la Noche",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "detail": "Ten zuiden van Key Lento. Kies de zoekcirkel het dichtst bij het eiland.\n\n7 schatten\nAntique Candlestick — Ten zuiden van het schip bij anker en vaten.\nIvory Saint — Tegen de noordzijde van de romp.\nPurple Gemstone — Bij de achtersteven, in een vat langs de romp.\nDragon Pipe — Bij het net en de gebroken balken aan de zuidkant.\nStained Doubloon — In een kist net ten westen van de achtersteven.\nPewter Gauntlet — Aan de noordzijde richting de boeg.\nSerpentine Statue — Bij de boeg.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%236%3A%20Nuestra%20Senora%20De%20La%20Noche",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 2",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-12.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "kentonSet": 2,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 6,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-11.jpg",
+      "checkedOn": "2026-11-30",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Antique Candlestick",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-1-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-1-1.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Dragon Pipe",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-2-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-2-1.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Ivory Saint",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-3-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-3-1.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Pewter Gauntlet",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-4-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-4-1.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Purple Gemstone",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-5-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-5-1.jpg"
+        },
+        {
+          "number": 6,
+          "name": "Serpentine Statue",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-6-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-6-1.jpg"
+        },
+        {
+          "number": 7,
+          "name": "Stained Dubloon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-7-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-3-7-1.jpg"
+        }
+      ]
+    },
+    "guide-underwater-7": {
+      "id": "guide-underwater-7",
+      "title": "Sunken Fishing Vessel",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%237%3A%20Sunken%20Fishing%20Vessel",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-14.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sunken Fishing Vessel in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 7,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-13.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-dive-80f94cedd12e2e6e5668": {
+      "id": "excel-dive-80f94cedd12e2e6e5668",
+      "collection": "Duikplekken en schatten",
+      "title": "Nuestra Señora Lujuriosa",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "detail": "Tussen de eilanden ten zuidoosten van Key Lento, zuidwestelijk van het haakvormige eiland.\n\n6 schatten\nCeremonial Bowl — Aan de zuidoostzijde bij de achtersteven.\nGolden Llama — Aan de noordoostkant op de stenen.\nGolden Statuette — Halverwege aan de noordzijde bij de voorste mast.\nCeremonial Knife — Tussen de rotsen rond de boeg.\nShiny Doubloon — Bij het koraal ten noordwesten.\nJade-Lobe Tankard — In de rotsen aan de zuidkant richting de boeg.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%238%3A%20Nuestra%20Senora%20Lujuriosa",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 4",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-16.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "kentonSet": 4,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 8,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-15.jpg",
+      "checkedOn": "2026-11-30",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Ceremonial Bowl",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-1-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-1-1.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Ceremonial Knife",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-2-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-2-1.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Golden Llama",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-3-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-3-1.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Golden Statuette",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-4-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-4-1.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Jade-Lobe Tankard",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-5-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-5-1.jpg"
+        },
+        {
+          "number": 6,
+          "name": "Shiny Doubloon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-6-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-5-6-1.jpg"
+        }
+      ]
+    },
+    "excel-dive-11cda10d44d0fd2ff898": {
+      "id": "excel-dive-11cda10d44d0fd2ff898",
+      "collection": "Duikplekken en schatten",
+      "title": "Urca de Cinco Torres",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "detail": "Ten zuidoosten van Key Lento, aan de oostkant van het haakvormige eiland. Zoek de uitstekende spanten.\n\n6 schatten\nAncient Ceremonial Mask — In het zeegras ten zuiden van het wrak.\nSacred Necklace — Tussen zand en potscherven aan de zuidoostkant.\nGolden Glove — Aan de oostkant bij het koraal.\nRusty Doubloon — Halverwege aan de zuidkant in het zand.\nCeremonial Plate — Tegen de met koraal begroeide rots aan de noordzijde.\nJade-Eye Cup — Aan de westkant van de boeg.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%239%3A%20Urca%20De%20Cinco%20Torres",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 3",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-18.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "kentonSet": 3,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 9,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-17.jpg",
+      "checkedOn": "2026-11-30",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Ancient Ceremonial Mask",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-1-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-1-1.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Ceremonial Plate",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-2-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-2-1.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Golden Glove",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-3-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-3-1.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Jade-Eye Cup",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-4-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-4-1.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Rusty Doubloon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-5-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-5-1.jpg"
+        },
+        {
+          "number": 6,
+          "name": "Sacred Necklace",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-6-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-4-6-1.jpg"
+        }
+      ]
+    },
+    "guide-underwater-10": {
+      "id": "guide-underwater-10",
+      "title": "Wrecked Submarine",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2310%3A%20Wrecked%20Submarine",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-20.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Wrecked Submarine in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 10,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-19.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-dive-2b048ed520befd6641f8": {
+      "id": "excel-dive-2b048ed520befd6641f8",
+      "collection": "Duikplekken en schatten",
+      "title": "Urca de Santa Sierra",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "detail": "Verder op zee ten oosten van Key Lento. Let op het rode zeil naast de romp.\n\n6 schatten\nDividing Compass — Halverwege ten westen van de romp, bij het puin en de rode zeilen.\nSanta Sierra Bell — In het zand ten noorden van de rode zeilen.\nOrnate Pocket Watch — Op de resten van de achtersteven aan de noordkant.\nBrass Spyglass — Westkant van de boeg aan de zuidkant.\nSilver Hip Flask — Ten oosten van de romp bij koraal en een groot wrakdeel.\nWorn Doubloon — In het zand ten noorden van het wrak, naast een rots met koraal.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2311%3A%20Urca%20De%20Santa%20Sierra",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 5",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-22.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "kentonSet": 5,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 11,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-21.jpg",
+      "checkedOn": "2026-11-30",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Brass Spyglass",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-1-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-1-1.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Dividing Compass",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-2-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-2-1.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Ornate Pocket Watch",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-3-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-3-1.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Santa Sierra Bell",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-4-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-4-1.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Silver Hip Flask",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-5-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-5-1.jpg"
+        },
+        {
+          "number": 6,
+          "name": "Worn Doubloon",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-6-2.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-6-6-1.jpg"
+        }
+      ]
+    },
+    "guide-underwater-12": {
+      "id": "guide-underwater-12",
+      "title": "Burg Facility 5",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Key Lento",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2312%3A%20Burg%20Facility%205",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-24.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Vaar oostwaarts vanaf Key Lento naar het gele platform. Gebruik duikuitrusting om de installatie onder het platform te bereiken.",
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 12,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-23.jpg",
+      "checkedOn": "2026-11-30",
+      "extraSource": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#burg-facility-5-location",
+      "extraSourceLabel": "Route en herkenningspunt"
+    },
+    "guide-underwater-13": {
+      "id": "guide-underwater-13",
+      "title": "Sunken Passenger Jet",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2313%3A%20Sunken%20Passenger%20Jet",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-26.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sunken Passenger Jet in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 13,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-25.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-14": {
+      "id": "guide-underwater-14",
+      "title": "Old Shipwreck",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2314%3A%20Old%20Shipwreck",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-28.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Old Shipwreck in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 14,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-27.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-15": {
+      "id": "guide-underwater-15",
+      "title": "Submerged Fishing Boat",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2315%3A%20Submerged%20Fishing%20Boat",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-30.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Submerged Fishing Boat in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 15,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-29.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-16": {
+      "id": "guide-underwater-16",
+      "title": "Freighter Wreck",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2316%3A%20Freighter%20Wreck",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-32.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Freighter Wreck in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 16,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-31.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-17": {
+      "id": "guide-underwater-17",
+      "title": "Sunken Helicopter",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2317%3A%20Sunken%20Helicopter",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-34.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sunken Helicopter in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 17,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-33.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-18": {
+      "id": "guide-underwater-18",
+      "title": "Wrecked Sailing Ship",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2318%3A%20Wrecked%20Sailing%20Ship",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-36.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Wrecked Sailing Ship in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 18,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-35.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-19": {
+      "id": "guide-underwater-19",
+      "title": "Sunken Yacht",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2319%3A%20Sunken%20Yacht",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-38.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sunken Yacht in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 19,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-37.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-20": {
+      "id": "guide-underwater-20",
+      "title": "Sailboat Wreck",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2320%3A%20Sailboat%20Wreck",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-40.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sailboat Wreck in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 20,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-39.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-21": {
+      "id": "guide-underwater-21",
+      "title": "Sunken Fighter Plane",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2321%3A%20Sunken%20Fighter%20Plane",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-42.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Sunken Fighter Plane in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 21,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-41.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-dive-aba030dae3ef6b14492a": {
+      "id": "excel-dive-aba030dae3ef6b14492a",
+      "collection": "Duikplekken en schatten",
+      "title": "Nuestra Señora del Ocio",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "detail": "Tijdens Island Dreams in hoofdstuk 1. Vaar oostwaarts voorbij het eilandje bij Kentons winkel.\n\n10 gouden dubloenen\n• Kist tussen potscherven ten noorden van de boeg.\n• Twee plekken rond het koraal ten noordoosten.\n• Onder het paddenstoelvormige koraal aan de noordkant.\n• In het zand bij de rompopening.\n• Als je er nog mist: controleer het zand bij de lage rotsen ten oosten van de romp.",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2322%3A%20Nuestra%20Senora%20Del%20Ocio",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2322%3A%20Nuestra%20Senora%20Del%20Ocio",
+      "extraSourceLabel": "Kaartpositie bij PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-44.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "sourceNumber": 22,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-43.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-23": {
+      "id": "guide-underwater-23",
+      "title": "Underwater Hotel",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2323%3A%20Underwater%20Hotel",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-46.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Underwater Hotel in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 23,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-45.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-24": {
+      "id": "guide-underwater-24",
+      "title": "Trolley Car Reefs",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2324%3A%20Trolley%20Car%20Reefs",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-48.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Trolley Car Reefs in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 24,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-47.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-25": {
+      "id": "guide-underwater-25",
+      "title": "Burg Facility 4",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mile Zero Air Station",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2325%3A%20Burg%20Facility%204",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-50.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Zoek het gele platform ten noorden van Mile Zero Air Station. Duik vanaf het platform naar beneden.",
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Mile Zero Air Station"
+      ],
+      "sourceNumber": 25,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-49.jpg",
+      "checkedOn": "2026-11-30",
+      "extraSource": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#burg-facility-4-location",
+      "extraSourceLabel": "Route en herkenningspunt"
+    },
+    "guide-underwater-26": {
+      "id": "guide-underwater-26",
+      "title": "Leonida Bay Carcass",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Leonida Bay",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2326%3A%20Leonida%20Bay%20Carcass",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-52.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Leonida Bay Carcass bij Leonida Bay. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Southwind en de baaien",
+        "Leonida Bay"
+      ],
+      "sourceNumber": 26,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-51.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-27": {
+      "id": "guide-underwater-27",
+      "title": "Bobcat Key Carcass",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "grass",
+      "chapter": 1,
+      "sourceLocation": "Bobcat Key",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2327%3A%20Bobcat%20Key%20Carcass",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-54.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Bobcat Key Carcass bij Bobcat Key. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Bobcat Key"
+      ],
+      "sourceNumber": 27,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-53.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-28": {
+      "id": "guide-underwater-28",
+      "title": "Aquatic Bones",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "keys",
+      "chapter": 1,
+      "sourceLocation": "Mariana County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2328%3A%20Aquatic%20Bones",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-56.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Aquatic Bones in Mariana County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Leonida Keys"
+      ],
+      "sourceNumber": 28,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-55.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-29": {
+      "id": "guide-underwater-29",
+      "title": "Capri Sound Carcass",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "port",
+      "chapter": 1,
+      "sourceLocation": "Capri Sound",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2329%3A%20Capri%20Sound%20Carcass",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-58.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Capri Sound Carcass bij Capri Sound. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri Sound"
+      ],
+      "sourceNumber": 29,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-57.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-30": {
+      "id": "guide-underwater-30",
+      "title": "Burg Facility 3",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "port",
+      "chapter": 1,
+      "sourceLocation": "Wild Hog Point",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2330%3A%20Burg%20Facility%203",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-60.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Vaar naar het gele platform ten westen van Wild Hog Point. Gebruik duikuitrusting voor deze diepe duik.",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Kustplaatsen",
+        "Wild Hog Point"
+      ],
+      "sourceNumber": 30,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-59.jpg",
+      "checkedOn": "2026-11-30",
+      "extraSource": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#burg-facility-3-location",
+      "extraSourceLabel": "Route en herkenningspunt"
+    },
+    "guide-underwater-31": {
+      "id": "guide-underwater-31",
+      "title": "Selfie Circle",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "port",
+      "chapter": 1,
+      "sourceLocation": "Kelly County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2331%3A%20Selfie%20Circle",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-62.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Selfie Circle in Kelly County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Port Gellhorn"
+      ],
+      "sourceNumber": 31,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-61.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-32": {
+      "id": "guide-underwater-32",
+      "title": "Kraken Sculpture",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "city",
+      "chapter": 1,
+      "sourceLocation": "Vice-Dale County",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2332%3A%20Kraken%20Sculpture",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-64.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Open het kaartbeeld voor Kraken Sculpture in Vice-Dale County. Vaar naar de gemarkeerde plek, trek duikuitrusting aan en duik tot de vondst verschijnt in Verkenning → Onderwatervondsten.",
+      "mapLayers": [
+        "Vice City"
+      ],
+      "sourceNumber": 32,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-63.jpg",
+      "checkedOn": "2026-11-30"
+    },
+    "guide-underwater-33": {
+      "id": "guide-underwater-33",
+      "title": "Burg Facility 2",
+      "category": "collectibles",
+      "collection": "Duikplekken en schatten",
+      "area": "ambrosia",
+      "chapter": 1,
+      "sourceLocation": "Little Hardin Island",
+      "source": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/#:~:text=Underwater%20Discovery%20%2333%3A%20Burg%20Facility%202",
+      "sourceName": "PowerPyx",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-66.jpg",
+      "screenshotCredit": "PowerPyx · onderwaterbeeld",
+      "detail": "Vaar ten oosten van Little Hardin Island naar het gele platform en duik onder de installatie.",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Ambrosia",
+        "Leonard County",
+        "Noord en aan het meer",
+        "Little Hardin Island"
+      ],
+      "sourceNumber": 33,
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discovery-location-65.jpg",
+      "checkedOn": "2026-11-30",
+      "extraSource": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#burg-facility-2-location",
+      "extraSourceLabel": "Route en herkenningspunt"
+    },
+    "excel-dive-7069022c3e0f6d10b4ed": {
+      "id": "excel-dive-7069022c3e0f6d10b4ed",
+      "collection": "Duikplekken en schatten",
+      "title": "Bobcat Dive Site",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "grass",
+      "sourceLocation": "Bobcat Key",
+      "detail": "Rif ten westen van Bobcat Key. Kam het gemarkeerde rif af met de detector. Beschikbaar na de laatste melding van Kenton, na Maritime Dispute in hoofdstuk 3. Gebruik de afzonderlijke schatbeelden om de detectorzoektocht te volgen.",
+      "source": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#:~:text=Bobcat%20Dive%20Site%20Location",
+      "kentonSet": 6,
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 6",
+      "mapLayers": [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Bobcat Key"
+      ],
+      "screenshot": "https://images.pushsquare.com/0bb82839bede0/bobcat-dive-site-location-1.900x.jpg",
+      "screenshotCredit": "Push Square · duikbeeld",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-1.jpg",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Captain’s Whistle",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-4.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-3.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Pirate’s Buckle",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-6.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-5.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Ivory Sundial",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-8.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-7.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Astrolabe",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-10.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-9.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Ceramic Pirate",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-12.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-11.jpg"
+        },
+        {
+          "number": 6,
+          "name": "Naval Hourglass",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-14.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-13.jpg"
+        }
+      ],
+      "checkedOn": "2026-11-30"
+    },
+    "excel-dive-a15788fa43ad4077fac8": {
+      "id": "excel-dive-a15788fa43ad4077fac8",
+      "collection": "Duikplekken en schatten",
+      "title": "Belpoint Strait",
+      "category": "collectibles",
+      "chapter": 1,
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "detail": "Diepe duik ten zuiden van Belpoint, westelijk van Bobcat Bight. Zoek op de bodem van het gemarkeerde gebied. Beschikbaar na de laatste melding van Kenton, na Maritime Dispute in hoofdstuk 3. Gebruik de afzonderlijke schatbeelden om de detectorzoektocht te volgen.",
+      "source": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures#:~:text=Belpoint%20Strait%20Location",
+      "kentonSet": 7,
+      "extraSource": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "extraSourceLabel": "Kenton-set 7",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "screenshot": "https://images.pushsquare.com/e3109d6e8dee6/belpoint-strait-location-1.900x.jpg",
+      "screenshotCredit": "Push Square · duikbeeld",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-2.jpg",
+      "treasures": [
+        {
+          "number": 1,
+          "name": "Avian Plate",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-16.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-15.jpg"
+        },
+        {
+          "number": 2,
+          "name": "Ancient Ingot",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-18.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-17.jpg"
+        },
+        {
+          "number": 3,
+          "name": "Golden Fish",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-20.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-19.jpg"
+        },
+        {
+          "number": 4,
+          "name": "Lover’s Grail",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-22.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-21.jpg"
+        },
+        {
+          "number": 5,
+          "name": "Ancient Bracelet",
+          "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-24.jpg",
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-23.jpg"
+        }
+      ],
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-04": {
+      "id": "bret-target-deck-04",
+      "title": "Rattlesnake Venom and an Armadillo Shell",
+      "collection": "Jachtopdrachten van Bret",
+      "area": "port",
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Port Gellhorn",
+      "detail": "Lever een Golden Fox, Eastern Diamondback Rattlesnake en Nine-Banded Armadillo af. Lever opdracht 3 af als Jason en wacht op Brets sms.",
+      "condition": "Lever opdracht 3 af als Jason en wacht op Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%234%3A%C2%A0Rattlesnake%20Venom%20and%20an%20Armadillo%20Shell",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraArea": "kalaga",
+      "additionalAreas": [],
+      "extraSourceLabel": "Eerdere gids",
+      "approximateLocation": true,
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    },
+    "bret-target-deck-05": {
+      "id": "bret-target-deck-05",
+      "title": "Black Fur and Predator Glands",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Northern Black Coyote, Black Fox, Leonida Black Panther. Doorzoek bos en veld rond de paarse zoekgebieden. Zoek de panter in het dichtste bos.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%235%3A%20Black%20Fur%20and%20Predator%20Glands",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-06": {
+      "id": "bret-target-deck-06",
+      "title": "Crocodile Meat and Cottonmouth Glands",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: American Crocodile, Leonida Cottonmouth Snake, Marsh Rabbit. Zoek langs de oevers in de zoekgebieden uit Brets sms. Het moeraskonijn kan zich verder van het water ophouden.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%236%3A%20Crocodile%20Meat%20and%20Cottonmouth%20Glands",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-07": {
+      "id": "bret-target-deck-07",
+      "title": "White Fur and Feathers",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Northern Albino Raccoon, Canada Goose, North American White River Otter. Controleer het water op gans en otter. Zoek de albino wasbeer na 19.30 uur in het dichtbegroeide deel.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%237%3A%20White%20Fur%20and%20Feathers",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-08": {
+      "id": "bret-target-deck-08",
+      "title": "Boar Meat and Bear Meat",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Gloriana Opossum, Spotted Wild Boar, American Black Bear. Zoek ’s nachts naar de opossum. Je kunt op hetzelfde moment ook het zwijn en de beer tegenkomen.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%238%3A%20Boar%20Meat%20and%20Bear%20Meat",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-09": {
+      "id": "bret-target-deck-09",
+      "title": "Turtle Shells and Iguana Genes",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Gulf Coast Box Turtle, Blue Axanthic Iguana, Leonida Black Bobcat. Zoek schildpad en leguaan langs het water. Zoek de zwarte bobcat in het dichtbegroeide deel.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%239%3A%20Turtle%20Shells%20and%20Iguana%20Genes",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-10": {
+      "id": "bret-target-deck-10",
+      "title": "Musk Glands and Gator Skin",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Round-Tailed Muskrat, Albino American Alligator, Mosaic Mottled Duck. Zoek de muskusrat langs de oever, de eend tussen andere eenden en de witte alligator in het water.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2310%3A%20Musk%20Glands%20and%20Gator%20Skin",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-11": {
+      "id": "bret-target-deck-11",
+      "title": "Iguana Glands and Turtle Meat",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Super Red Iguana, Softshell Turtle, Piebald Whitetail Buck. Zoek schildpad en rode leguaan bij het water. Controleer groepen herten op een bok met witte vlekken.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2311%3A%20Iguana%20Glands%20and%20Turtle%20Meat",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-12": {
+      "id": "bret-target-deck-12",
+      "title": "Rare Pelts and Rarer Glands",
+      "collection": "Jachtopdrachten van Bret",
+      "area": null,
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Paarse Target Deck-markeringen",
+      "detail": "Doeldieren: Northern Silver Coyote, Soot-Spotted Cottontail Rabbit, Albino Spectacled Caiman. Zoek het konijn bij wegen, de zilverkleurige coyote tussen de bomen en de kaaiman aan de waterlijn.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2312%3A%20Rare%20Pelts%20and%20Rarer%20Glands",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30"
+    },
+    "bret-target-deck-13": {
+      "id": "bret-target-deck-13",
+      "title": "Snapmatic Panther",
+      "collection": "Jachtopdrachten van Bret",
+      "area": "port",
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Belpoint",
+      "detail": "Doeldieren: Unique Panther. Volg de hoofdweg op Belpoint en let op sporen van de unieke panter.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2313%3A%20Snapmatic%20Panther",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ]
+    },
+    "bret-target-deck-14": {
+      "id": "bret-target-deck-14",
+      "title": "Snapmatic Coyote",
+      "collection": "Jachtopdrachten van Bret",
+      "area": "ambrosia",
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Belville",
+      "detail": "Doeldieren: Unique Coyote. Controleer de velden ten noorden van Belville, vooral rond de greppel aan de oostzijde.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2314%3A%20Snapmatic%20Coyote",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30",
+      "mapLayers": [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    },
+    "bret-target-deck-15": {
+      "id": "bret-target-deck-15",
+      "title": "Snapmatic White Fox",
+      "collection": "Jachtopdrachten van Bret",
+      "area": "port",
+      "chapter": 2,
+      "category": "activities",
+      "pendingActivity": true,
+      "sourceLocation": "Emerald Springs",
+      "detail": "Doeldieren: Unique White Fox. Zoek tussen de snelweg en het pretpark van Emerald Springs. Kijk rond de kleine vijvers.",
+      "condition": "Speel solo als Jason. Rond de vorige opdracht af en volg Brets sms.",
+      "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#:~:text=Target%20Deck%20%2315%3A%20Snapmatic%20White%20Fox",
+      "extraSource": "https://cutscenewire.com/games/gta-6/side-content/gta-6-brets-target-decks-hunting-guide/",
+      "extraSourceLabel": "Eerdere gids",
+      "sourceName": "PowerPyx",
+      "checkedOn": "2026-11-30",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Kelly County",
+        "South Kelly County",
+        "Emerald Springs"
+      ]
+    }
+  },
+  "added": [
+    {
+      "id": "guide-lg-flamingo-014",
+      "title": "Cocaïneflamingo 14 · Gullet Marsh",
+      "area": "grass",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Gullet Marsh",
+      "type": "verified",
+      "detail": "Zoek in het water van Gullet Marsh tussen de plastic flamingo’s die bij het riet drijven.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2014%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-014",
+      "sourceXY": [
+        507.91,
+        943.59
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-31-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 14,
+      "mapLayers": [
+        "Grassrivers",
+        "Binnenlandse moerassen",
+        "Pelican Valley",
+        "Gullet Marsh"
+      ]
+    },
+    {
+      "id": "guide-lg-flamingo-015",
+      "title": "Cocaïneflamingo 15 · Gullet Marsh",
+      "area": "grass",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Gullet Marsh",
+      "type": "verified",
+      "detail": "Kijk in de houten kist aan de waterkant van Gullet Marsh.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2015%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-015",
+      "sourceXY": [
+        508.46,
+        943.37
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-32-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 15,
+      "mapLayers": [
+        "Grassrivers",
+        "Binnenlandse moerassen",
+        "Pelican Valley",
+        "Gullet Marsh"
+      ]
+    },
+    {
+      "id": "guide-lg-flamingo-048",
+      "title": "Cocaïneflamingo 48 · Vice City",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Vice City",
+      "type": "verified",
+      "detail": "Kijk naast de groene houten kist bij de railing van het Vice City Oceanarium.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2048%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-048",
+      "sourceXY": [
+        742.35,
+        828.62
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-54-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 48,
+      "mapLayers": [
+        "Vice City"
+      ]
+    },
+    {
+      "id": "guide-lg-flamingo-049",
+      "title": "Cocaïneflamingo 49 · Vice City",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Vice City",
+      "type": "verified",
+      "detail": "Loop vanaf de vorige figuur een paar stappen langs de railing en kijk achter de groene houten kist.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2049%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-049",
+      "sourceXY": [
+        743.01,
+        828.33
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-55-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 49,
+      "mapLayers": [
+        "Vice City"
+      ]
+    },
+    {
+      "id": "guide-lg-flamingo-051",
+      "title": "Cocaïneflamingo 51 · Downtown",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Downtown",
+      "type": "verified",
+      "detail": "Zoek bij het reuzenrad in het park aan de jachthaven van Downtown.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2051%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-051",
+      "sourceXY": [
+        742.1,
+        716.04
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-23-sm.jpg",
+      "screenshotCredit": "Miami on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 51,
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Downtown"
+      ]
+    },
+    {
+      "id": "guide-lg-flamingo-074",
+      "title": "Cocaïneflamingo 74 · Little Cuba",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "sourceLocation": "Little Cuba",
+      "type": "verified",
+      "detail": "Doorzoek de garagewerkplaats in Little Cuba. Kijk bij de flamingo-onderdelen op de werkbank naast de buitenboordmotor.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2074%20Map",
+      "sourceName": "Leonida Guide",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-074",
+      "sourceXY": [
+        665.98,
+        759.16
+      ],
+      "sourceMapName": "Leonida Guide",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-76-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "checkedOn": "2026-11-30",
+      "sourceNumber": 74,
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    },
+    {
+      "id": "guide-style-van-dyke",
+      "title": "Van Dyke",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Ga in het winkelcentrum aan NE 18th St naar de bovenkant van de wenteltrap.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%2311%20%E2%80%93%C2%A0Van%20Dyke",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-38.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-37.jpg",
+      "screenshotCredit": "PowerPyx",
+      "condition": "Vindgidsen beschrijven verschillende herkenningspunten. Vergelijk het kaartbeeld en de opnamen voor je de locatie afvinkt.",
+      "sourceLocation": "Decor District",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Decor District"
+      ]
+    },
+    {
+      "id": "guide-style-blonde-brown-side-part-curtains",
+      "title": "Blonde-Brown Side Part Curtains",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Neem de lift in The Emerald naar het zwembad op het dak. Kijk onder een ligstoel.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%2312%20%E2%80%93%C2%A0Blonde-Brown%20Side%20Part%20Curtains",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-42.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-41.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Ocean Beach",
+      "mapLayers": [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    },
+    {
+      "id": "guide-style-rainbow-leopard-buzz-cut",
+      "title": "Rainbow Leopard Buzz Cut",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Kijk bij de schaaktafel in het park aan Delphino Cir.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%236%20%E2%80%93%C2%A0Rainbow%20Leopard%20Buzz%20Cut",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-21.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-20.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Bayside",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Bayside"
+      ]
+    },
+    {
+      "id": "guide-style-floral-bun-wavy-framing",
+      "title": "Floral Bun & Wavy Framing",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Zoek het tijdschrift in de opslagruimte van de In House-studio.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%238%20%E2%80%93%C2%A0Floral%20Bun%20%26%20Wavy%20Framing",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-31.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-30.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Decor District",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Decor District"
+      ]
+    },
+    {
+      "id": "guide-style-rose-high-twin-buns",
+      "title": "Rose High Twin Buns",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Kijk op het bed in appartement 05 van het gele complex aan Mirimar Dr.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%237%20%E2%80%93%C2%A0Rose%20High%20Twin%20Buns%20%E2%80%93%20Room%2005",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-27.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-26.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "La Perle",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "La Perle"
+      ]
+    },
+    {
+      "id": "guide-style-pixie-cut",
+      "title": "Pixie Cut",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Ga het Albany Hotel aan de zuidwestkant in, neem de lift en ga via de trap en twee ladders naar het terras met de jacuzzi.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%2310%20%E2%80%93%C2%A0Pixie%20Cut",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-38.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-37.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Washington Beach",
+      "mapLayers": [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Washington Beach"
+      ]
+    },
+    {
+      "id": "guide-style-orange-purple-neon-cat-eye",
+      "title": "Orange-Purple Neon Cat Eye",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Neem de oostelijke lift van Luxx Artemis Heights naar het penthouse. Zoek op het lagere dak.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%2311%20%E2%80%93%C2%A0Orange-Purple%20Neon%20Cat%20Eye",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-41.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-40.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Ocean Beach",
+      "mapLayers": [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    },
+    {
+      "id": "guide-style-tiger-eyes",
+      "title": "Tiger Eyes",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Zoek in Lot 6 het kantoor bij de deur naar het dak.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%239%20%E2%80%93%C2%A0Tiger%20Eyes",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-35.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-34.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Stockyard",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ]
+    },
+    {
+      "id": "guide-style-80s-pop-shimmer",
+      "title": "80’s Pop Shimmer",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Zoek in het achterste kantoor van Worn Out Warehouse.",
+      "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/#:~:text=%236%20%E2%80%93%C2%A080%E2%80%99s%20Pop%20Shimmer",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Lucia",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-23.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucias-magazine-styles-22.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Balsero",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    },
+    {
+      "id": "guide-style-rose-buzz-cut",
+      "title": "Rose Buzz Cut",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Kijk in de woonkamer van het blauwe huis bij NW 25th Pl en NW 26th St.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%2310%20%E2%80%93%C2%A0Rose%20Buzz%20Cut",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-35.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-34.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Balsero",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    },
+    {
+      "id": "guide-style-lumberjack",
+      "title": "Lumberjack",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Kijk op de bank in de witte stacaravan aan NW 22nd Pl.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%239%20%E2%80%93%C2%A0Lumberjack",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-31.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-30.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Balsero",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    },
+    {
+      "id": "guide-style-green-red-shards-buzz-cut",
+      "title": "Green & Red Shards Buzz Cut",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Tijdschriftstijlen Jason en Lucia",
+      "detail": "Doorzoek de steeg tussen Mrs B’s en Phil’s Ammu-Nation.",
+      "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=%235%20%E2%80%93%C2%A0Green%20%26%20Red%20Shards%20Buzz%20Cut",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://www.gtavl.com/news/gta-6-magazine-styles/",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "character": "Jason",
+      "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-17.jpg",
+      "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-16.jpg",
+      "screenshotCredit": "PowerPyx",
+      "sourceLocation": "Southside",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    },
+    {
+      "id": "guide-watch-powerpyx-14",
+      "title": "Crowex Ambassador · haventerminal",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Luxe horloges",
+      "detail": "Zoek in het magazijn van de Port VC Terminal op de stellingen.",
+      "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/#:~:text=%2314%20%E2%80%93%C2%A0Crowex%20Ambassador",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://gta6direct.com/shared/collectibles/styles",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "sourceNumber": 14,
+      "sourceMapName": "GTA6Direct",
+      "sourceXY": [
+        2319,
+        3230
+      ],
+      "mapSource": "https://gta6direct.com/map/v2/2319,3230,1",
+      "screenshot": "https://gta6direct.com/world/spots/luxury-watches/14-photo.webp",
+      "screenshotCredit": "PowerPyx via GTA6Direct",
+      "sourceLocation": "Port Vice City",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ]
+    },
+    {
+      "id": "guide-watch-powerpyx-17",
+      "title": "Crowex Submerge",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Luxe horloges",
+      "detail": "Ga bij Levelheaded Co. naar het magazijn. Keer de Domestobot om en open het verborgen vak in de romp.",
+      "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/#:~:text=%2317%20%E2%80%93%C2%A0Crowex%20Submerge",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://gta6direct.com/shared/collectibles/styles",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "sourceNumber": 17,
+      "sourceMapName": "GTA6Direct",
+      "sourceXY": [
+        2510,
+        2661
+      ],
+      "mapSource": "https://gta6direct.com/map/v2/2510,2661,1",
+      "screenshot": "https://gta6direct.com/world/spots/luxury-watches/17-photo.webp",
+      "screenshotCredit": "PowerPyx via GTA6Direct",
+      "sourceLocation": "Balsero",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    },
+    {
+      "id": "guide-watch-powerpyx-19",
+      "title": "Novak Laurent Argonaut · Augie’s Accounting",
+      "area": "city",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Luxe horloges",
+      "detail": "Kijk in de kast in het kantoor van Augie’s Accounting.",
+      "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/#:~:text=%2319%20%E2%80%93%C2%A0Noval%20Laurent%20Argonaut%20%28Variant%29",
+      "sourceName": "PowerPyx",
+      "extraSource": "https://gta6direct.com/shared/collectibles/styles",
+      "extraSourceLabel": "Tweede vindgids",
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "sourceNumber": 19,
+      "sourceMapName": "GTA6Direct",
+      "sourceXY": [
+        2633,
+        2856
+      ],
+      "mapSource": "https://gta6direct.com/map/v2/2633,2856,1",
+      "screenshot": "https://gta6direct.com/world/spots/luxury-watches/19-photo.webp",
+      "screenshotCredit": "PowerPyx via GTA6Direct",
+      "sourceLocation": "Rockridge",
+      "mapLayers": [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Rockridge"
+      ]
+    }
+  ],
+  "aliases": {
+    "guide-flamingo-watson-tafel-klein-gebouw": "guide-flamingo-mile-zero-tafel"
+  },
+  "coverage": "De 125 genummerde bronpinnen staan in de Excel-broncontrole. De app bevat gekoppelde vindplaatsen, nieuwe locaties en gemarkeerde voorlopige tips."
+};
