@@ -94691,40 +94691,47 @@ window.EXPLORER_COLLECTIBLE_UPDATE = {
           "number": 1,
           "name": "Captain’s Whistle",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-4.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-3.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-3.jpg",
+          "hint": "Duik naar de lichte zandstrook onder de rotswand. Controleer de overgang naar het donkerdere grind."
         },
         {
           "number": 2,
           "name": "Pirate’s Buckle",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-6.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-5.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-5.jpg",
+          "hint": "Kijk op het grind aan de voet van de begroeide helling, naast het lichtere zand."
         },
         {
           "number": 3,
           "name": "Ivory Sundial",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-8.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-7.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-7.jpg",
+          "hint": "Zoek bij het tonvormige voorwerp tussen de schuine balken. De vindplek ligt op het zand ernaast."
         },
         {
           "number": 4,
           "name": "Astrolabe",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-10.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-9.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-9.jpg",
+          "hint": "Volg het zand langs de donkere, uitstekende balken. Controleer de bodem direct naast de constructie."
         },
         {
           "number": 5,
           "name": "Ceramic Pirate",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-12.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-11.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-11.jpg",
+          "hint": "Gebruik de detector boven de steile, begroeide rotshelling. Vergelijk het zoekpunt met de afbeelding."
         },
         {
           "number": 6,
           "name": "Naval Hourglass",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-14.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-13.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-13.jpg",
+          "hint": "Zoek op het zand tussen de rotsen. Gebruik de grote begroeide rotswand uit het beeld als herkenningspunt."
         }
       ],
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-11-30",
+      "condition": "Volg Kentons paarse schatkist. Deze vindplek telt mee voor de Kenton-set. Het bezoek verhoogt de teller Onderwatervondsten niet volgens Push Square."
     },
     "excel-dive-a15788fa43ad4077fac8": {
       "id": "excel-dive-a15788fa43ad4077fac8",
@@ -94753,34 +94760,40 @@ window.EXPLORER_COLLECTIBLE_UPDATE = {
           "number": 1,
           "name": "Avian Plate",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-16.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-15.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-15.jpg",
+          "hint": "Zoek in de lichte strook op de bodem bij de donkere vertakte begroeiing."
         },
         {
           "number": 2,
           "name": "Ancient Ingot",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-18.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-17.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-17.jpg",
+          "hint": "Beweeg met de detector over het lichtere stukje bodem onder de rotsige, begroeide rand."
         },
         {
           "number": 3,
           "name": "Golden Fish",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-20.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-19.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-19.jpg",
+          "hint": "Controleer de donkere bodem bij de voet van de helling. Zoek vanaf de lichtere rotsen links in het beeld."
         },
         {
           "number": 4,
           "name": "Lover’s Grail",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-22.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-21.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-21.jpg",
+          "hint": "Zoek naast de schuin oplopende balken. Volg de bodem langs het hout."
         },
         {
           "number": 5,
           "name": "Ancient Bracelet",
           "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-24.jpg",
-          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-23.jpg"
+          "mapSource": "https://www.powerpyx.com/wp-content/uploads/gta6-kenton-set-location-23.jpg",
+          "hint": "Controleer de bodem aan de rand van het donkere rotsblok. Volg de detector tot het opgraafpunt verschijnt."
         }
       ],
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-11-30",
+      "condition": "Volg Kentons paarse schatkist. Deze vindplek telt mee voor de Kenton-set. Het bezoek verhoogt de teller Onderwatervondsten niet volgens Push Square."
     },
     "bret-target-deck-04": {
       "id": "bret-target-deck-04",
@@ -95012,6 +95025,910 @@ window.EXPLORER_COLLECTIBLE_UPDATE = {
         "South Kelly County",
         "Emerald Springs"
       ]
+    },
+    "guide-flamingo-mile-zero-tafel": {
+      "id": "guide-flamingo-mile-zero-tafel",
+      "title": "Tafel bij de oostelijke brug",
+      "area": "keys",
+      "sourceLocation": "Mile Zero Air Station",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk bij het raam in het kleine vervallen vertrek met graffiti.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%202%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Mile Zero Air Station"
+      ],
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000825",
+      "extraSourceLabel": "Controlebron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-002",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-05-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "sourceNumber": 2,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        329.2,
+        1179.57
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-goose-key-strandfeest": {
+      "id": "guide-flamingo-goose-key-strandfeest",
+      "title": "Strandfeest op het oostelijke eiland",
+      "area": "keys",
+      "sourceLocation": "Permit Keys",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek op het strand naast het blauwe hokje met het zonnenbord en het zonnepaneel.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%204%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000827",
+      "extraSourceLabel": "Controlebron",
+      "mapLayers": [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Southwind en de baaien",
+        "Permit Keys"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-004",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-06-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "sourceNumber": 4,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        348.36,
+        1129.37
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-lento-versierd-huis": {
+      "id": "guide-flamingo-lento-versierd-huis",
+      "title": "Opvallend versierd huis",
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk naast het grote hanenbeeld in de achtertuin met opblaasfiguren bij The Wonder Whale.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%206%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000821",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-03-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-006",
+      "sourceNumber": 6,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        549.54,
+        1154.07
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-lento-oever-zuidwest": {
+      "id": "guide-flamingo-lento-oever-zuidwest",
+      "title": "Oever in het zuidwesten",
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Loop vanaf de stenen golfbreker een paar stappen het heldere water in.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%207%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000842",
+      "extraSourceLabel": "Controlebron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-007",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-28-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 7,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        543.05,
+        1139.03
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-lento-tuin-west": {
+      "id": "guide-flamingo-lento-tuin-west",
+      "title": "Tuin aan het westelijke water",
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk langs de houten schutting in een achtertuin op Key Lento, bij de rode bloemenstruik.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%208%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000820",
+      "extraSourceLabel": "Controlebron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-008",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-29-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 8,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        559.16,
+        1124.27
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-lento-voortuin-oost": {
+      "id": "guide-flamingo-lento-voortuin-oost",
+      "title": "Oostelijke voortuin",
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Volg Surfside Dr vanaf Key Lento Kahuna naar het zuiden. Zoek bij de brievenbus aan de hoek van het witte huis, onder het donkere raam en naast de stenen plantenrand.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%209%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000822",
+      "extraSourceLabel": "Controlebron",
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-009",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-02-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "sourceNumber": 9,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        596.74,
+        1104.18
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-lento-noord-brandkraan": {
+      "id": "guide-flamingo-lento-noord-brandkraan",
+      "title": "Tussen twee bomen bij de brandkraan",
+      "area": "keys",
+      "sourceLocation": "Key Lento",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk onder de palmen op het donkere grasveld bij het Arrow-tankstation op Key Lento.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2010%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000823",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-01-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-010",
+      "sourceNumber": 10,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        600.21,
+        1064.11
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-watson-motel": {
+      "id": "guide-flamingo-watson-motel",
+      "title": "Afval bij het motel",
+      "area": "grass",
+      "sourceLocation": "Watson Bay",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk bij de zuidwesthoek van het motel in Watson Bay, tussen de vuilniszakken bij de wand met graffiti.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2013%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000523",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-09-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-013",
+      "sourceNumber": 13,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        477.17,
+        924.39
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-capri-volcano": {
+      "id": "guide-flamingo-capri-volcano",
+      "title": "Blauw huis bij Volcano Coffee Co.",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek in de voortuin met veel flamingobeelden en een pauw in Capri.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2024%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000845",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-11-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-024",
+      "sourceNumber": 24,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        268.84,
+        691.2
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-belpoint-steiger": {
+      "id": "guide-flamingo-belpoint-steiger",
+      "title": "Zuidoostelijke steiger",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek op de houten steiger aan de zuidoostkant van Belpoint, bij het lichaam.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2028%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000516",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-12-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-028",
+      "sourceNumber": 28,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        220.37,
+        753.12
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-belpoint-groot-huis": {
+      "id": "guide-flamingo-belpoint-groot-huis",
+      "title": "Groot wit huis",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk op de grond onder de paalwoning, bij de trap.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2029%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000517",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-13-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-029",
+      "sourceNumber": 29,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        213.41,
+        755.25
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-belpoint-klein-huis": {
+      "id": "guide-flamingo-belpoint-klein-huis",
+      "title": "Klein wit huis",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk bij de hoek van het kleinere witte huis, naast de groene deur bij het verlichte kamp.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2030%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000518",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-14-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-030",
+      "sourceNumber": 30,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        211.01,
+        754.34
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-belpoint-container": {
+      "id": "guide-flamingo-belpoint-container",
+      "title": "In de strandcontainer",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek in de open zeecontainer op het weststrand van Belpoint. Op het tweede bronbeeld is de binnenkant zichtbaar.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2033%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000519",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-15-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-033",
+      "sourceNumber": 33,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        170.05,
+        744.27
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-belpoint-strandvuur": {
+      "id": "guide-flamingo-belpoint-strandvuur",
+      "title": "Naast het vuur",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Kijk in het zand tussen de strandstoelen.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2035%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000520",
+      "extraSourceLabel": "Controlebron",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-16-sm.jpg",
+      "screenshotCredit": "vassillios16 on YouTube via Leonida Guide",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-035",
+      "sourceNumber": 35,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        169.54,
+        743.84
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-gellhorn-achtertuin-noord": {
+      "id": "guide-flamingo-gellhorn-achtertuin-noord",
+      "title": "Achtertuin met flamingo’s",
+      "area": "port",
+      "sourceLocation": "Port Gellhorn",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek de juiste figuur tussen de tuinflamingo’s op het gras.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2090%20Map",
+      "sourceName": "Leonida Guide",
+      "type": "verified",
+      "checkedOn": "2026-11-30",
+      "availabilityBasis": "De gids noemt dit een vondst in de open wereld. Toegang kan afhangen van waar je al kunt komen.",
+      "collection": "Cocaïneflamingo’s",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-92-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "extraSource": "https://gtadb.net/gta-6-map/interactive/?category=collectibles&type=cocaine-flamingos&set=cocaine-flamingos&marker=IG6_000850",
+      "extraSourceLabel": "Controlebron",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-090",
+      "sourceNumber": 90,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        314.32,
+        443.48
+      ],
+      "provisionalTip": false
+    },
+    "guide-flamingo-capri-steiger-melding": {
+      "id": "guide-flamingo-capri-steiger-melding",
+      "title": "Steiger bij een lichaam",
+      "area": "keys",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek op de steiger naast het lichaam. Mogelijk is dit dezelfde figuur als bij Zuidoostelijke steiger in Belpoint. Vink deze tip alleen af als je hier een andere figuur registreert.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-051",
+      "sourceName": "GTABase",
+      "type": "uncertain",
+      "checkedOn": "2026-11-25",
+      "availabilityBasis": "De bronpin bestaat. De plek kan samenvallen met een bestaande vermelding.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "provisionalTip": true,
+      "extraSource": "https://lootmapped.com/gta-6/map/",
+      "extraSourceLabel": "Andere gebiedsaanduiding",
+      "duplicateOf": "guide-flamingo-belpoint-steiger"
+    },
+    "guide-flamingo-capri-gezonken-schip-melding": {
+      "id": "guide-flamingo-capri-gezonken-schip-melding",
+      "title": "Tuinflamingo’s bij een gezonken schip",
+      "area": "keys",
+      "sourceLocation": "Capri",
+      "category": "collectibles",
+      "chapter": 1,
+      "detail": "Zoek met Focus tussen de roze figuren bij het wrak. LootMapped noemt Belpoint, waardoor dit kan samenvallen met Scheepswrak aan de binnenkust.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos#hidden-package-050",
+      "sourceName": "GTABase",
+      "type": "uncertain",
+      "checkedOn": "2026-11-25",
+      "availabilityBasis": "De bronpin bestaat. De plek kan samenvallen met een bestaande vermelding.",
+      "collection": "Cocaïneflamingo’s",
+      "approximateLocation": true,
+      "provisionalTip": true,
+      "screenshot": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-cocaine-flamingo-hidden-package-b2472cc4-320.webp",
+      "screenshotCredit": "GTABase (spelersbijdrage)",
+      "extraSource": "https://lootmapped.com/gta-6/map/",
+      "extraSourceLabel": "Andere gebiedsaanduiding",
+      "duplicateOf": "guide-flamingo-belpoint-binnenkust-wrak"
+    },
+    "excel-482f040d8fe8f6a332d5": {
+      "id": "excel-482f040d8fe8f6a332d5",
+      "title": "Unique Black Bear",
+      "area": "city",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Hamlet",
+      "detail": "Zoek ten zuiden van Hamlet langs de rotsige bosrand.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-black-bear",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniqueblackbear",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-0698fc9309419cdc7172": {
+      "id": "excel-0698fc9309419cdc7172",
+      "title": "Unique Buck",
+      "area": "kalaga",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Grayson",
+      "detail": "Volg de kust ten noordoosten van Grayson en zoek op een open plek achter de kliffen.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-buck",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquebuck",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-2c278087aea14c96ac1f": {
+      "id": "excel-2c278087aea14c96ac1f",
+      "title": "Unique Coyote",
+      "area": "ambrosia",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Belville",
+      "detail": "Controleer de sloot ten oosten van het veld bij de boerderijen ten noorden van Belville. Komt ook voor in Bret’s Target Decks.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-coyote",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquecoyote",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-ef7ead4e23a07639b4c9": {
+      "id": "excel-ef7ead4e23a07639b4c9",
+      "title": "Unique Panther",
+      "area": "port",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Belpoint Island",
+      "detail": "Volg de hoofdweg over het eiland en zoek naar sporen. Komt ook voor in Bret’s Target Decks.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-panther",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquepanther",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-d33773c7eadf2069e9d4": {
+      "id": "excel-d33773c7eadf2069e9d4",
+      "title": "Unique White Fox",
+      "area": "port",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Emerald Springs · Howe Dairy",
+      "detail": "Zoek bij de kleine vijvers en langs de rand van de snelweg. Komt ook voor in Bret’s Target Decks.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-white-fox",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquewhitefox",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-bc5ff337b2a04dba6c89": {
+      "id": "excel-bc5ff337b2a04dba6c89",
+      "title": "Unique Wild Boar",
+      "area": "port",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Wild Hog Point",
+      "detail": "Zoek in de modderige begroeiing ten zuiden van de oude radarschotel.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-wild-boar",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquewildboar",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-b36c6914bede5703a9ce": {
+      "id": "excel-b36c6914bede5703a9ce",
+      "title": "Unique Crocodile",
+      "area": "grass",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Wetman Bay · Cottonmouth Lake",
+      "detail": "De gids noemt dit Snapmatic Alligator. Zoek langs de mangrove-oever tussen Wetman Bay en Cottonmouth Lake.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-crocodile",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniquecrocodile",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-e218086705b7b29ca399": {
+      "id": "excel-e218086705b7b29ca399",
+      "title": "Unique Swamp Alligator",
+      "area": "port",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Dieren bestuderen",
+      "sourceLocation": "Buckskin Swamp",
+      "detail": "Controleer de ondiepe modderbanken rond de verzonken hut.",
+      "source": "https://game-checklists.com/gta6/animals-checklist/#unique-swamp-alligator",
+      "sourceName": "game-checklists.com",
+      "pendingActivity": true,
+      "animalGameId": "uniqueswampalligator",
+      "gameRegistrationSource": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "extraArea": "grass",
+      "additionalAreas": [],
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "extraSourceLabel": "PowerPyx · Snapmatic-dieren",
+      "checkedOn": "2026-11-30"
+    },
+    "excel-80e7cd03f9a799af139e": {
+      "id": "excel-80e7cd03f9a799af139e",
+      "title": "Maibatsu Penumbra Vehicle (Cars: Coupes)",
+      "area": "keys",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Key Lento",
+      "detail": "Zoek naast Shirley’s huis.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://sweatschool.app/gta-6/vehicles/maibatsu-penumbra/",
+      "vehicleGameId": "maibatsupenumbra",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "additionalAreas": [],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-7d8b78a912c83a852eaf": {
+      "id": "excel-7d8b78a912c83a852eaf",
+      "title": "Del Perro Scorcher Vehicle (Bikes)",
+      "area": "keys",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Key Lento",
+      "detail": "Controleer de muur achter het huis bij de bronpin. Ambrosia heeft een tweede vindmelding.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://sweatschool.app/gta-6/vehicles/del-perro-scorcher/",
+      "vehicleGameId": "delperroscorcher",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "additionalAreas": [
+        "ambrosia"
+      ],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-cfc9819bcd01d0939c63": {
+      "id": "excel-cfc9819bcd01d0939c63",
+      "title": "Dinka Enduro",
+      "area": "keys",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Key Lento · Goose Key · Watson Bay",
+      "detail": "Kijk onder een huis op Key Lento of bij de schuilplaats in Watson Bay. In Ambrosia is een nachtelijke melding.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "screenshot": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.0-2n5rm9n8.rq.jpg?akim=1&imdensity=1&imwidth=3840",
+      "screenshotCredit": "© Rockstar Games · officiële Ultimate Edition-screenshot",
+      "imageSource": "https://www.rockstargames.com/VI/media/screenshots",
+      "vehiclePhotoLink": "https://meowdb.com/gta6/vehicles/dinka-enduro",
+      "vehicleGameId": "72dinkaenduro",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "extraArea": null,
+      "additionalAreas": [
+        "ambrosia"
+      ],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-cd4f43dea9d458109f11": {
+      "id": "excel-cd4f43dea9d458109f11",
+      "title": "Brute Boxville Vehicle (Cars: Vans)",
+      "area": "ambrosia",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Waning Sands",
+      "detail": "Controleer de bronpin in Waning Sands. Tiny Franks Boxville achter de kledingwinkel op Key Lento kan een aparte uitvoering zijn.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://meowdb.com/gta6/vehicles/brute-boxville",
+      "vehicleGameId": "bruteboxville",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "additionalAreas": [],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-86e1bf9fbcf1c5b55f21": {
+      "id": "excel-86e1bf9fbcf1c5b55f21",
+      "title": "Taci Ragno Vehicle (Bikes)",
+      "area": "ambrosia",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Waning Sands",
+      "detail": "Voorlopige vindplek. Open de bronkaart voor de pin in Waning Sands.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://meowdb.com/gta6/vehicles/taci-ragno",
+      "vehicleGameId": "taciragno",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "additionalAreas": [],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "guide-game-vehicle-vapidriata": {
+      "id": "guide-game-vehicle-vapidriata",
+      "title": "Vapid Riata",
+      "category": "activities",
+      "collection": "Voertuigmodellen scannen",
+      "pendingActivity": true,
+      "area": "ambrosia",
+      "chapter": 1,
+      "detail": "Open de bronkaart voor de pin in Ambrosia. Tallaloko blijft een alternatief.",
+      "source": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "sourceName": "Sweat School / PowerPyx",
+      "type": "verified",
+      "vehicleGameId": "vapidriata",
+      "additionalAreas": [
+        "kalaga"
+      ],
+      "sourceLocation": "Ambrosia",
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "approximateLocation": true,
+      "extraArea": null,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-89bab3aa3855bb8e9ec8": {
+      "id": "excel-89bab3aa3855bb8e9ec8",
+      "title": "Dinka Verus Vehicle (Bikes)",
+      "area": "ambrosia",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Ambrosia",
+      "detail": "Voorlopige vindplek. Open de bronkaart voor de pin in Ambrosia.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://meowdb.com/gta6/vehicles/dinka-verus",
+      "additionalAreas": [],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-e09fbbe0468643737143": {
+      "id": "excel-e09fbbe0468643737143",
+      "title": "'95 Bravado Bison 900",
+      "area": "port",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Voertuigmodellen scannen",
+      "sourceLocation": "Port Gellhorn",
+      "detail": "Controleer Port Gellhorn voor een bruikbaar exemplaar. De bronpin in Ambrosia wijst naar een wrak.",
+      "source": "https://game-checklists.com/gta6/vehicles-checklist/",
+      "sourceName": "game-checklists.com",
+      "workbookStatus": "Modelvermelding",
+      "pendingActivity": true,
+      "extraSource": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+      "extraSourceLabel": "GTABase · voertuigpinnen",
+      "vehiclePhotoLink": "https://sweatschool.app/gta-6/vehicles/95-bravado-bison-900/",
+      "vehicleGameId": "95bravadobison900",
+      "gameRegistrationSource": "https://sweatschool.app/gta-6/gameplay/all-vehicles-by-class/",
+      "additionalAreas": [],
+      "approximateLocation": true,
+      "checkedOn": "2026-11-30"
+    },
+    "excel-bebf1d27cf40b5ce69bc": {
+      "id": "excel-bebf1d27cf40b5ce69bc",
+      "title": "Masks",
+      "area": "keys",
+      "category": "collectibles",
+      "chapter": 1,
+      "collection": "Uitrusting",
+      "sourceLocation": "Key Lento · Chuck’s Tackle & Shot",
+      "detail": "Volgens GTA Dojo kun je hier een masker kopen zodra Gear Up vrij verkennen opent. De bronnen verschillen over automatische ontgrendeling.",
+      "source": "https://game-checklists.com/gta6/weapons-checklist/",
+      "sourceName": "game-checklists.com",
+      "extraArea": null,
+      "additionalAreas": [],
+      "approximateLocation": false,
+      "extraSource": "https://gtadojo.com/guides/equipment-unlocks",
+      "extraSourceLabel": "GTA Dojo · uitrusting",
+      "checkedOn": "2026-11-30"
     }
   },
   "added": [
@@ -95588,10 +96505,324 @@ window.EXPLORER_COLLECTIBLE_UPDATE = {
         "Noordelijke wijken",
         "Rockridge"
       ]
+    },
+    {
+      "id": "guide-lg-flamingo-027",
+      "title": "Cocaïneflamingo 27 · Capri",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "area": "port",
+      "sourceLocation": "Capri",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      "detail": "Kijk onder de brug bij Capri tussen de betonnen pijlers aan de waterlijn.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2027%20Map",
+      "sourceName": "Leonida Guide",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+      "extraSourceLabel": "Controlebron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-027",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-42-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 27,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        270.05,
+        680.74
+      ],
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "provisionalTip": false
+    },
+    {
+      "id": "guide-lg-flamingo-037",
+      "title": "Cocaïneflamingo 37 · Belpoint",
+      "chapter": 1,
+      "category": "collectibles",
+      "collection": "Cocaïneflamingo’s",
+      "area": "port",
+      "sourceLocation": "Belpoint",
+      "mapLayers": [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Belpoint"
+      ],
+      "detail": "Kijk in de ondiepe plas op het strand naast de drijvende houten kist.",
+      "source": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations#:~:text=Flamingo%2037%20Map",
+      "sourceName": "Leonida Guide",
+      "extraSource": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+      "extraSourceLabel": "Controlebron",
+      "mapSource": "https://leonidaguide.com/map#cocaine-flamingo-037",
+      "screenshot": "https://leonidaguide.com/assets/img/flamingo-46-sm.jpg",
+      "screenshotCredit": "Game Guides Channel on YouTube via Leonida Guide",
+      "sourceNumber": 37,
+      "sourceMapName": "Leonida Guide",
+      "sourceXY": [
+        162.63,
+        688.07
+      ],
+      "checkedOn": "2026-11-30",
+      "type": "verified",
+      "provisionalTip": false
+    },
+    {
+      "chapter": 1,
+      "category": "collectibles",
+      "checkedOn": "2026-11-30",
+      "id": "guide-snapmatic-golf-course-alligator",
+      "title": "Snapmatic Golf Course Alligator",
+      "area": "city",
+      "sourceLocation": "Leaf Links",
+      "detail": "Zoek vroeg in de ochtend bij de vijver van hole 4.",
+      "condition": "Wacht op Brets tip en zoek bij droog weer.",
+      "collection": "Snapmatic-dieren",
+      "pendingActivity": true,
+      "source": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "sourceName": "PowerPyx",
+      "type": "verified"
+    },
+    {
+      "chapter": 1,
+      "category": "collectibles",
+      "checkedOn": "2026-11-30",
+      "id": "guide-tattoo-backyard-wrestler-luchadora",
+      "title": "Backyard Wrestler Belt & Luchadora",
+      "area": "city",
+      "sourceLocation": "Hamlet",
+      "detail": "Scan het tijdschrift bij de backyard-worstelring. Eén scan ontgrendelt twee tatoeages.",
+      "collection": "Tijdschrifttatoeages",
+      "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
+      "sourceName": "PowerPyx",
+      "type": "verified"
+    },
+    {
+      "chapter": 1,
+      "category": "collectibles",
+      "checkedOn": "2026-11-30",
+      "id": "guide-tattoo-wandering-cowboy-cowgirl",
+      "title": "Wandering Cowboy & Wandering Cowgirl",
+      "area": "kalaga",
+      "sourceLocation": "Bonanza",
+      "detail": "Zoek bij Bonanza Harbor, nabij de stuntsprong. Eén scan ontgrendelt beide tatoeages.",
+      "collection": "Tijdschrifttatoeages",
+      "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
+      "sourceName": "PowerPyx",
+      "type": "verified"
+    },
+    {
+      "chapter": 1,
+      "category": "collectibles",
+      "checkedOn": "2026-11-30",
+      "id": "guide-tattoo-vice-city-monster-sculpture",
+      "title": "Vice City Monster Sculpture",
+      "area": "city",
+      "sourceLocation": "Washington Beach · Neptune Rises",
+      "detail": "Zoek onder de brug bij de voeten van het Neptunusbeeld.",
+      "collection": "Tijdschrifttatoeages",
+      "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
+      "sourceName": "PowerPyx",
+      "type": "verified"
+    },
+    {
+      "chapter": 1,
+      "category": "collectibles",
+      "checkedOn": "2026-11-30",
+      "id": "guide-tattoo-zombie-deer",
+      "title": "Zombie Deer",
+      "area": "kalaga",
+      "sourceLocation": "Grayson",
+      "detail": "Volg de zwarte spookkat om toegang tot het gebouw te krijgen. Kijk vervolgens onder de tafel.",
+      "collection": "Tijdschrifttatoeages",
+      "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
+      "sourceName": "PowerPyx",
+      "type": "verified"
     }
   ],
   "aliases": {
-    "guide-flamingo-watson-tafel-klein-gebouw": "guide-flamingo-mile-zero-tafel"
+    "guide-flamingo-watson-tafel-klein-gebouw": "guide-flamingo-mile-zero-tafel",
+    "guide-flamingo-capri-steiger-melding": "guide-flamingo-belpoint-steiger",
+    "guide-flamingo-capri-gezonken-schip-melding": "guide-flamingo-belpoint-binnenkust-wrak"
   },
-  "coverage": "De 125 genummerde bronpinnen staan in de Excel-broncontrole. De app bevat gekoppelde vindplaatsen, nieuwe locaties en gemarkeerde voorlopige tips."
+  "coverage": "De Excel-broncontrole volgt alle 125 genummerde bronpinnen. De app bevat bestaande vindplaatsen, aanvullingen en gemarkeerde voorlopige tips."
+};
+
+window.EXPLORER_ATLAS_PINS = {
+  "guide-flamingo-goose-key-strandfeest": {
+    "xy": [
+      133.04,
+      603.46
+    ],
+    "n": 4,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-004",
+    "area": "keys",
+    "layers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Permit Keys"
+    ]
+  },
+  "guide-flamingo-lento-versierd-huis": {
+    "xy": [
+      235.51,
+      616.67
+    ],
+    "n": 6,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-006"
+  },
+  "guide-flamingo-lento-oever-zuidwest": {
+    "xy": [
+      232.19,
+      608.16
+    ],
+    "n": 7,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-007"
+  },
+  "guide-flamingo-lento-tuin-west": {
+    "xy": [
+      240.38,
+      599.73
+    ],
+    "n": 8,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-008"
+  },
+  "guide-flamingo-lento-voortuin-oost": {
+    "xy": [
+      259.51,
+      588.19
+    ],
+    "n": 9,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-009"
+  },
+  "guide-flamingo-lento-oever-noordoost": {
+    "xy": [
+      277.9,
+      552.95
+    ],
+    "n": 11,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-011"
+  },
+  "guide-flamingo-watson-motel": {
+    "xy": [
+      198.49,
+      486.7
+    ],
+    "n": 13,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-013",
+    "area": "grass",
+    "layers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingo-watson-grot": {
+    "xy": [
+      172.42,
+      461.19
+    ],
+    "n": 21,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-021"
+  },
+  "guide-flamingo-capri-halloween": {
+    "xy": [
+      108.34,
+      369.96
+    ],
+    "n": 22,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-022"
+  },
+  "guide-flamingo-capri-hotel": {
+    "xy": [
+      95.1,
+      366.5
+    ],
+    "n": 23,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-023"
+  },
+  "guide-flamingo-capri-volcano": {
+    "xy": [
+      92.24,
+      355.28
+    ],
+    "n": 24,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-024"
+  },
+  "guide-flamingo-capri-barbecue": {
+    "xy": [
+      90.25,
+      348.36
+    ],
+    "n": 25,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-025"
+  },
+  "guide-flamingo-belpoint-steiger": {
+    "xy": [
+      67.6,
+      390.59
+    ],
+    "n": 28,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-028",
+    "area": "port",
+    "layers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Belpoint"
+    ]
+  },
+  "guide-flamingo-belpoint-vuurtoren": {
+    "xy": [
+      63.65,
+      390.99
+    ],
+    "n": 31,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-031"
+  },
+  "guide-flamingo-belpoint-gele-container": {
+    "xy": [
+      41.33,
+      385.82
+    ],
+    "n": 34,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-034"
+  },
+  "guide-flamingo-belpoint-noordelijke-steiger": {
+    "xy": [
+      37.46,
+      353.42
+    ],
+    "n": 36,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-036"
+  },
+  "guide-flamingo-southside-hartjes": {
+    "xy": [
+      275.22,
+      442.81
+    ],
+    "n": 45,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-045"
+  },
+  "guide-flamingo-rockridge-winkel": {
+    "xy": [
+      293.21,
+      344.4
+    ],
+    "n": 53,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-053"
+  },
+  "guide-flamingo-gellhorn-achtertuin-noord": {
+    "xy": [
+      115.23,
+      214.61
+    ],
+    "n": 90,
+    "source": "https://leonidaguide.com/map#cocaine-flamingo-090"
+  }
 };
