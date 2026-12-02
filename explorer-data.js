@@ -103804,3 +103804,3515 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "approximateLocation": true
   }
 });
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "excel-9d4b0d833b5b402954b9": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "sourceLocation": "Waning Sands · Capri · Ocean Beach",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#maibatsu-boomazoom",
+    "detail": "Zoek eerst naar deze scooter in Waning Sands. Capri en Ocean Beach zijn de volgende opties.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    ]
+  },
+  "excel-93d0f1b1ad130aea934f": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#nagasaki-carbon-rs",
+    "detail": "Controleer het terrein en de omgeving van Gellhorn International Raceway op deze motor.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Gellhorn"
+    ]
+  },
+  "excel-2eef021a620eff1fe811": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Thrillbilly Mud Club · Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#maibatsu-sanchez",
+    "detail": "Begin bij de Thrillbilly Mud Club. Als daar geen Sanchez staat, zoek dan rond Hamlet.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "excel-9f886278e20b8e385a4c": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "sourceLocation": "Belville · Gellhorn International Raceway · Stockyard · Southside · Balsero · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-buffalo",
+    "detail": "Zoek in Belville en bij Gellhorn International Raceway naar het model uit 2019. Voor het model uit 2007 noemt de bron Stockyard, Southside en Balsero.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-e785312b14e7daacd21f": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "kalaga"
+    ],
+    "sourceLocation": "La Perle · Hamlet · Lummox County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#classique-stallion",
+    "detail": "Begin je zoektocht bij La Perle. De bron noemt ook Hamlet, Lummox County. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "La Perle"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "excel-6e4009dd99c8b964dd38": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-gauntlet-custom",
+    "detail": "Controleer de boerenschuren in Ambrosia op een deels gerestaureerde Gauntlet Custom. De bron noemt een schuur in Ambrosia als vindplek.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-b0c436740de975db1509": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Leonard County · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#pfister-astron",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ]
+  },
+  "excel-891e5e2566ee95af4505": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-tulip",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-03deca479a51d2166a70": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Vice City · Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-picador",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-22899b9845136e5e5284": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#karin-feroci",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-b6e938ef6629c55a3031": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Watson Bay · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#willard-lasso",
+    "detail": "Begin je zoektocht bij Watson Bay. De bron noemt ook Vice City. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "excel-0ffb2f2b5ec7dbcb3c89": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Watson Bay · Port Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dundreary-arcturus",
+    "detail": "Begin je zoektocht bij Watson Bay. De bron noemt ook Port Vice City. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ]
+    ]
+  },
+  "excel-3feee3028f7091338c6c": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Peacock Bay · Balsero · Little Cuba",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-impaler",
+    "detail": "Begin je zoektocht bij Peacock Bay. De bron noemt ook Balsero, Little Cuba. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    ]
+  },
+  "excel-99be83af035fe13ab5ce": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Stockyard · Little Cuba",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#imponte-ruiner",
+    "detail": "Begin je zoektocht bij Port Gellhorn. De bron noemt ook Stockyard, Little Cuba. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    ]
+  },
+  "excel-be40287964ee32ffa091": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-impaler-sz",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-277db83872f0cb022d64": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Bayside · Gellhorn International Raceway · Little Cuba",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#obey-8f-drafter",
+    "detail": "Begin je zoektocht bij Bayside. De bron noemt ook Gellhorn International Raceway, Little Cuba. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Bayside"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    ]
+  },
+  "excel-98153e1084dcadbbedd5": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Peacock Bay · Bayside · Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#albany-v-str",
+    "detail": "Begin je zoektocht bij Peacock Bay. De bron noemt ook Bayside, Gellhorn International Raceway. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Bayside"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ]
+  },
+  "excel-00f5dcfea2bc6299e023": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#principe-alvino-v1",
+    "detail": "Begin je zoektocht bij Gellhorn International Raceway. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Gellhorn"
+    ]
+  },
+  "excel-92cd72ff09bf94edae7c": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#ubermacht-rebla-gts",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-a41c16f76eef24280a0c": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-stanier-g2",
+    "detail": "Begin je zoektocht bij Hamlet. De bron noemt ook Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-73f329b2e8593c1d841d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Vice City · VCIA",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-aleutian",
+    "detail": "Begin je zoektocht bij Port Vice City. De bron noemt ook VCIA. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ],
+      [
+        "Vice City",
+        "VCIA"
+      ]
+    ]
+  },
+  "excel-c02e11c5e8bf56a68509": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass",
+      "ambrosia"
+    ],
+    "sourceLocation": "Port Gellhorn · Watson Bay · Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-montagne-xl",
+    "detail": "Begin je zoektocht bij Port Gellhorn. De bron noemt ook Watson Bay, Ambrosia. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ]
+  },
+  "excel-321db7ade011977f27fc": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Key Lento · Leonida Keys · Kelly County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#78-osprey-journey",
+    "detail": "Begin je zoektocht bij Key Lento. De bron noemt ook Leonida Keys, Kelly County. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ]
+    ]
+  },
+  "excel-d4a3d888c0fd41d06f42": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Vice City · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#pfister-comet-s2-cabrio",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-69eb5a97898b34dc82f0": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Peacock Bay · Little Cuba · Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#interstate-ambulance",
+    "detail": "Scan de ambulance in het ziekenhuisverkeer rond Peacock Bay, Little Cuba of Hamlet.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "excel-2766fe5caa89cdaedb2f": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "keys",
+      "grass"
+    ],
+    "sourceLocation": "Leonard County · Vice City · Mariana County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#hvy-bulldozer",
+    "detail": "Kijk bij bouwterreinen. Begin in Leonard County en probeer daarna Vice-Dale County en Mariana County.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ]
+  },
+  "excel-e9bcf4d0569b7b9184cf": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "kalaga",
+      "grass"
+    ],
+    "sourceLocation": "Mariana County · Balsero · Millport",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#81-jobuilt-phantom-custom",
+    "detail": "Begin je zoektocht bij Mariana County. De bron noemt ook Balsero, Millport. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Mount Kalaga",
+        "Millport",
+        "Stad en bassin",
+        "Millport"
+      ]
+    ]
+  },
+  "excel-00e1804ff630f43cf472": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton · Port Vice City · Downtown",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#whiffler-dashound",
+    "detail": "Begin je zoektocht bij Salton. De bron noemt ook Port Vice City, Downtown. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Salton"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Downtown"
+      ]
+    ]
+  },
+  "excel-80378607b69a68ac79fe": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Grassrivers · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#hvy-wastelander",
+    "detail": "Controleer de zoekregio’s in de bron op de zware terreinwagen met de grote open laadbak.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ]
+  },
+  "excel-3d5d252860feaa0774ef": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Balsero · Peacock Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-dominator",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt ook Peacock Bay. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ]
+  },
+  "excel-007a2b95bae27cd5f6bb": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Lummox County · Hamlet · Stockyard",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dundreary-chino",
+    "detail": "Begin je zoektocht bij Lummox County. De bron noemt ook Hamlet, Stockyard. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Mount Kalaga"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ]
+    ]
+  },
+  "excel-3f965002e39768211780": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "port"
+    ],
+    "sourceLocation": "Ambrosia · Vice City · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#77-imponte-phoenix",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-9cad03aec98d192ee882": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "kalaga",
+      "city"
+    ],
+    "sourceLocation": "Ambrosia · Lummox County · La Perle",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#78-declasse-tulip-m-100",
+    "detail": "Begin je zoektocht bij Ambrosia. De bron noemt ook Lummox County, La Perle. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "La Perle"
+      ]
+    ]
+  },
+  "excel-a7449095aafc28569cbd": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Leonida Keys · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-vigero-zx-convertible",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ]
+  },
+  "excel-8e80f2f8caa3b5d7110a": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Vice City · Leonard County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-bison",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County"
+      ]
+    ]
+  },
+  "excel-b5f649dbcd87dd03b179": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "sourceLocation": "Mount Kalaga National Park · Port Gellhorn · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-bison-1800",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Mount Kalaga"
+    ]
+  },
+  "excel-3e416771b1f796e9acfb": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Kelly County · Belville · Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-bison-3800",
+    "detail": "Begin je zoektocht bij Kelly County. De bron noemt ook Belville, Gellhorn International Raceway. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ]
+  },
+  "excel-2a68c58267ddb512ac01": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys"
+    ],
+    "sourceLocation": "Port Gellhorn · Leonida Keys",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#84-declasse-bobcat-xl",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ]
+  },
+  "excel-b0919d37a660cd9ba880": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Hamlet · Kelly County · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-montagne-pickup",
+    "detail": "Begin je zoektocht bij Hamlet. De bron noemt ook Kelly County, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-87483889f62c38c9e065": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia",
+      "city"
+    ],
+    "sourceLocation": "Gellhorn International Raceway · Lake Leonida · Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#86-declasse-rancher",
+    "detail": "Begin je zoektocht bij Gellhorn International Raceway. De bron noemt ook Lake Leonida, Hamlet. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Noord en aan het meer",
+        "Lake Leonida"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "excel-c9cbbd862208ef20d5a9": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Vice City · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#84-karin-rebel",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-8de558248d179ff40fcd": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Thrillbilly Mud Club · Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-sandking-xl",
+    "detail": "Begin je zoektocht bij Port Gellhorn. De bron noemt ook Thrillbilly Mud Club, Hamlet. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "excel-efaec7dd3f6649414ea9": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys"
+    ],
+    "sourceLocation": "Kelly County · Thrillbilly Mud Club · Leonida Keys",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-sandking-xt",
+    "detail": "Begin je zoektocht bij Kelly County. De bron noemt ook Thrillbilly Mud Club, Leonida Keys. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ]
+  },
+  "excel-c306b0a194bed038f876": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia",
+      "kalaga"
+    ],
+    "sourceLocation": "Vice City · Ambrosia · Mount Kalaga National Park",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#81-declasse-walton",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-4ac663b25e525a3b5ed2": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass",
+      "kalaga"
+    ],
+    "sourceLocation": "Port Gellhorn · Grassrivers · Mount Kalaga National Park",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#83-willard-moocher",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ]
+  },
+  "excel-a309c138a2eafde75373": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Belville",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-rumpo",
+    "detail": "Zoek naar gesloten bestelwagens in Belville, Leonard County.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Belville"
+    ]
+  },
+  "excel-032efa447d8451a80941": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys"
+    ],
+    "sourceLocation": "VCIA · Goose Key · Southside",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-shuttle",
+    "detail": "Begin bij de luchthaven van Vice City. De bron noemt ook Goose Key en Southside.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "VCIA"
+      ],
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    ]
+  },
+  "excel-848c6c81cb9364dffd1e": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass",
+      "city"
+    ],
+    "sourceLocation": "Ambrosia · Watson Bay · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-sojourn",
+    "detail": "Begin je zoektocht bij Ambrosia. De bron noemt ook Watson Bay, Vice City. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ]
+  },
+  "excel-926d3d2946db70e03a9e": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia",
+      "keys",
+      "grass"
+    ],
+    "sourceLocation": "Port Vice City · Ambrosia · Mariana County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-speedo",
+    "detail": "Begin je zoektocht bij Port Vice City. De bron noemt ook Ambrosia, Mariana County. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Port Vice City"
+    ]
+  },
+  "excel-e4e938e36db4bf34818e": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#95-willard-trotter",
+    "detail": "Begin je zoektocht bij Gellhorn International Raceway. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Gellhorn"
+    ]
+  },
+  "excel-43784a54911c0f22ef4d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Southside · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#karin-vivanite",
+    "detail": "Begin je zoektocht bij Southside. De bron noemt ook Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-468389acee0fa919ce05": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Gellhorn International Raceway · Stockyard · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#fathom-fr36",
+    "detail": "Begin je zoektocht bij Gellhorn International Raceway. De bron noemt ook Stockyard, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-a752d95dd5cb9a665265": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Little Cuba · Southside · Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#karin-asterope-gz",
+    "detail": "Begin je zoektocht bij Little Cuba. De bron noemt ook Southside, Ambrosia. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    ]
+  },
+  "excel-4c08f30ef9632fdae08b": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Little Cuba",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-bogan",
+    "detail": "Begin je zoektocht bij Little Cuba. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Little Cuba"
+    ]
+  },
+  "excel-a5f53375c48356620659": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dinka-chavos-xs",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ]
+  },
+  "excel-f8195b159afada56e630": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#85-albany-emperor",
+    "detail": "Begin je zoektocht bij Hamlet. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ]
+  },
+  "excel-8481bc5aafc9d9fda9e7": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bf-greta",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-6a217c8e80404a613c4a": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#92-willard-grouse",
+    "detail": "Begin je zoektocht bij Ambrosia. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-48d11f2d7d54e26fd561": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "VCIA · Ambrosia · Grassrivers",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-lowline",
+    "detail": "Begin je zoektocht bij VCIA. De bron noemt ook Ambrosia, Grassrivers. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA"
+    ]
+  },
+  "excel-c13ba945f7d6559e2ef1": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Ambrosia · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#albany-primo",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-c1a60aba54a872ba89ce": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Decor District",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#coil-raiden",
+    "detail": "Begin je zoektocht bij Decor District. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Decor District"
+    ]
+  },
+  "excel-10c13d08e895a8c40ee7": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys",
+      "port"
+    ],
+    "sourceLocation": "La Perle · Goose Key · Kelly County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#benefactor-schafter-s",
+    "detail": "Begin je zoektocht bij La Perle. De bron noemt ook Goose Key, Kelly County. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "La Perle"
+      ],
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ]
+    ]
+  },
+  "excel-183e1ac57a4bf47f3004": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "kalaga"
+    ],
+    "sourceLocation": "Vice City · Mount Kalaga National Park",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dinka-sugoi",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-c30a4e7297726e8a2188": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Southside · Stockyard · Belville",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#obey-tailgater-s",
+    "detail": "Begin je zoektocht bij Southside. De bron noemt ook Stockyard, Belville. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ]
+  },
+  "excel-789ae9bf665cbecd150f": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass",
+      "port"
+    ],
+    "sourceLocation": "Southside · Watson Bay · Capri",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#willard-transient",
+    "detail": "Begin in Southside. De bron noemt ook Watson Bay en Capri als plekken om het model te vinden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    ]
+  },
+  "excel-c900a0dd3ea1b096180a": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Southside",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#karin-allander",
+    "detail": "Begin je zoektocht bij Southside. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Southside"
+    ]
+  },
+  "excel-1f13f77a88cd5fecaff7": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#gallivanter-baller",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-56f2da25817220e06932": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Leonard County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#albany-cavalcade-xl",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ]
+  },
+  "excel-6ad7e16e8be0f3a111ed": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys"
+    ],
+    "sourceLocation": "Vice City · Leonida Keys",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-dorado",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-474ed16c862c6301090f": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Crosstown · Ocean Beach",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-granger",
+    "detail": "Begin je zoektocht bij Crosstown. De bron noemt ook Ocean Beach. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Crosstown"
+      ],
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    ]
+  },
+  "excel-b2ec28fc51700c0e870a": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Ambrosia · Vice Beach · Peacock Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-granger-3600lx",
+    "detail": "Begin je zoektocht bij Ambrosia. De bron noemt ook Vice Beach, Peacock Bay. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ]
+  },
+  "excel-6e4c4652546a8e6641f0": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-gresley-xt",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-2cf195e6dfd2ce25adca": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "grass"
+    ],
+    "sourceLocation": "Leonard County · Vice City · Grassrivers",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dundreary-landstalker-xl",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ]
+  },
+  "excel-43ecab9528c62d38307b": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-montagne",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-5a30223b1b0dcb7c948a": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Balsero · Southside",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#benefactor-xls",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt ook Southside. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    ]
+  },
+  "excel-7b0ed378f40046c445df": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Belville",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#schyster-pmp-700",
+    "detail": "Begin je zoektocht bij Belville. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Belville"
+    ]
+  },
+  "excel-0e60e613e34a109e899d": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Leonida Keys",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-71-parkland",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ]
+  },
+  "excel-f8acbd56954c32d79d09": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "sourceLocation": "Key Lento · Capri · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-32-hustler",
+    "detail": "Begin je zoektocht bij Key Lento. De bron noemt ook Capri, Vice City. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    ]
+  },
+  "excel-c3de723b5e12c648d595": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys",
+      "city"
+    ],
+    "sourceLocation": "Capri · Key Lento · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#79-bravado-youga-xl",
+    "detail": "Begin je zoektocht bij Capri. De bron noemt ook Key Lento, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-313242707150793fd6f6": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Balsero · Capri · Ocean Beach",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#pfister-comet-retro-custom",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt ook Capri, Ocean Beach. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    ]
+  },
+  "excel-f4dbc01590567ee92670": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "port"
+    ],
+    "sourceLocation": "Belville · Vice City · Gellhorn International Raceway",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-buffalo-stx",
+    "detail": "Begin je zoektocht bij Belville. De bron noemt ook Vice City, Gellhorn International Raceway. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ]
+  },
+  "excel-b04683a910f4b6a494a2": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Southside · Little Cuba · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#karin-intruder",
+    "detail": "Begin je zoektocht bij Southside. De bron noemt ook Little Cuba, Port Gellhorn. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    ]
+  },
+  "excel-7d9edf010fa9d3ea1d70": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ocean Beach",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#55-vapid-stanier",
+    "detail": "Als je de pre-orderbonus hebt, zoek je de geel-witte Vapid Stanier aan Shore Drive bij het Ocean View Hotel.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ]
+  },
+  "excel-0260e1b34d1cacdf52b5": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Hamlet · Thrillbilly Mud Club",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#nagasaki-blazer",
+    "detail": "Begin je zoektocht bij Hamlet. De bron noemt ook Thrillbilly Mud Club. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ]
+    ]
+  },
+  "excel-3d0362ec6cd8f1f6cbac": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "kalaga",
+      "ambrosia"
+    ],
+    "sourceLocation": "Key Lento · Mount Kalaga National Park · Waning Sands",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#59-albany-devanity",
+    "detail": "Begin je zoektocht bij Key Lento. De bron noemt ook Mount Kalaga National Park, Waning Sands. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Mount Kalaga",
+        "Mount Kalaga National Park"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ]
+    ]
+  },
+  "excel-6a075a81a4ea0c1448d6": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "keys",
+      "grass"
+    ],
+    "sourceLocation": "Leonard County · Kelly County · Mariana County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#55-declasse-bobcat-500",
+    "detail": "Begin je zoektocht bij Leonard County. De bron noemt ook Kelly County, Mariana County. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ]
+    ]
+  },
+  "excel-ef232fb390dbfb901b23": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#principe-esskey",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "excel-be06382fc6850e73d685": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass"
+    ],
+    "sourceLocation": "Thrillbilly Mud Club · Watson Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#72-western-cliffhanger",
+    "detail": "Begin je zoektocht bij Thrillbilly Mud Club. De bron noemt ook Watson Bay. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ]
+  },
+  "excel-77a6967bf60677d18ab6": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#lcc-avarus",
+    "detail": "Begin je zoektocht bij Ambrosia. De bron noemt deze omgeving. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-be20e81435162112c18e": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#nagasaki-nimbe",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ]
+  },
+  "excel-5e8a4406a2ea66641289": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Bayside · Port Vice City · Belville",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#walter-cruiser",
+    "detail": "Begin je zoektocht bij Bayside. De bron noemt ook Port Vice City, Belville. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Bayside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ]
+  },
+  "excel-4707ba42e8c6b99f36b2": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Downtown · Ocean Beach · Tequesta",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#shift-e-fan-e",
+    "detail": "Begin je zoektocht bij Downtown. De bron noemt ook Ocean Beach, Tequesta. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Downtown"
+      ],
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Tequesta"
+      ]
+    ]
+  },
+  "excel-3c98b77795c67c348d32": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ocean Beach · Tequesta · Vice Beach",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#del-perro-erode",
+    "detail": "Begin je zoektocht bij Ocean Beach. De bron noemt ook Tequesta, Vice Beach. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Tequesta"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ]
+  },
+  "excel-915bc89eb89a529fb696": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Peacock Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#clarion",
+    "detail": "Begin je zoektocht bij Vice Beach. De bron noemt ook Peacock Bay. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ]
+  },
+  "excel-c3c8dc4835ba1945153b": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys",
+      "port"
+    ],
+    "sourceLocation": "Watson Bay · Leonida Keys · Capri",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#rugger-cretacean",
+    "detail": "Begin je zoektocht bij Watson Bay. De bron noemt ook Leonida Keys, Capri. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    ]
+  },
+  "excel-5d0aad15bc2892f0ee78": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Mile Zero Air Station",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#hauners-cargobob",
+    "detail": "Scan deze zware militaire helikopter op Goose Key bij Mile Zero Air Station.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Uiteinde van de eilandketen",
+      "Mile Zero Air Station"
+    ]
+  },
+  "excel-eaa5c36a493b2f058725": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Mile Zero Air Station",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#buckingham-valkyrie",
+    "detail": "Controleer Mile Zero Air Station op Goose Key. De voertuigchecklist plaatst dit type in de lijst van militaire voertuigen bij de basis.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Uiteinde van de eilandketen",
+      "Mile Zero Air Station"
+    ]
+  },
+  "excel-44530cb92e04039508d4": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Leonard County · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#97-interstate-benson",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ]
+  },
+  "excel-37a90f86c250798399e9": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Balsero · VCIA",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#cartright-hauler",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt ook VCIA. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Vice City",
+        "VCIA"
+      ]
+    ]
+  },
+  "excel-f00888ff519889ec83a8": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "VCIA",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-d7700",
+    "detail": "Controleer de serviceparkeerplaatsen van Vice City International Airport op deze werktruck.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA"
+    ]
+  },
+  "excel-ab96a35fbcbbd5a6d7e5": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Port Vice City · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vapid-guardian-tx2",
+    "detail": "Begin je zoektocht bij Port Gellhorn. De bron noemt ook Port Vice City, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-90f4fbe14a95c047b1a6": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Goose Key · Vice City · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#maibatsu-iota",
+    "detail": "Begin je zoektocht bij Goose Key. De bron noemt ook Vice City, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-5eb56eabf094344e5820": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Rockridge · Waning Sands · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#maibatsu-mule",
+    "detail": "Begin je zoektocht bij Rockridge. De bron noemt ook Waning Sands, Balsero. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Rockridge"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "excel-dd8ee4b2bd1187d3fe30": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Leonard County · Ambrosia · Stockyard",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#jobuilt-mb2-10",
+    "detail": "Begin je zoektocht bij Leonard County. De bron noemt ook Ambrosia, Stockyard. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ]
+    ]
+  },
+  "excel-5ba77362f92aa5821fd7": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Mariana County · VCIA · Waning Sands",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#jobuilt-rubble",
+    "detail": "Begin je zoektocht bij Mariana County. De bron noemt ook VCIA, Waning Sands. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "VCIA"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ]
+    ]
+  },
+  "excel-aa1081f2941597a0ad3c": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia",
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Ambrosia · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#mtl-packer",
+    "detail": "Begin je zoektocht bij Port Gellhorn. De bron noemt ook Ambrosia, Vice City. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "excel-3e8e4e8708cc9f95c2c7": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Watson Bay · Waning Sands",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#maibatsu-caddy",
+    "detail": "Begin je zoektocht bij Watson Bay. De bron noemt ook Waning Sands. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ]
+    ]
+  },
+  "excel-2a02975a360916bf9b2d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vliegveldterrein",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#brute-ripley",
+    "detail": "Kijk op het vliegveldterrein bij de vliegtuigslepers naast de HVY Airtug.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA",
+      "Luchthaven en omgeving",
+      "Vliegveldterrein"
+    ]
+  },
+  "excel-d4ccfebda3a5fee47d85": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Balsero · Gellhorn International Raceway · Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#80-interstate-yankee",
+    "detail": "Begin je zoektocht bij Balsero. De bron noemt ook Gellhorn International Raceway, Ambrosia. Scan het juiste model zodra je het tegenkomt.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ]
+  },
+  "excel-338b82da2f0bf738324f": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#lifta",
+    "detail": "Controleer magazijnen in de door de bron genoemde zoekregio’s op deze vorkheftruck.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ]
+  },
+  "excel-079ebae727f4aa865272": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ambrosia",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#stanley-furrow-tc-2350",
+    "detail": "Zoek op het platteland van Ambrosia bij de akkers naar dit model landbouwtractor.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ]
+  },
+  "excel-8307dfcd347b45f8c34c": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "port"
+    ],
+    "sourceLocation": "Ambrosia · Vice City · Kelly County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#99-jack-sheepe-fieldmaster",
+    "detail": "Controleer de boerderijen in Ambrosia en het landelijke verkeer in Vice-Dale County en Kelly County.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ]
+    ]
+  },
+  "excel-ac930cb2dfc50c72e7e6": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass"
+    ],
+    "sourceLocation": "Kelly County · Grassrivers",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#hulls-seacab",
+    "detail": "Kijk bij de watertaxi’s op de wateren van Kelly County. Grassrivers is een tweede zoekregio.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ]
+  },
+  "guide-game-vehicle-bottcher020": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "VCIA",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bottcher-020",
+    "detail": "Controleer waar de grote verkeersvliegtuigen staan op Vice City International Airport.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA"
+    ]
+  },
+  "guide-game-vehicle-buckinghamshamal": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Vice City · Leonard County",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#buckingham-shamal",
+    "detail": "Controleer het verkeer en de parkeerplekken in deze door de bron genoemde zoekgebieden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County"
+      ]
+    ]
+  },
+  "guide-game-vehicle-72schysterdeviant": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Capri",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#72-deviant",
+    "detail": "Ultimate Edition. Wacht op Wymans oproep, betaal zijn bijdrage via BuckMe en haal de auto op bij de sloperij aan de rand van Capri.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Capri"
+    ]
+  },
+  "guide-game-vehicle-67siriustransgressor": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#67-transgressor",
+    "detail": "Ultimate Edition. Scan de drie wrakken in Port Gellhorn en betaal Wyman via BuckMe. Haal daarna de herbouwde auto bij zijn sloperij op.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-game-vehicle-07bravadobuffalo": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Stockyard · Southside · Balsero",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-buffalo",
+    "detail": "Begin in Stockyard. Probeer daarna Southside en Balsero. Dit is de Buffalo uit 2007, die apart staat van het model uit 2019.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ]
+  },
+  "guide-game-vehicle-19bravadobuffalo": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "sourceLocation": "Belville · Gellhorn International Raceway · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#bravado-buffalo",
+    "detail": "Begin in Belville. De bron noemt ook Vice-Dale County en Gellhorn International Raceway voor de Buffalo uit 2019.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ]
+  },
+  "guide-game-vehicle-dinkadoublet": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Gellhorn International Raceway · Stockyard",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vehicle-double-t",
+    "detail": "Controleer de omgeving van het circuit in Gellhorn en zoek anders in Stockyard.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ]
+    ]
+  },
+  "guide-game-vehicle-walterlombike": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ocean Beach · Peacock Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vehicle-lombike",
+    "detail": "Zoek naar de deelfietsen bij openbare fietsstallingen. Begin in Ocean Beach en probeer daarna Peacock Bay.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ]
+  },
+  "guide-game-vehicle-dinkaversus": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#dinka-verus",
+    "detail": "De checklist schrijft dit ATV-model als Dinka Verus. Controleer het verkeer in de genoemde regio’s.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ]
+  },
+  "guide-game-vehicle-clario": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Peacock Bay",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#clarion",
+    "detail": "Zoek op het water bij Vice Beach en Peacock Bay. De checklist spelt de naam van deze tweemotorige speedboot als Clarion.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ]
+  },
+  "guide-game-vehicle-lapwingnimbus": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vehicle-nimbus",
+    "detail": "De voertuiggids vermeldt Vice City als zoekregio voor deze tweemotorige zakenjet.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ]
+  },
+  "guide-game-vehicle-99interstatestockade": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Kelly County · Belville",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#vehicle-interstate-stockade-99",
+    "detail": "Scan de gepantserde Stockade uit 1999 op wegen in Kelly County of bij Belville.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ]
+  },
+  "excel-a9a50238d2f6ccaa596c": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Peacock Bay · Waning Sands · Bayside",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#lure-predator-l20s",
+    "detail": "Zoek eerst bij Peacock Bay, daarna bij Waning Sands en Bayside. De kleine boot staat in de bron als Lure Predator L20S.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Bayside"
+      ]
+    ]
+  },
+  "guide-game-vehicle-waltercrusher": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Vice City · Capri · Vice Beach",
+    "areaEvidence": "https://www.gta6walk.com/vehicles/crusher/",
+    "detail": "Kijk naar de Crusher-fiets in Vice-Dale County, Capri en Vice Beach. Daar toont de bronkaart de hoogste kans.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ]
+  },
+  "guide-game-vehicle-mtlcr5013": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "kalaga",
+      "city"
+    ],
+    "sourceLocation": "Port Gellhorn · Lummox County · Hamlet",
+    "areaEvidence": "https://www.gta6walk.com/vehicles/cr5013/",
+    "detail": "Begin in Port Gellhorn. Gebruik Lummox County en Hamlet als tweede zoekgebied voor deze industriële machine.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ]
+  },
+  "guide-game-vehicle-dump": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass"
+    ],
+    "sourceLocation": "Mariana County",
+    "areaEvidence": "https://www.gta6walk.com/vehicles/dump/",
+    "detail": "Zoek bij industrie en grondverzet in Mariana County. De bron geeft twee meldingen in deze county, zonder precieze startplek.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ]
+  },
+  "excel-46312ede1b4e64983616": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "searchArea": "Vrachtverkeer in Leonida",
+    "sourceLocation": "Vrachtverkeer in Leonida",
+    "detail": "Scan een passerende Cartright Biff in het gewone vrachtverkeer. De bron noemt dit model als rondrijdende vrachtwagen.",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#cartright-biff"
+  },
+  "excel-d8e5ee8ce6d272a20b00": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "searchArea": "Buslijnen in Leonida",
+    "sourceLocation": "Buslijnen in Leonida",
+    "detail": "Volg de stadsbuslijnen en scan een passerende Whiffler Bus vanaf de stoep.",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#whiffler-bus"
+  },
+  "excel-17797b0e2272038687cd": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "VCIA",
+    "areaEvidence": "https://wiki-gta6.com/vehicles/taxi-318",
+    "detail": "Kijk naar de taxi op Stanier G2-basis bij Vice City International Airport en langs de busroutes.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA"
+    ]
+  },
+  "guide-game-vehicle-taxi": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "VCIA",
+    "areaEvidence": "https://wiki-gta6.com/vehicles/taxi-318",
+    "detail": "Kijk naar de taxi op Stanier G2-basis bij Vice City International Airport en langs de busroutes.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City",
+      "VCIA"
+    ]
+  },
+  "excel-6416827c8c367415423f": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Grassrivers · Gellhorn · South Kelly County",
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#rattlesnake",
+    "detail": "Dit is de Eastern Diamondback Rattlesnake. Luister bij bomen in Grassrivers, ten westen van LTF Airfield, of rond Gellhorn en South Kelly County naar het geratel.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Port Gellhorn",
+        "Kelly County",
+        "South Kelly County"
+      ]
+    ]
+  },
+  "excel-2cbf8d0f50ab45d626b3": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · Corsair Key",
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#atlantic-sailfish",
+    "detail": "Zoek in diep water bij de riffen en wrakken ten zuiden van Key Lento of vaar richting Corsair Key.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Eilanden en zeestraten",
+        "Corsair Key"
+      ]
+    ]
+  },
+  "excel-c51b9759c9366d4df5d0": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "searchArea": "Diepe open zee",
+    "sourceLocation": "Diepe open zee",
+    "detail": "Zoek in diep open water voor de kust van Leonida. Gebruik het menu Dieren om je registratie te controleren.",
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#north-atlantic-swordfish"
+  },
+  "excel-animal-d3b4d2ebca9a6e2574e6": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "searchArea": "Diepe open zee",
+    "sourceLocation": "Diepe open zee",
+    "detail": "Zoek buiten de ondiepe kustwateren. De bron plaatst de reuzenmanta in diep Atlantisch water.",
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-giant-oceanic-manta-ray"
+  },
+  "guide-standard-weapon-53": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [
+      "city",
+      "port"
+    ],
+    "sourceLocation": "Key Lento · Hamlet · Port Gellhorn",
+    "areaEvidence": "https://game-checklists.com/gta6/weapons-checklist/#hawk-and-little-morgan",
+    "detail": "Ultimate Edition. Claim de revolver vanaf hoofdstuk 2 uit het wapenkastje bij een Ammu-Nation. De genoemde winkels zijn voorbeelden.",
+    "guideRoutesOnly": true,
+    "approximateLocation": false,
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    ]
+  },
+  "guide-standard-weapon-55": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/weapons-checklist/#brass-knuckles",
+    "detail": "Te koop bij Big Shots in Hamlet. De bron noemt een prijs van $95.",
+    "guideRoutesOnly": true,
+    "approximateLocation": false,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ]
+  },
+  "guide-standard-weapon-62": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "areaEvidence": "https://game-checklists.com/gta6/weapons-checklist/#switchblade",
+    "detail": "Te koop bij Big Shots in Hamlet. De bron noemt een prijs van $290.",
+    "guideRoutesOnly": true,
+    "approximateLocation": false,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ]
+  },
+  "guide-standard-weapon-63": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton",
+    "areaEvidence": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+    "detail": "Kijk tijdens Car Service in de kofferbak van de auto met de achtergelaten uitrusting bij de werkplaats in Salton.",
+    "guideRoutesOnly": true,
+    "approximateLocation": false,
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ]
+  },
+  "guide-standard-weapon-64": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-041",
+    "detail": "Kijk onder het viaduct op de bronkaart. De granaten staan vermeld bij een houten kist naast een bouwlamp en schoppen.",
+    "guideRoutesOnly": true,
+    "approximateLocation": false,
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-game-vehicle-principelectro": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "city"
+    ],
+    "sourceLocation": "Gellhorn International Raceway · Stockyard · Rockridge",
+    "areaEvidence": "https://www.gtabase.com/vehicles/gta-6/lectro",
+    "detail": "Begin bij Gellhorn International Raceway. De GTABase-kaart noemt daarna Stockyard en Rockridge.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Rockridge"
+      ]
+    ]
+  },
+  "guide-game-vehicle-82maibatsucaddy": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "ambrosia"
+    ],
+    "sourceLocation": "Watson Bay · Waning Sands",
+    "areaEvidence": "https://www.gtabase.com/vehicles/gta-6/caddy",
+    "detail": "Zoek eerst in Watson Bay en daarna in Waning Sands. GTABase noemt uitdrukkelijk het model uit 1982.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ]
+    ]
+  },
+  "guide-game-vehicle-98vapidstanier": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "kalaga"
+    ],
+    "sourceLocation": "Rockridge · Port Gellhorn · Lummox County",
+    "areaEvidence": "https://www.gtabase.com/vehicles/gta-6/stanier",
+    "detail": "Begin in Rockridge en kijk vervolgens in Port Gellhorn of Lummox County. Dit is de Stanier uit 1998.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Rockridge"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    ]
+  },
+  "guide-game-vehicle-29declasseimpaler": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Peacock Bay · Balsero · Little Cuba",
+    "areaEvidence": "https://game-checklists.com/gta6/vehicles-checklist/#declasse-impaler",
+    "detail": "Begin in Peacock Bay en zoek daarna in Balsero of Little Cuba. Bronlijsten schrijven het bouwjaar van dit specifieke sedanmodel als 2020 of ’29.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    ]
+  },
+  "guide-standard-weapon-59": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Hamlet · Capri",
+    "areaEvidence": "https://gta6bible.com/weapons/heavy-duty-blade/",
+    "detail": "De wapengids noemt Ammu-Nation als verkooppunt. Begin bij een winkel met een ruim assortiment en controleer de voorraad op de spelkaart.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ]
+    ]
+  },
+  "guide-game-vehicle-80declasseimpaler": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet · Little Cuba",
+    "areaEvidence": "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+    "detail": "Kijk naar de Impaler uit 1980 in Hamlet of Little Cuba. Controleer het bouwjaar bij het scannen.",
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Centrum en west",
+        "Little Cuba"
+      ]
+    ]
+  }
+});
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "excel-39339b935e21dbe8304f": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Stockyard"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ],
+    "guideRoutesOnly": true,
+    "approximateLocation": true,
+    "sourceLocation": "Stockyard · Hamlet",
+    "detail": "Kijk naar geparkeerde exemplaren rond Stockyard en Hamlet. GamesDB meldt vooral daar mogelijke parkeerplekken. Scan de gewone Hermes ’50.",
+    "areaEvidence": "https://gamesdb.gg/gta-6/vehicles/50-albany-hermes",
+    "screenshot": "assets/vehicles/hermes-50.jpg",
+    "imageSource": "https://www.gtabase.com/gta-6/vehicles/hermes-50",
+    "screenshotCredit": "Rockstar Games via GTABase"
+  },
+  "guide-game-vehicle-95interstatebenson": {
+    "searchArea": "Vrachtverkeer in Leonida",
+    "sourceLocation": "Vrachtverkeer in Leonida",
+    "detail": "Kijk uit naar de Benson in het vrachtverkeer. Scan hem met WAiNK of rijd er één keer in. ViceRepère toont bij de ’95 een beeld waarop het spelmenu ’97 vermeldt. Gebruik het beeld als voorlopige herkenningshulp.",
+    "areaEvidence": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+    "screenshot": "assets/vehicles/benson-95.webp",
+    "imageSource": "https://vicerepere.com/en/catalogue/95-interstate-benson",
+    "screenshotCredit": "PowerPyx via ViceRepère · in beeld: ’97 Interstate Benson"
+  },
+  "guide-game-vehicle-haunersbrigade": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Tequesta"
+    ],
+    "sourceLocation": "Tequesta · Sinfrontera National Bank",
+    "detail": "Ga in hoofdstuk 3 tijdens The Cartel Heist via de laadruimte naar buiten. De donkere gepantserde zeswieler met wit SWAT-opschrift staat bovenaan de uitrit. Je ziet hem daar bij vier sterren. In vrij spel is de Brigade bij vier sterren onbevestigd.",
+    "condition": "Bevestigde vindplek tijdens The Cartel Heist in hoofdstuk 3.",
+    "areaEvidence": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+    "screenshot": "assets/vehicles/hauners-brigade.jpg",
+    "imageSource": "https://leonidanavigator.com/en/encyclopedia/vehicles/hauners-brigade",
+    "screenshotCredit": "Rockstar Games · Aquish GTA via Leonida Navigator"
+  },
+  "guide-standard-weapon-58": {
+    "searchArea": "NPC’s, trailers, huizen en andere gebouwen",
+    "sourceLocation": "NPC’s, trailers, huizen en andere gebouwen",
+    "detail": "Veel NPC’s dragen het gewone mes bij zich. Kijk ook in trailers, huizen en andere gebouwen. Vindhint op basis van spelerservaring.",
+    "extraSource": "",
+    "extraSourceLabel": ""
+  }
+});
+
+for(const [id, update] of Object.entries({
+  "excel-d8e5ee8ce6d272a20b00": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "guideRoutesOnly": true,
+    "searchArea": null,
+    "sourceLocation": "Buslijnen in Vice City",
+    "detail": "Wacht bij een bushalte of kijk langs een hoofdweg waar stadsbussen rijden. Scan een passerende Whiffler Bus met WAiNK.",
+    "areaEvidence": "https://gta6guides.cc/vehicles/whiffler-bus/",
+    "screenshot": "assets/vehicles/whiffler-bus.jpg",
+    "imageSource": "https://www.gtabase.com/vehicles/gta-6/bus",
+    "screenshotCredit": "Rockstar Games via GTABase"
+  },
+  "guide-game-vehicle-95interstatebenson": {
+    "title": "’97 Interstate Benson",
+    "area": "ambrosia",
+    "additionalAreas": [
+      "city"
+    ],
+    "mapLayers": [
+      "Ambrosia"
+    ],
+    "extraMapRoutes": [
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Port Vice City"
+      ]
+    ],
+    "guideRoutesOnly": true,
+    "searchArea": null,
+    "approximateLocation": true,
+    "sourceLocation": "Waning Sands · Leonard County · Port Vice City",
+    "detail": "Zoek eerst in het vrachtverkeer rond Waning Sands. De heatmap noemt ook de rest van Leonard County en Port Vice City. Scan hem met WAiNK of rijd er één keer in. In het spelmenu staat ’97 Interstate Benson.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/vehicles/benson",
+    "source": "https://gta6db.io/vehicles/97-interstate-benson",
+    "sourceName": "GTA 6 DB",
+    "screenshotCredit": "Rockstar Games · PowerPyx via ViceRepère"
+  }
+})) {
+ Object.assign(window.EXPLORER_LOCATION_UPDATES[id], update);
+}
