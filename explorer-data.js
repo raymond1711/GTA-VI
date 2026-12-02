@@ -100313,3 +100313,62 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "areaEvidence": "https://tracker.gg/gta6/locations/big-shots-wholesale-weapons-and-ammo"
   }
 });
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "guide-side-pay-the-cellerica-fee": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Open BuckMe op je telefoon en maak $5.000 over aan Andy.",
+    "condition": "Speel als Lucia. Rond Climbing the Cellerichain af en wacht tot Andy belt.",
+    "source": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch4-call-nate": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Open je telefoon en bel Nate zodra zijn bericht binnen is.",
+    "condition": "Speel als Lucia en rond Amateur Hour af.",
+    "source": "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch4-nate-will-be-in-touch": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Speel verder als Lucia totdat Nate belt over de volgende klus voor Kordells crew.",
+    "condition": "De taak verschijnt na Dirty Work. Rond eerst Jasons openstaande hoofdmissies tot en met Child’s Play af.",
+    "source": "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch4-rafas-kidnapping": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Speel verder als Jason totdat Abe belt over Rafa. Daarna verschijnt Child’s Play.",
+    "condition": "Rond Adventures in Babysitting en de nog beschikbare hoofdmissies af. Kijk ook of Watch It en Fresh Evidence openstaan.",
+    "source": "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch4-heist-plans-in-place": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Wacht als Lucia op Nate’s telefoontje. Dat komt de volgende ochtend in het spel na Headliners.",
+    "condition": "Rond de voorbereidingen voor VCIA Takedown en de reeks tot en met Headliners af.",
+    "source": "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch4-pay-abes-fee": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Maak via BuckMe $75.000 over aan Lucretia Law Group om Abe te betalen.",
+    "condition": "Beschikbaar na Party Hard, zodra het betaalverzoek binnenkomt.",
+    "source": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
+    "checkedOn": "2026-12-02"
+  },
+  "guide-mission-ch5-pay-abes-fee": {
+    "area": null,
+    "sourceLocation": "Overal",
+    "detail": "Maak via BuckMe $150.000 over aan Lucretia Law Group. Daarna wordt Protective Custody beschikbaar.",
+    "condition": "Beschikbaar na Honest Abe.",
+    "source": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+    "checkedOn": "2026-12-02"
+  }
+});
