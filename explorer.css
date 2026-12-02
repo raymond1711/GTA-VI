@@ -2,7 +2,7 @@
 
 .unlock-condition{display:inline-block;margin-top:7px;color:#d8c3dc}.expiry-condition{display:inline-block;margin-top:6px;color:#ffbd84}
 
-.mission-hub{display:grid;gap:12px;margin:0 0 25px}.mission-hub summary{background:linear-gradient(110deg,#322039,#211b30)}.mission-visible-count{font-size:11px;color:var(--orange);white-space:nowrap}.mission-explanation{padding:0 21px;font-size:11px;color:var(--muted)}.mission-location{font-size:10px;color:var(--orange);margin:0 0 9px 34px}.mission-overview>.explore-items{max-height:65dvh;overflow:auto;overscroll-behavior:contain}.mission-hub .explore-item{--area-color:var(--pink)}@media(max-width:550px){.mission-hub summary strong{font-size:12px}.mission-visible-count{font-size:10px}.mission-explanation{padding:0 17px}}
+.mission-hub{display:grid;gap:12px;margin:0 0 25px}.mission-hub summary{background:linear-gradient(110deg,#322039,#211b30)}.mission-visible-count{font-size:11px;color:var(--orange);white-space:nowrap}.mission-explanation{padding:0 21px;font-size:11px;color:var(--muted)}.mission-location{font-size:10px;color:var(--orange);margin:0 0 9px 34px}.mission-hub .explore-item{--area-color:var(--pink)}@media(max-width:550px){.mission-hub summary strong{font-size:12px}.mission-visible-count{font-size:10px}.mission-explanation{padding:0 17px}}
 
 /* v2.3: duidelijke scheiding van hoofdstukken en gele overvallen */
 .robbery-tag{display:block;color:#f7da77;font-size:.73rem;font-style:normal;letter-spacing:.03em;margin-bottom:.35rem}.list-chapter-heading{padding:.8rem 1rem;margin:0;color:var(--muted,#c7bfd3);font-size:.9rem;border-top:1px solid #ffffff20}.explore-item small{line-height:1.55}
@@ -235,7 +235,7 @@ footer span{color:#dfc4e0}
 
 .downward-picker { min-width: 0; max-width: 100%; flex: 1 1 15rem; }
 .downward-picker > summary { cursor: pointer; padding: .65rem .8rem; border: 1px solid #9876b0; border-radius: .65rem; background: #251c3a; color: #fff; }
-.downward-choices { max-height: 17rem; overflow-y: auto; margin-top: .3rem; padding: .4rem; background: #251c3a; border: 1px solid #9876b0; border-radius: .65rem; }
+.downward-choices { margin-top: .3rem; padding: .4rem; background: #251c3a; border: 1px solid #9876b0; border-radius: .65rem; }
 .downward-choices strong { display: block; padding: .45rem; }
 .downward-choices button { display: block; width: 100%; text-align: left; padding: .5rem; color: #fff; background: transparent; border: 0; border-radius: .35rem; cursor: pointer; }
 .downward-choices button:hover, .downward-choices button[aria-pressed="true"] { background: #59366f; }
@@ -382,4 +382,16 @@ body > header.top{isolation:auto;}
  width: 100%;
  background: #397988;
  border-radius: 8px;
+}
+
+/* Keep disclosure headers above the same scrollable list used in Verkennen. */
+details > :is(.explore-items, .disclosure-list, .downward-choices) {
+  max-height: 65vh;
+  max-height: 65dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+details[data-guide-scope] > .disclosure-list > details > .disclosure-list {
+  max-height: none;
+  overflow: visible;
 }

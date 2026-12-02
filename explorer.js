@@ -484,6 +484,7 @@
    const alternatives=readingLocations(item);
    if(alternatives.length){
     const section=document.createElement('section');
+    section.className='disclosure-list';
     section.innerHTML='<h3>Andere vindplekken</h3><ul>'+alternatives.map(place=>`<li><strong>${esc(place.sourceLocation||place.title)}</strong> · ${esc(place.detail||'')} ${place.source?`<a href="${esc(place.source)}" target="_blank" rel="noopener noreferrer">Bron</a>`:''}</li>`).join('')+'</ul>';
     details.append(section);
    }
@@ -559,7 +560,7 @@
  <p id="activity-note" class="scope-note" hidden></p>
  <div id="activity-area-prompt" hidden>${chooseAreaPrompt}</div><p id="activity-empty" class="scope-note" hidden></p>
  <div id="activity-list"></div>
- <details id="activity-references" class="corker-card" hidden><summary>Extra basketbalverwijzingen</summary><ul></ul></details>`;
+ <details id="activity-references" class="corker-card" hidden><summary>Extra basketbalverwijzingen</summary><ul class="disclosure-list"></ul></details>`;
  const activityMap=cloneAreaMap('activity');
  activities.querySelector('#activity-map').append(activityMap);
  const activityKind=activities.querySelector('#activity-kind');
@@ -798,7 +799,12 @@
   model.checked=target.checked?[...new Set([...model.checked,id])]:model.checked.filter(value=>value!==id);
   persist();
   const top=window.scrollY,focused=document.activeElement===target;
+  const scrollPositions=new Map([...challenges.querySelectorAll('details[open]')]
+   .map(group=>[group.dataset.group,group.querySelector('.explore-items').scrollTop]));
   renderChallenges();
+  for(const group of challenges.querySelectorAll('details[open]')){
+   group.querySelector('.explore-items').scrollTop=scrollPositions.get(group.dataset.group)||0;
+  }
   if(focused)challenges.querySelector('[data-challenge="'+id+'"]').focus({preventScroll:true});
   if(window.scrollY!==top)window.scrollTo({top,behavior:'instant'});
  });
@@ -815,7 +821,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.64',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.65',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1196,7 +1202,7 @@
     const filtered=guideOpenOnly?items.filter(item=>!done(item)):items;
     return filtered.length?`<details class="explore-category" data-guide-group="${esc(group)}" ${collapsed.has(group)?'':'open'}>
      <summary><strong>${esc(group)}</strong><span>${remaining(items)} open</span></summary>
-     <div>${filtered.map(item=>{if(item.screenshot)picturedGuideItems.set(item.id,item);return guideCard(item,found,regionalAnimalKeys.get(item.id)?.has(selected?.key))}).join('')}</div></details>`:'';
+     <div class="disclosure-list">${filtered.map(item=>{if(item.screenshot)picturedGuideItems.set(item.id,item);return guideCard(item,found,regionalAnimalKeys.get(item.id)?.has(selected?.key))}).join('')}</div></details>`:'';
    }).join('')||'<p class="scope-note">Geen items in deze selectie.</p>';
   }
   function attachGuideImages(){
@@ -1208,7 +1214,7 @@
    if(!items.length)return '';
    const wasOpen=guideResults.querySelector(`[data-guide-scope="${key}"]`)?.open;
    return `<details class="explore-category" data-guide-scope="${key}" ${wasOpen?'open':''}>
-    <summary>${label} · ${remaining(items)} open</summary>${renderRows(items)}</details>`;
+    <summary>${label} · ${remaining(items)} open</summary><div class="disclosure-list">${renderRows(items)}</div></details>`;
   }
   const openFilter=`<label class="task"><input type="checkbox" data-guide-filter ${guideOpenOnly?'checked':''}><span>Alleen openstaand</span></label>`;
   if(!region){
@@ -1276,6 +1282,7 @@
   }
   if(item.treasures?.length){
    const list=document.createElement('ol');
+   list.className='disclosure-list';
    for(const treasure of item.treasures){
     const entry=document.createElement('li');
     entry.textContent=treasure.name;
@@ -1383,7 +1390,15 @@
    persist();
   }else return;
   const top=window.scrollY;
+  const lists=()=>[...guideResults.querySelectorAll('details[open] > .disclosure-list')];
+  const listKey=list=>{
+   const details=list.parentElement;
+   const scope=details.closest('[data-guide-scope]')?.dataset.guideScope;
+   return JSON.stringify([scope,details.dataset.guideGroup]);
+  };
+  const scrollPositions=new Map(lists().map(list=>[listKey(list),list.scrollTop]));
   renderAreaGuide();
+  for(const list of lists())list.scrollTop=scrollPositions.get(listKey(list))||0;
   window.scrollTo({top,behavior:'instant'});
  });
  home.querySelector('[data-page=progress]').insertAdjacentHTML('beforebegin','<button type="button" class="mode-card" data-page="area-guide"><strong>Gebiedsgids</strong><span>Bekijk wat je per gebied kunt vinden.</span></button>');
@@ -1734,7 +1749,7 @@
   updateGameSummary();
  });
  overview.addEventListener('input',event=>{if(event.target.dataset.sale)event.target.setCustomValidity('')});
- function renderOverview(){const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure"><summary>100% spelvoltooiing</summary><div class="game-completion" id="game-completion"></div></details><details class="progress-group overview-disclosure"><summary>App-voltooiing</summary><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),'Hoofdstuk '+n)).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></details>`;renderGameCompletion();}
+ function renderOverview(){const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure"><summary>100% spelvoltooiing</summary><div class="game-completion disclosure-list" id="game-completion"></div></details><details class="progress-group overview-disclosure"><summary>App-voltooiing</summary><div class="disclosure-list"><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),'Hoofdstuk '+n)).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></div></details>`;renderGameCompletion();}
  function openEditor(area){const form=editor.querySelector('form');form.reset();form.elements.area.value=area||areas[0].id;form.elements.chapter.value=model.chapter;editor.querySelector('#entry-error').textContent='';editor.showModal();}
  editor.querySelector('#close-editor').onclick=()=>editor.close();editor.querySelector('form').onsubmit=e=>{e.preventDefault();const form=e.target,values=new FormData(form);const item={id:'custom-'+crypto.randomUUID(),title:String(values.get('title')).trim(),detail:String(values.get('detail')).trim(),area:String(values.get('area')),category:String(values.get('category')),chapter:Number(values.get('chapter')),source:String(values.get('source')).trim(),type:'personal'};try{const next=validModel({...model,custom:[...model.custom,item]});const previous=model;model=next;if(!persist()){model=previous;throw Error('Opslag is niet beschikbaar.')}editor.close();renderExplore();notify('Eigen ontdekking toegevoegd.')}catch(err){editor.querySelector('#entry-error').textContent=err.message}};
  const baseUpdate=update;update=function(){baseUpdate();if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()};
