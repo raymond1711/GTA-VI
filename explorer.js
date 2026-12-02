@@ -95,7 +95,9 @@
   return [...ids];
  };
  const label=p=>p.percent===null?'—':p.percent+'%';
- function meter(rows,title,small=false){const p=core.progress(rows,checked());return `<div class="${small?'mini-progress':'progress-row'}"><div class="meter-label"><span>${esc(title)}</span><strong>${label(p)}</strong></div><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div>${small?'':`<small>${p.done} van ${p.total} bijgehouden onderdelen</small>`}</div>`}
+ const progressCount=(done,total)=>`${done} / ${total}`;
+ const progressValue=p=>p.total?progressCount(p.done,p.total):'—';
+ function meter(rows,title,small=false){const p=core.progress(rows,checked());return `<div class="${small?'mini-progress':'progress-row'}"><div class="meter-label"><span>${esc(title)}</span><strong>${progressValue(p)}</strong></div><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div>${small?'':`<small>${p.done} van ${p.total} bijgehouden onderdelen</small>`}</div>`}
  const svgIcons={skyline:'<path d="M5 38V16h9v22m4 0V6h10v32m4 0V20h11v18M3 40h43M21 11h4m-4 6h4m-4 6h4m-15-1h4m-4 6h4m28-2h4"/>',island:'<path d="M3 37q20-10 42 0M7 42q7-3 14 0t14 0t10 0M24 33q5-14 1-22m0 0q-10-9-16 0 9-3 16 0 5-11 14-5-9 0-14 5 9-2 15 8-10-7-15-8-8 0-12 10"/>',reeds:'<path d="M4 40q10-4 20 0t20 0M18 38V12m10 26V8m-2 12h4V7h-4zm-10 3h4V11h-4zM9 35 7 22m4 13 3-7m23 10 2-17m-4 17-3-10"/>',crane:'<path d="M8 41h35M14 39V7h6v32M6 10h36l-25-8zm31 0v16m-3 0v6h6M22 39V23h9v16"/>',factory:'<path d="M5 41V22l11-7v10l12-8v8h15v16zM33 23V5h6v18M10 31h5m6 0h5m7 0h5M10 36h5m6 0h5m7 0h5"/>',mountain:'<path d="m3 40 16-28 8 13 6-19 13 34zm11-20 5 5 4-6m7-5 3 5 4-6M8 40l12-12 9 12"/>'};
  const icon=a=>`<svg aria-hidden="true" viewBox="0 0 48 48">${svgIcons[a.icon]}</svg>`;
  const main=document.querySelector('main'),footer=document.querySelector('footer'),journal=document.querySelector('.journal');
@@ -104,16 +106,16 @@
  const tabIcons={explore:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/>',collectibles:'<path d="m3 9 4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/>',activities:'<path d="M5 21V4m0 1h14l-3 5 3 5H5"/>','area-guide':'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',more:'<path d="M4 6h16M4 12h16M4 18h16"/>'};
  const tabIcon=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${tabIcons[id]}</svg>`;
  const morePages=[['start','Start'],['intro','Introductie'],['challenges','Uitdagingen'],['trophies','Trofeeën'],['progress','Voortgang'],['journal','Fotodagboek']];
- nav.innerHTML=[['explore','Verkennen'],['collectibles','Collecties'],['activities','Activiteiten'],['area-guide','Gebieden']].map(([id,name])=>`<button type="button" data-page="${id}">${tabIcon(id)}<span>${name}</span></button>`).join('')+`<button type="button" id="nav-more" aria-haspopup="dialog" aria-expanded="false">${tabIcon('more')}<span>Meer</span></button>`;
+ nav.innerHTML=[['explore','Verkennen'],['collectibles','Collecties'],['activities','Activiteiten'],['area-guide','Gebiedsgids']].map(([id,name])=>`<button type="button" data-page="${id}">${tabIcon(id)}<span>${name}</span></button>`).join('')+`<button type="button" id="nav-more" aria-haspopup="dialog" aria-expanded="false">${tabIcon('more')}<span>Meer</span></button>`;
  const moreIcons={start:'<path d="m3 10 9-7 9 7v11H3zM9 21v-8h6v8"/>',intro:'<path d="M4 4h7v16H4zM13 4h7v16h-7z"/>',challenges:'<path d="m13 2-9 12h7l-1 8 10-12h-8z"/>',trophies:'<path d="M7 3h10v8a5 5 0 0 1-10 0zM7 5H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4M12 16v5m-5 0h10"/>',progress:'<path d="M4 20V12m5 8V8m5 12V4m5 16V2"/>',journal:'<rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12" r="4"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>',update:'<path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/>',backup:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>'};
  const moreIcon=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${moreIcons[id]}</svg>`;
- const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML=`<div class="more-handle" aria-hidden="true"></div><header class="more-heading"><div><small>LEONIDA EXPLORER</small><h2>Meer</h2></div><button type="button" data-more-close aria-label="Sluiten">×</button></header><p class="more-section-title">Onderdelen</p><div class="more-grid">${morePages.map(([id,name])=>`<button type="button" data-page="${id}">${moreIcon(id)}<span>${name}</span></button>`).join('')}</div><p class="more-section-title">Beheer</p><div class="more-actions">${[['help','Info & instellingen'],['backup','Back-upbeheer']].map(([id,name])=>`<button type="button" data-more-action="${id}">${moreIcon(id)}<span>${name}</span><b aria-hidden="true">›</b></button>`).join('')}</div>`;document.body.append(more);
+ const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML=`<div class="more-handle" aria-hidden="true"></div><header class="more-heading"><div><small>LEONIDA EXPLORER</small><h2>Meer</h2></div><button type="button" class="modal-close" data-more-close aria-label="Sluiten">×</button></header><p class="more-section-title">Onderdelen</p><div class="more-grid">${morePages.map(([id,name])=>`<button type="button" data-page="${id}">${moreIcon(id)}<span>${name}</span></button>`).join('')}</div><p class="more-section-title">Beheer</p><div class="more-actions">${[['help','Info & instellingen'],['backup','Back-upbeheer']].map(([id,name])=>`<button type="button" data-more-action="${id}">${moreIcon(id)}<span>${name}</span><b aria-hidden="true">›</b></button>`).join('')}</div>`;document.body.append(more);
  more.addEventListener('click',e=>{if(e.target===more){const r=more.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)more.close();}});
  const moreButton=nav.querySelector('#nav-more');moreButton.onclick=()=>{more.showModal();moreButton.setAttribute('aria-expanded','true')};more.addEventListener('close',()=>moreButton.setAttribute('aria-expanded','false'));
  more.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-more-close'))more.close();if(b.dataset.moreAction){more.close();if(b.dataset.moreAction==='help')document.querySelector('#help').click();else if(b.dataset.moreAction==='backup')document.querySelector('#backup-dialog').showModal();}});
  const activeTitle=document.createElement('span');activeTitle.className='active-page-title';document.querySelector('.top').append(activeTitle);
 
- const home=document.createElement('section');home.id='start-view';home.innerHTML="<div class=\"welcome\"><h1 class=\"welcome-title\">Leonida Explorer</h1><p>Kies waar je vandaag zin in hebt.</p></div><div class=\"mode-grid\"><button type=\"button\" class=\"mode-card\" data-page=\"intro\"><strong>Introductie</strong><span>Volg de route voor je eerste middag.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"explore\"><strong>Verkennen</strong><span>Kies je hoofdstuk en gebied.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"collectibles\"><strong>Collectibles</strong><span>Bekijk de verzamelobjecten en hun vindplekken.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"activities\"><strong>Activiteiten</strong><span>Vink stunts, meditaties en andere activiteiten af.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"progress\"><strong>Voortgang</strong><span>Bekijk je vinkjes per hoofdstuk, gebied en categorie.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"journal\"><strong>Fotodagboek</strong><span>Bewaar foto’s en notities van je ontdekkingen.</span><em aria-hidden=\"true\">↗</em></button></div>";
+ const home=document.createElement('section');home.id='start-view';home.innerHTML="<div class=\"welcome\"><h1 class=\"welcome-title\">Leonida Explorer</h1><p>Kies waar je vandaag zin in hebt.</p></div><div class=\"mode-grid\"><button type=\"button\" class=\"mode-card\" data-page=\"intro\"><strong>Introductie</strong><span>Volg de route voor je eerste middag.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"explore\"><strong>Verkennen</strong><span>Kies je hoofdstuk en gebied.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"collectibles\"><strong>Collecties</strong><span>Bekijk de verzamelobjecten en hun vindplekken.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"activities\"><strong>Activiteiten</strong><span>Vink stunts, meditaties en andere activiteiten af.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"progress\"><strong>Voortgang</strong><span>Bekijk je vinkjes per hoofdstuk, gebied en categorie.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"journal\"><strong>Fotodagboek</strong><span>Bewaar foto’s en notities van je ontdekkingen.</span><em aria-hidden=\"true\">↗</em></button></div>";
  home.querySelector("[data-page=progress]").insertAdjacentHTML("beforebegin",'<button type="button" class="mode-card" data-page="trophies"><strong>Trofeeën</strong><span>Bekijk je voortgang op PlayStation en Xbox.</span></button>');
  const leonidaMap=`<svg class="leonida-map" role="group" aria-label="Aanklikbare gebiedskaart van Leonida" viewBox="0 0 440 680">
   <defs>
@@ -287,11 +289,11 @@
   'Tijdschrifttatoeages':'Tatoeageontwerpen'
  };
  const themedOptions=groups.filter(([,names])=>names.length).map(([label,names])=>`<optgroup label="${esc(label)}">${names.map(name=>`<option value="${esc(name)}">${esc(collectibleLabels[name]||name)}</option>`).join("")}</optgroup>`).join("");
- collectibles.innerHTML=`<header class="page-heading page-heading--collect"><p class="eyebrow">VIND EN VERZAMEL</p><h1>Collectibles</h1></header>${evidenceLegend}<div class="collect-controls">
+ collectibles.innerHTML=`<header class="page-heading page-heading--collect"><p class="eyebrow">VIND EN VERZAMEL</p><h1>Collecties</h1></header>${evidenceLegend}<div class="collect-controls">
  <label>Collectie <select id="collect-series"><optgroup label="Verzamelkaartjes">${collectionOptions(cardSeries)}</optgroup>${themedOptions}</select></label>
- <label><input type="checkbox" id="collect-missing"> Alleen ontbrekende</label>
+ <label class="result-filter"><input type="checkbox" id="collect-missing"><span>Alleen ontbrekende</span></label>
  </div>
- <div id="collect-map"></div><p id="collect-status" aria-live="polite"></p><div id="collect-game-goal" hidden></div><p id="collect-coverage" class="scope-note" hidden></p><div id="collect-list"></div>`;
+ <div id="collect-map"></div><p id="collect-empty" class="no-items" hidden></p><p id="collect-status" aria-live="polite"></p><div id="collect-game-goal" hidden></div><p id="collect-coverage" class="scope-note" hidden></p><div id="collect-list" role="region" aria-label="Vindplekken"></div>`;
  function makeDownwardPicker(select){
   const label=select.closest('label');
   const picker=document.createElement('details');
@@ -315,7 +317,7 @@
      select.value=option.value;
      select.dispatchEvent(new Event('change',{bubbles:true}));
      picker.open=false;
-     summary.focus();
+     if(summary.isConnected)summary.focus({preventScroll:true});
     };
     parent.append(button);
    }
@@ -381,7 +383,7 @@
  const screenshotViewer=document.createElement('dialog');
  screenshotViewer.className='screenshot-viewer';
  screenshotViewer.setAttribute('aria-label','Vergrote screenshot');
- screenshotViewer.innerHTML='<form method="dialog"><button type="submit">Sluiten ×</button></form><img alt="">';
+ screenshotViewer.innerHTML='<form method="dialog"><button type="submit" class="modal-close" aria-label="Sluiten">×</button></form><img alt="">';
  document.body.append(screenshotViewer);
  screenshotViewer.addEventListener('click',event=>{if(event.target===screenshotViewer)screenshotViewer.close();});
  screenshotViewer.addEventListener('close',()=>screenshotViewer.querySelector('img').removeAttribute('src'));
@@ -432,7 +434,8 @@
   };
   details.addEventListener('toggle',showImage);
  }
- const chooseAreaPrompt='<p class="no-items">Tik op een gebied op de kaart.</p>';
+ const chooseAreaMessage='Tik op een gebied op de kaart.';
+ const chooseAreaPrompt=`<p class="no-items">${chooseAreaMessage}</p>`;
  const inArea=(item,area)=>item.area===area||item.extraArea===area||Boolean(item.additionalAreas?.includes(area));
  const hasNoRegion=item=>!item.area&&!item.extraArea&&!item.additionalAreas?.length;
  let collectibleArea=null;
@@ -444,6 +447,7 @@
   coverageLine.hidden=!coverageLine.textContent;
   const list=[...records(),...activeReferences].filter(item=>collectionOf(item)===selection&&(item.chapter!==lastChapter||model.chapter===lastChapter));
   const collectMap=collectibles.querySelector('#collect-map');
+  if(collectibleArea&&!list.some(item=>collectibleInArea(item,collectibleArea)))collectibleArea=null;
   markEmptyRegions(collectMap,area=>list.some(item=>collectibleInArea(item,area)));
   collectMap.querySelector('.map-unassigned').hidden=!list.some(item=>collectibleInArea(item,'unknown'));
   const scope=filteredMap(collectibles,collectMap,collectibleArea,list,collectibleInArea,item=>readingChecked(item,new Set(checked()))&&(!item.kentonSet||checked().includes(kentonId(item))));
@@ -465,18 +469,21 @@
   const target=collectibles.querySelector('#collect-list');
   const opened=new Set([...target.querySelectorAll('details[open]')].map(node=>node.dataset.card));
   target.replaceChildren();
+  target.tabIndex=visible.length?0:-1;
   collectibles.querySelector('#collect-status').hidden=!collectibleArea;
   coverageLine.hidden=!collectibleArea||!coverageLine.textContent;
   const goalPanel=collectibles.querySelector('#collect-game-goal');
   goalPanel.innerHTML=collectibleArea?collectibleGoal(selection,found):'';
   goalPanel.hidden=!goalPanel.innerHTML;
-  if(!collectibleArea){target.innerHTML=chooseAreaPrompt;return;}
-  if(!visible.length)target.textContent=missing&&matches.length?'Alle opgenomen vindplekken afgevinkt.':'Geen vindplekken voor deze collectie in dit gebied.';
+  const empty=collectibles.querySelector('#collect-empty');
+  empty.hidden=visible.length>0;
+  if(!visible.length)empty.textContent=!collectibleArea?chooseAreaMessage
+   :missing&&matches.length?'Alle opgenomen vindplekken afgevinkt.':'Geen vindplekken voor deze collectie in dit gebied.';
   for(const item of visible){
    const row=document.createElement('article');
    row.className='corker-card';
    row.innerHTML=`<label class="task"><input ${item.referenceOnly?'hidden disabled':''} type="checkbox" data-collect-record="${esc(item.id)}" ${readingChecked(item,found)?'checked':''}><span><b>${esc(item.title)}</b>${sourceEvidence(item)}<small>${esc(item.sourceLocation)}${item.workbookStatus?' · '+esc(item.workbookStatus):''}${item.provisionalTip?' · Voorlopige zoektip':item.approximateLocation?' · Voorlopige vindplek':''}</small></span></label>
-   ${item.kentonSet?`<label class="task"><input type="checkbox" data-collect-record="${esc(kentonId(item))}" ${found.has(kentonId(item))?'checked':''}><span>Alle schatten opgedoken · Kenton-set ${item.kentonSet}</span></label>`:''}<details data-card="${esc(item.id)}"><summary>${item.screenshot?'Vindplek en screenshot':'Vindplek'}</summary><p>${esc(item.detail)}</p>
+   ${item.kentonSet?`<label class="task"><input type="checkbox" data-collect-record="${esc(kentonId(item))}" ${found.has(kentonId(item))?'checked':''}><span>Alle schatten opgedoken · Kenton-set ${item.kentonSet}</span></label>`:''}<details data-card="${esc(item.id)}"><summary class="item-disclosure">${item.screenshot?'Vindplek en screenshot':'Vindplek'}</summary><p>${esc(item.detail)}</p>
     ${item.screenshot?`<p><a href="${esc(item.screenshot)}" target="_blank" rel="noopener noreferrer">Open screenshot</a>${item.screenshotCredit?` · ${esc(item.screenshotCredit)}`:''}</p>`:isFlamingo?'':'<p>Geen screenshot beschikbaar.</p>'}
    ${locationSourceLinks(item,isFlamingo&&/#(?:hidden-package|cocaine-flamingo)-/.test(item.source||'')?'Open kaartpin':'Bron')}</details>`;
    const details=row.querySelector('details');
@@ -484,6 +491,7 @@
    const alternatives=readingLocations(item);
    if(alternatives.length){
     const section=document.createElement('section');
+    section.className='disclosure-list';
     section.innerHTML='<h3>Andere vindplekken</h3><ul>'+alternatives.map(place=>`<li><strong>${esc(place.sourceLocation||place.title)}</strong> · ${esc(place.detail||'')} ${place.source?`<a href="${esc(place.source)}" target="_blank" rel="noopener noreferrer">Bron</a>`:''}</li>`).join('')+'</ul>';
     details.append(section);
    }
@@ -508,22 +516,24 @@
  });
  collectibles.addEventListener('change',event=>{
   const input=event.target;
-  if(input.id==='collect-series'){collectibleArea=null;filteredTrails.delete(collectibles);}
   if(input.matches('[data-collect-record]')){
    const id=input.dataset.collectRecord;
    const reading=trusted.find(item=>item.id===id&&item.readingId);
    const aliases=reading?[id,...readingLocations(reading).map(item=>item.id)]:[id];
    model.checked=input.checked?[...new Set([...model.checked,id])]:model.checked.filter(value=>!aliases.includes(value));
    persist();
-   const top=window.scrollY,wasFocused=document.activeElement===input;
+   const list=collectibles.querySelector('#collect-list');
+   const listTop=list.scrollTop,top=window.scrollY,wasFocused=document.activeElement===input;
    renderCollectibles();
    if(wasFocused){
     const replacement=[...collectibles.querySelectorAll('[data-collect-record]')].find(node=>node.dataset.collectRecord===id);
     replacement?.focus({preventScroll:true});
    }
+   list.scrollTop=listTop;
    if(window.scrollY!==top)window.scrollTo({top,behavior:'instant'});
    return;
   }
+  collectibles.querySelector('#collect-list').scrollTop=0;
   renderCollectibles();
  });
  const activities=document.createElement('section');
@@ -554,17 +564,19 @@
  };
  activities.innerHTML=`<header class="page-heading page-heading--activities"><p class="eyebrow">KIES JE VOLGENDE ACTIVITEIT</p><h1>Activiteiten</h1></header>${evidenceLegend}<div class="collect-controls">
  <label>Activiteit <select id="activity-kind">${collectionOptions(activityNames)}</select></label>
-  <label><input type="checkbox" id="activity-missing"> <span id="activity-missing-label">Alleen ontbrekende</span></label>
- </div><div id="activity-map"></div><h2 id="activity-area-heading" class="map-result-heading" hidden></h2><div id="activity-progress" class="activity-progress" aria-live="polite"></div>
+  <label class="result-filter"><input type="checkbox" id="activity-missing"><span id="activity-missing-label">Alleen ontbrekende</span></label>
+ </div><div id="activity-map"></div><h2 id="activity-area-heading" class="map-result-heading" hidden></h2><p id="activity-empty" class="no-items" hidden></p><div id="activity-progress" class="activity-progress" aria-live="polite"></div>
  <p id="activity-note" class="scope-note" hidden></p>
- <div id="activity-area-prompt" hidden>${chooseAreaPrompt}</div><p id="activity-empty" class="scope-note" hidden></p>
- <div id="activity-list"></div>
- <details id="activity-references" class="corker-card" hidden><summary>Extra basketbalverwijzingen</summary><ul></ul></details>`;
+ <div id="activity-list" role="region" aria-label="Activiteiten in dit gebied"></div>
+ <details id="activity-references" class="corker-card" hidden><summary>Extra basketbalverwijzingen</summary><ul class="disclosure-list"></ul></details>`;
  const activityMap=cloneAreaMap('activity');
  activities.querySelector('#activity-map').append(activityMap);
+ const journalFilter=document.querySelector('#journal-filter');
+ if(journalFilter)makeDownwardPicker(journalFilter);
  const activityKind=activities.querySelector('#activity-kind');
  makeDownwardPicker(activityKind);
  let activityArea=null,activityScope=()=>true;
+ let refreshActivityMapCounts=()=>{},activityChecked=new Set();
  const activityMissing=activities.querySelector('#activity-missing');
  const activityList=activities.querySelector('#activity-list');
  const activityEmpty=activities.querySelector('#activity-empty');
@@ -594,9 +606,9 @@
  function gameGoalMeter(rows,title,goal,completed){
   const progress=core.progress(rows,completed);
   return `<div class="progress-row">
-   <div class="meter-label"><span>${esc(title)}</span><strong>${label(progress)}</strong></div>
+   <div class="meter-label"><span>${esc(title)}</span><strong>${progressValue(progress)}</strong></div>
    ${goalTrack(title,progress.done,progress.total,goal)}
-   <small>${progress.done} van ${progress.total} · Spelminimum ${goal} van ${progress.total}${progress.done>=goal?' · Behaald':''}</small>
+   <small>Spelminimum ${goal} van ${progress.total}${progress.done>=goal?' · Behaald':''}</small>
   </div>`;
  }
  const isCountedStickUp=item=>item.locationType==='stick-up'||item.locationType==='stick-up-community';
@@ -606,7 +618,7 @@
   const community=items.filter(item=>item.locationType==='stick-up-community'&&found.has(item.id)).length;
   const total=91, goal=50;
   return `<div class="progress-row">
-   <div class="meter-label"><span>Stick Ups · alle gebieden</span><strong>${done} / ${total}</strong></div>
+   <div class="meter-label"><span>Stick Ups · alle gebieden</span><strong>${progressCount(done,total)}</strong></div>
    ${goalTrack("Stick Ups",done,total,goal)}
    <small>Voor 100% in het spel: ${goal} van ${total} · ${items.length} locaties afvinkbaar in de app · ${community} vinkjes op communitylocaties.</small>
   </div>`;
@@ -614,7 +626,6 @@
  function updateActivityProgress(items){
   const progress=activities.querySelector('#activity-progress');
   const kind=activityKind.value;
-  const areaName=areas.find(area=>area.id===activityArea)?.name||'Zonder regio';
   const filtered=items.filter(matchesActivityArea);
   const gold=Object.keys(model.medals||{}).filter(id=>model.medals[id]==='gold');
   const goal=gameTargets.get(kind);
@@ -631,7 +642,7 @@
    : '';
   const totals=medalActivity&&Boolean(goal);
   const marked=totals?meter(items,'Onderdeel met een medaille'):'';
-  const areaMeter=activityArea==='all'?'':meter(filtered,areaName);
+  const areaMeter=activityArea==='all'?'':meter(filtered,'In deze selectie');
   const goldTotal=medalActivity&&!goal?`<p>Goud ${items.filter(item=>gold.includes(item.id)).length} van ${items.length}</p>`:'';
   progress.innerHTML=totalMeter+marked+areaMeter+stunts+goldTotal;
  }
@@ -654,20 +665,25 @@
   return characters?characters.every(character=>found.has(character.id)):found.has(item.id);
  }
  function setActivityEmpty(matches){
-  activities.querySelector('#activity-area-prompt').hidden=Boolean(activityArea);
-  activityEmpty.hidden=!activityArea||Boolean(activityList.querySelector('article:not([hidden])'));
-  activityEmpty.textContent=matches.length?(matches[0].medal?'Alle onderdelen in deze selectie hebben goud.':'Alle onderdelen in deze selectie zijn afgevinkt.'):'Geen onderdelen opgenomen voor dit gebied.';
+  const hasItems=Boolean(activityList.querySelector('article:not([hidden])'));
+  activityList.tabIndex=hasItems?0:-1;
+  activityEmpty.hidden=hasItems;
+  if(!hasItems)activityEmpty.textContent=!activityArea?chooseAreaMessage
+   :matches.length?(matches[0].medal?'Alle onderdelen in deze selectie hebben goud.':'Alle onderdelen in deze selectie zijn afgevinkt.'):'Geen onderdelen opgenomen voor dit gebied.';
  }
  function renderActivities(){
-  for(const control of activities.querySelectorAll('[data-area],[data-activity-area]'))control.setAttribute('aria-pressed',String((control.dataset.area||control.dataset.activityArea)===activityArea));
   const items=selectedActivities();
   const mapItems=activityKind.value==='Basketbalringen'?[...items,...activityReferences]:items;
+  if(activityArea&&!mapItems.some(item=>activityArea==='unknown'?hasNoRegion(item):inArea(item,activityArea)))activityArea=null;
   markEmptyRegions(activityMap,area=>mapItems.some(item=>inArea(item,area)));
+  for(const control of activities.querySelectorAll('[data-area],[data-activity-area]'))control.setAttribute('aria-pressed',String((control.dataset.area||control.dataset.activityArea)===activityArea));
   activityMap.querySelector('.map-unassigned').hidden=!items.some(hasNoRegion)&&!(activityKind.value==='Basketbalringen'&&activityReferences.some(hasNoRegion));
-  activityScope=filteredMap(activities,activityMap,activityArea,mapItems,inArea,item=>activityDone(item,new Set(checked())));
+  refreshActivityMapCounts=()=>{};
+  activityChecked=new Set(checked());
+  activityScope=filteredMap(activities,activityMap,activityArea,mapItems,inArea,item=>activityDone(item,activityChecked));
   const heading=activities.querySelector('#activity-area-heading');
-  heading.hidden=!activityArea;
-  heading.textContent=areas.find(area=>area.id===activityArea)?.name||(activityArea?'Overige vindplekken':'');
+  heading.hidden=!activityArea||areas.some(area=>area.id===activityArea);
+  heading.textContent='Overige vindplekken';
   activities.querySelector('#activity-progress').hidden=!activityArea;
   const matches=items.filter(matchesActivityArea);
   const found=new Set(checked());
@@ -698,7 +714,7 @@
      </div></fieldset>`
     : `<label class="task"><input type="checkbox" data-activity-record="${esc(item.id)}" ${activityDone(item,found)?'checked':''}><span>${title}</span></label>`;
    card.innerHTML=`${result}
-    <details><summary>${item.screenshot&&item.collection!=='Voertuigmodellen scannen'?'Uitleg en screenshot':'Uitleg en bron'}</summary>
+    <details><summary class="item-disclosure">${item.screenshot&&item.collection!=='Voertuigmodellen scannen'?'Uitleg en screenshot':'Uitleg en bron'}</summary>
     ${item.detail&&item.detail!==location?`<p>${esc(item.detail)}</p>`:''}
     ${stickUp?`<label>Opmerking<textarea class="item-note" maxlength="3000" data-stick-note>${esc(model.notes[item.id]||"")}</textarea></label>`:""}${item.workbookStatus?`<p class="scope-note">${esc(item.workbookStatus)}</p>`:''}
     ${locationSourceLinks(item,item.locationType==='stick-up-community'?'Open kaartpin':'Open gids',{keepPrimary:stickUp})}${item.screenshot?` <a href="${esc(item.screenshot)}" target="_blank" rel="noopener noreferrer">Open screenshot</a>${item.screenshotCredit&&!item.imageSource?` · ${esc(item.screenshotCredit)}`:''}`:''}${item.vehiclePhotoLink?`<p><a href="${esc(item.vehiclePhotoLink)}" target="_blank" rel="noopener noreferrer">${item.vehiclePhotoLink.includes("meowdb.com")?"Open voertuigpagina op MeowDB":"Open voertuigpagina"} ↗</a></p>`:''}${item.imageSource?`<p>${esc(item.screenshotCredit)} · <a href="${esc(item.imageSource)}" target="_blank" rel="noopener noreferrer">Bron afbeelding</a></p>`: ''}</details>`;
@@ -728,9 +744,8 @@
  activityMap.addEventListener('keydown',chooseActivityArea);
  activities.addEventListener('change',event=>{
   const input=event.target;
-  if(input===activityKind){activityArea=null;filteredTrails.delete(activities);}
   const {activityRecord,activityMedal}=input.dataset;
-  if(!activityRecord&&!activityMedal){renderActivities();return;}
+  if(!activityRecord&&!activityMedal){activityList.scrollTop=0;renderActivities();return;}
   if(activityMedal){
    model.medals??={};
    if(input.checked)model.medals[activityMedal]=input.value;
@@ -748,6 +763,8 @@
   updateActivityProgress(items);
   const found=new Set(checked());
   showRemainingByArea(activityMap,items,inArea,item=>activityDone(item,found));
+  activityChecked=found;
+  refreshActivityMapCounts();
   const card=input.closest('article');
   const item=items.find(record=>record.id===card.dataset.activityCard);
   if(activityMissing.checked&&activityDone(item,new Set(checked()))){
@@ -778,15 +795,15 @@
   const found=checked(),automatic=automaticChallenges(found);
   const complete=new Set([...found,...automatic]);
   const opened=new Set([...challenges.querySelectorAll('details[open]')].map(details=>details.dataset.group));
-  challenges.innerHTML=`<header class="page-heading page-heading--activities"><p class="eyebrow">PROBEER IETS NIEUWS</p><h1>Uitdagingen</h1></header>
+  challenges.innerHTML=`<header class="page-heading page-heading--activities"><p class="eyebrow">PROBEER IETS NIEUWS</p><h1>Uitdagingen</h1></header>${evidenceLegend}
    <p class="scope-note">Vink een uitdaging af zodra GTA VI die onder Progress → Challenges als voltooid toont.</p>
    ${collectibleGoalRow('Uitdagingen',core.progress(challengeRows,complete).done,80,70)}
    ${challengeGroups.map(group=>{
     const rows=challengeRows.filter(item=>item.group===group);
     const {done,total}=core.progress(rows,complete);
     return `<details class="explore-category" data-group="${esc(group)}" ${opened.has(group)?'open':''}>
-     <summary><strong>${esc(group)}</strong><span>${done} van ${total}</span></summary>
-     <div class="explore-items">${rows.map(item=>`<article class="corker-card"><label class="task">
+     <summary><strong>${esc(group)}</strong><span class="category-count">${progressCount(done,total)}</span></summary>
+     <div class="explore-items challenge-items">${rows.map(item=>`<article class="corker-card"><label class="task">
       <input type="checkbox" data-challenge="${esc(item.id)}" ${complete.has(item.id)?'checked':''} ${automatic.has(item.id)?'disabled':''}>
       <span><b>${esc(item.title)}</b>${sourceEvidence(item)}<small>${esc(item.detail)}</small>${automatic.has(item.id)?'<small>Automatisch behaald via bestaande vinkjes</small>':''}</span></label></article>`).join('')}</div></details>`;
    }).join('')}
@@ -798,7 +815,12 @@
   model.checked=target.checked?[...new Set([...model.checked,id])]:model.checked.filter(value=>value!==id);
   persist();
   const top=window.scrollY,focused=document.activeElement===target;
+  const scrollPositions=new Map([...challenges.querySelectorAll('details[open]')]
+   .map(group=>[group.dataset.group,group.querySelector('.explore-items').scrollTop]));
   renderChallenges();
+  for(const group of challenges.querySelectorAll('details[open]')){
+   group.querySelector('.explore-items').scrollTop=scrollPositions.get(group.dataset.group)||0;
+  }
   if(focused)challenges.querySelector('[data-challenge="'+id+'"]').focus({preventScroll:true});
   if(window.scrollY!==top)window.scrollTo({top,behavior:'instant'});
  });
@@ -810,12 +832,12 @@
  home.querySelector('[data-page=progress]').before(challengeButton);
  const areaGuide=document.createElement('section');
  areaGuide.id='area-guide-view';
- areaGuide.innerHTML=`<header class="page-heading page-heading--explore"><h1>Gebiedsgids</h1></header><div class="guide-region-map"></div><div class="guide-results"></div>`;
+ areaGuide.innerHTML=`<header class="page-heading page-heading--explore"><h1>Gebiedsgids</h1></header>${evidenceLegend}<div class="collect-controls"><label class="result-filter"><input type="checkbox" data-guide-filter checked><span>Alleen openstaand</span></label></div><div class="guide-region-map"></div><div class="guide-results"></div>`;
  const guideMap=cloneAreaMap('guide');
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.64',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.69',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1109,7 +1131,7 @@
   let panel=root.parentElement.querySelector('.filtered-map-panel');
   if(!panel){panel=document.createElement('div');panel.className='filtered-map-panel';root.after(panel);}
   root.hidden=!!region;panel.hidden=!region;
-  if(!region){panel.replaceChildren();return ()=>true;}
+  if(!region){filteredTrails.delete(view);panel.replaceChildren();return ()=>true;}
   const byKey=new Map();
   for(const item of items){if(!belongs(item,area))continue;
    const targets=[item,...readingLocations(item)].flatMap(place=>recordGuideTargets(place,new Set([area]))).filter(t=>t.region===area);
@@ -1119,17 +1141,40 @@
   for(const key of filteredTrails.get(view)||[]){const node=candidates.find(n=>n.key===key);if(!node)break;trail.push(node);candidates=node.children;}
   const selected=trail.at(-1),leaf=selected&&!selected.children.length?selected:null;
   const nodes=leaf?(trail.at(-2)?.children||roots):candidates;
-  panel.innerHTML=`<nav class="guide-map-navigation"><button type="button" class="guide-back-button" data-filter-back><span class="guide-back-arrow" aria-hidden="true">←</span><span><small>Een niveau terug</small><strong>${esc(trail.length?(trail.at(-2)?.name||region.name):'Leonida')}</strong></span></button></nav><h2 class="map-result-heading">${[region.name,...trail.map(n=>n.name)].map(esc).join(' › ')}</h2><div class="guide-map-stage">${guideLayerMap(region,nodes,n=>n.items.filter(i=>!i.referenceOnly&&!done(i)).length,leaf,trail,roots)}</div>`;
+  const backTrail=trail.slice(0,leaf?-2:-1);
+  filteredTrails.set(view,trail.map(node=>node.key));
+  const remaining=node=>node.items.filter(item=>!item.referenceOnly&&!done(item)).length;
+  panel.innerHTML=`<nav class="guide-map-navigation"><button type="button" class="guide-back-button" data-filter-back><span class="guide-back-arrow" aria-hidden="true">←</span><span><small>Een niveau terug</small><strong>${esc(backTrail.at(-1)?.name||(trail.length&&!(leaf&&trail.length===1)?region.name:'Leonida'))}</strong></span></button></nav><h2 class="map-result-heading">${[region.name,...trail.map(n=>n.name)].map(esc).join(' › ')}</h2><div class="guide-map-stage">${guideLayerMap(region,nodes,remaining,leaf,trail,roots)}</div>`;
   const pattern=panel.querySelector('pattern[id="guide-layer-grid"]');if(pattern){const id=view===collectibles?'collect-layer-grid':'activity-layer-grid';pattern.id=id;panel.querySelectorAll('[fill="url(#guide-layer-grid)"]').forEach(el=>el.setAttribute('fill',`url(#${id})`));}
   panel.onclick=e=>{const back=e.target.closest('[data-filter-back]'),marker=e.target.closest('[data-guide-node]');if(!back&&!marker)return;
    const old=panel.querySelector('svg.guide-layer-map');const copy=old?.cloneNode(true);let keys=trail.map(n=>n.key);let zoom=true;
-   if(back){if(keys.length)keys.pop();else{if(view===collectibles)collectibleArea=null;else activityArea=null;}}
+   if(back){
+    const leavesRegion=keys.length===(leaf?1:0);
+    keys=backTrail.map(node=>node.key);
+    if(leavesRegion){if(view===collectibles)collectibleArea=null;else activityArea=null;}
+   }
    else{const node=nodes.find(n=>n.key===marker.dataset.guideNode);if(!node)return;if(leaf)keys.pop();keys.push(node.key);zoom=!!node.children.length;}
    filteredTrails.set(view,keys);if(view===collectibles)renderCollectibles();else renderActivities();
    const map=panel.hidden?root.querySelector('svg.leonida-map'):panel.querySelector('svg.guide-layer-map');
    if(zoom&&map&&copy&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){map.animate([{transform:back?'scale(1.3)':'scale(.8)',opacity:.35},{transform:'scale(1)',opacity:1}],{duration:580,easing:'cubic-bezier(.4,0,.2,1)'});}
   };
   panel.onkeydown=e=>{if(e.target.matches('[data-guide-node]')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}};
+  if(view===activities)refreshActivityMapCounts=()=>{
+   for(const marker of panel.querySelectorAll('[data-guide-node]')){
+    const node=nodes.find(entry=>entry.key===marker.dataset.guideNode);
+    if(!node)continue;
+    const total=remaining(node);
+    const badge=marker.querySelector('.guide-map-badge');
+    const box=badge.querySelector('rect');
+    const width=Math.max(20,String(total).length*8+10);
+    const labelWidth=Number(marker.querySelector('.guide-layer-label').getAttribute('width'));
+    badge.setAttribute('transform',`translate(${labelWidth/2-width/2-2} -27)`);
+    box.setAttribute('width',width);
+    box.setAttribute('x',-width/2);
+    badge.querySelector('text').textContent=total;
+    marker.setAttribute('aria-label',marker.getAttribute('aria-label').replace(/, [0-9]+ openstaand/, `, ${total} openstaand`));
+   }
+  };
   const ids=selected?new Set(selected.items.map(i=>i.id)):null;
   return item=>!ids||ids.has(item.id);
  }
@@ -1138,7 +1183,7 @@
  function isLocationIndependent(item){
   return /^(?:anywhere|overal)$/i.test(item.sourceLocation?.trim()||'');
  }
- function renderAreaGuide(){
+ function renderAreaGuide(preserveOpen=true){
   const region=areas.find(item=>item.id===guideArea);
   guideMap.parentElement.hidden=Boolean(region);
   const branches=guideBranches[guideArea];
@@ -1183,10 +1228,11 @@
    ? readingChecked(item,found)&&(!item.kentonSet||found.has(kentonId(item)))
    : activityDone(item,found);
   const remaining=items=>items.filter(item=>!done(item)).length;
-  const collapsed=new Set([...guideResults.querySelectorAll('details[data-guide-group]')]
-   .filter(node=>!node.open).map(node=>node.dataset.guideGroup));
+  const openGroups=new Set([...(preserveOpen?guideResults.querySelectorAll('details[data-guide-group][open]'):[])]
+   .map(node=>JSON.stringify([node.closest('[data-guide-scope]')?.dataset.guideScope||'',node.dataset.guideGroup])));
   const picturedGuideItems=new Map();
-  function renderRows(items,selected){
+  const emptyResults='<p class="no-items">Geen items in deze selectie.</p>';
+  function renderRows(items,selected,scope=''){
    const groups=items.reduce((groups,item)=>{
     const broad=regionalAnimalKeys.get(item.id)?.has(selected?.key);
     (groups[broad?'Dieren · breed zoekgebied':guideGroup(item)]??=[]).push(item);
@@ -1194,10 +1240,11 @@
    },{});
    return Object.entries(groups).map(([group,items])=>{
     const filtered=guideOpenOnly?items.filter(item=>!done(item)):items;
-    return filtered.length?`<details class="explore-category" data-guide-group="${esc(group)}" ${collapsed.has(group)?'':'open'}>
-     <summary><strong>${esc(group)}</strong><span>${remaining(items)} open</span></summary>
+    const open=openGroups.has(JSON.stringify([scope,group]));
+    return filtered.length?`<details class="explore-category" data-guide-group="${esc(group)}" ${open?'open':''}>
+     <summary><strong>${esc(group)}</strong><span class="category-count">${remaining(items)} open</span></summary>
      <div>${filtered.map(item=>{if(item.screenshot)picturedGuideItems.set(item.id,item);return guideCard(item,found,regionalAnimalKeys.get(item.id)?.has(selected?.key))}).join('')}</div></details>`:'';
-   }).join('')||'<p class="scope-note">Geen items in deze selectie.</p>';
+   }).join('');
   }
   function attachGuideImages(){
    for(const details of guideResults.querySelectorAll('[data-guide-image]')){
@@ -1206,18 +1253,18 @@
   }
   function renderSearchList(key,label,items){
    if(!items.length)return '';
-   const wasOpen=guideResults.querySelector(`[data-guide-scope="${key}"]`)?.open;
+   const wasOpen=preserveOpen&&guideResults.querySelector(`[data-guide-scope="${key}"]`)?.open;
    return `<details class="explore-category" data-guide-scope="${key}" ${wasOpen?'open':''}>
-    <summary>${label} · ${remaining(items)} open</summary>${renderRows(items)}</details>`;
+    <summary><strong>${label}</strong><span class="category-count">${remaining(items)} open</span></summary>${renderRows(items,null,key)||emptyResults}</details>`;
   }
-  const openFilter=`<label class="task"><input type="checkbox" data-guide-filter ${guideOpenOnly?'checked':''}><span>Alleen openstaand</span></label>`;
+  const categoryList=content=>content?`<div class="guide-category-list" tabindex="0" role="region" aria-label="Categorieën in de gebiedsgids">${content}</div>`:'';
   if(!region){
    showRemainingByArea(guideMap,core.unique(visible),(item,id)=>rootMembership.get(item.id)?.has(id),done);
    for(const el of guideMap.querySelectorAll('.map-region[data-area]'))el.style.display=visible.some(item=>rootMembership.get(item.id)?.has(el.dataset.area))?'':'none';
    const searchLists=renderSearchList('unknown','Zoekgebied onbekend',unknownSearch)
     +renderSearchList('wide','Breed zoekgebied · zonder vaste regio',wideSearch)
     +renderSearchList('anywhere','Overal uitvoerbaar',locationIndependent);
-   guideResults.innerHTML=chooseAreaPrompt+(searchLists?openFilter+searchLists:'');
+   guideResults.innerHTML=chooseAreaPrompt+categoryList(searchLists);
    attachGuideImages();
    return;
   }
@@ -1232,6 +1279,12 @@
   const selectedLeaf=selected&&!children.length?selected:null;
   const mapNodes=selectedLeaf?(guideTrail.at(-2)?.children||guideVisibleBranches):children;
   const rows=selected?(selectedLeaf?selected.items:selected.direct):[];
+  const categoryItems=selected?rows:broadSearch;
+  const itemCount=guideOpenOnly?remaining(categoryItems):categoryItems.length;
+  const showSelectedResults=selected&&(rows.length||!children.length);
+  const categoryContent=selected
+   ? (showSelectedResults?renderRows(rows,selected):'')
+   : renderSearchList('broad','Breed zoekgebied',broadSearch);
   const levels=['Gebied','Subgebied','Wijk of locatie'];
   guideResults.innerHTML=`<nav class="guide-map-navigation" aria-label="Kaartnavigatie">
    <button type="button" class="guide-back-button" data-guide-back><span aria-hidden="true" class="guide-back-arrow">←</span><span><small>Een niveau terug</small><strong>${esc(guideTrail.length-(selectedLeaf?1:0)>1?guideTrail.at(selectedLeaf?-3:-2).name:guideTrail.length-(selectedLeaf?1:0)?region.name:'Leonida')}</strong></span></button>
@@ -1239,11 +1292,23 @@
   <h2 class="map-result-heading">${[region.name,...guideTrail.map(node=>node.name)].map(esc).join(' › ')}</h2>
   ${mapNodes.length?`<p class="scope-note">${children.length?(levels[Math.min(2,guideTrail.length)]||'Locatie')+' kiezen':'Geselecteerde locatie'} · ${atlasReady?'geografische kaart · gedeeltelijk ingetekende kustlijnen':'schematische kaart'}</p>
    <div class="guide-map-stage">${guideLayerMap(region,mapNodes,node=>remaining(assigned(node)),selectedLeaf)}</div>`:''}
-  ${openFilter}
-  ${selected&&(rows.length||!children.length)?renderRows(rows,selected):''}
-  ${!selected?renderSearchList('broad','Breed zoekgebied',broadSearch):''}`;
+  ${categoryItems.length?`<button type="button" class="quiet" data-guide-expand-all ${itemCount?'':'disabled'} aria-label="Alles uitklappen · ${itemCount} ${itemCount===1?'item':'items'}">Alles uitklappen <span class="guide-expand-count" aria-hidden="true">${itemCount}</span></button>`:''}
+  ${categoryList(categoryContent)||(showSelectedResults?emptyResults:'')}`;
   attachGuideImages();
+  syncGuideDisclosureButton();
  }
+ function syncGuideDisclosureButton(){
+  const button=guideResults.querySelector('[data-guide-expand-all]');
+  if(!button)return;
+  const groups=[...guideResults.querySelectorAll('details[data-guide-group]')];
+  const collapse=groups.length>0&&groups.every(group=>group.open&&group.closest('[data-guide-scope]')?.open!==false);
+  const title=collapse?'Alles inklappen':'Alles uitklappen';
+  button.firstChild.textContent=title+' ';
+  button.setAttribute('aria-label',title+' · '+button.querySelector('.guide-expand-count').textContent+' items');
+ }
+ guideResults.addEventListener('toggle',event=>{
+  if(event.target.matches('details[data-guide-group], details[data-guide-scope]'))syncGuideDisclosureButton();
+ },true);
  function guideGroup(item){
   if(isAnimalStudy(item))return 'Dieren bestuderen';
   if(item.optionalTask||optionalMissionIds.has(item.id))return 'Optionele taken';
@@ -1276,6 +1341,7 @@
   }
   if(item.treasures?.length){
    const list=document.createElement('ol');
+   list.className='disclosure-list';
    for(const treasure of item.treasures){
     const entry=document.createElement('li');
     entry.textContent=treasure.name;
@@ -1296,13 +1362,24 @@
    :checkbox(item.id,'Afgevinkt',readingChecked(item,found)||activityDone(item,found));
   return `<article class="corker-card"><strong>${esc(item.title)}</strong><small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':item.collection?' · '+esc(item.collection):''}</small>
    ${controls}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):''}
-   <details ${item.screenshot?`data-guide-image="${id}"`:''}><summary>${item.screenshot?'Vindplek en screenshot':'Uitleg en bron'}</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
+   <details ${item.screenshot?`data-guide-image="${id}"`:''}><summary class="item-disclosure">${item.screenshot?'Vindplek en screenshot':'Uitleg en bron'}</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
    ${item.areaEvidence?`<p><a href="${esc(item.areaEvidence)}" target="_blank" rel="noopener noreferrer">Bekijk het zoekgebied bij de bron</a></p>`:''}
    ${locationSourceLinks(item,'Open gids',{keepPrimary:item.collection==='Stick Ups',includeExtra:false})}
    ${item.mapSource?`<p><a href="${esc(item.mapSource)}" target="_blank" rel="noopener noreferrer">Open kaartpositie</a></p>`:''}
    ${item.screenshot?`<p><a href="${esc(item.screenshot)}" target="_blank" rel="noopener noreferrer">Open screenshot</a>${item.screenshotCredit?` · ${esc(item.screenshotCredit)}`:''}${item.imageSource?` · <a href="${esc(item.imageSource)}" target="_blank" rel="noopener noreferrer">Bron afbeelding</a>`:''}</p>`:''}</details></article>`;
  }
  areaGuide.addEventListener('click',event=>{
+  if(event.target.closest('[data-guide-expand-all]')){
+   const groups=[...guideResults.querySelectorAll('details[data-guide-group]')];
+   const expand=groups.some(group=>!group.open||group.closest('[data-guide-scope]')?.open===false);
+   for(const group of groups){
+    group.open=expand;
+    const scope=group.closest('[data-guide-scope]');
+    if(scope)scope.open=expand;
+   }
+   syncGuideDisclosureButton();
+   return;
+  }
   const region=event.target.closest('[data-area]');
   const marker=event.target.closest('[data-guide-node]');
   const back=event.target.closest('[data-guide-back]');
@@ -1329,7 +1406,7 @@
    selectionOnly=!guideHasChildren(node);
    guideTrail.push(node);
   }
-  renderAreaGuide();
+  renderAreaGuide(false);
   const map=guideResults.querySelector('.guide-map-stage svg')||(!guideArea?guideMap:null);
   if(map&&!selectionOnly){
    const stage=map.parentElement;
@@ -1383,25 +1460,51 @@
    persist();
   }else return;
   const top=window.scrollY;
+  const listTop=guideResults.querySelector('.guide-category-list')?.scrollTop||0;
   renderAreaGuide();
+  const list=guideResults.querySelector('.guide-category-list');
+  if(list)list.scrollTop=listTop;
   window.scrollTo({top,behavior:'instant'});
  });
  home.querySelector('[data-page=progress]').insertAdjacentHTML('beforebegin','<button type="button" class="mode-card" data-page="area-guide"><strong>Gebiedsgids</strong><span>Bekijk wat je per gebied kunt vinden.</span></button>');
  home.querySelector('.mode-grid').insertAdjacentHTML('beforeend','<button type="button" class="mode-card" data-page="backup"><strong>Back-upbeheer</strong><span>Opslaan, terughalen en wissen.</span></button>');
  for(const tile of home.querySelectorAll('.mode-card')){const id=tile.dataset.page;tile.insertAdjacentHTML('afterbegin',tabIcons[id]?tabIcon(id):moreIcon(id));tile.querySelector('em')?.remove();const copy=document.createElement('div');copy.className='mode-copy';copy.append(tile.querySelector('strong'),tile.querySelector('span'));tile.append(copy);}
  document.body.append(nav);main.prepend(home,intro,explore,areaGuide,collectibles,activities,challenges,trophies,overview);journal.id='journal-view';
- const editor=document.createElement('dialog');editor.id='discovery-editor';editor.innerHTML=`<button type="button" class="close" id="close-editor" aria-label="Sluiten">×</button><p class="eyebrow">VOEG JOUW VONDST TOE</p><h2>Eigen ontdekking</h2><p>Leg zelf vast wat je tegenkomt. Jouw hoofdstuk is de eerste beschikbaarheid voor deze persoonlijke checklist.</p><form class="entry-form" id="discovery-form"><label>Naam<input name="title" maxlength="150" required></label><label>Omschrijving<textarea name="detail" maxlength="2000"></textarea></label><div class="entry-columns"><label>Gebied<select name="area">${areas.map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join('')}</select></label><label>Categorie<select name="category">${exploreTypes.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select></label></div><label>Vanaf hoofdstuk<input name="chapter" type="number" min="1" max="99" step="1" required></label><label>Bronlink (optioneel)<input name="source" type="url" maxlength="1000" placeholder="https://…"></label><p id="entry-error" role="status"></p><button type="submit" class="primary">Ontdekking opslaan</button></form>`;document.body.append(editor);
- function go(next){if(next==='backup'){if(more.open)more.close();document.querySelector('#backup-dialog').showModal();return;}if(!['start','intro','explore','area-guide','collectibles','activities','challenges','trophies','progress','journal'].includes(next))next='start';page=next;nav.hidden=false;if(more.open)more.close();activeTitle.textContent=({start:"Start",intro:"Introductie",explore:"Verkennen",collectibles:"Collectibles",activities:"Activiteiten","area-guide":"Gebiedsgids",challenges:"Uitdagingen",trophies:"Trofeeën",progress:"Voortgang",journal:"Fotodagboek"})[page];for(const [id,node] of Object.entries({start:home,intro,explore,'area-guide':areaGuide,collectibles,activities,challenges,trophies,progress:overview,journal}))node.hidden=id!==page;nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview();window.scrollTo({top:0,behavior:'instant'});}
+ const editor=document.createElement('dialog');editor.id='discovery-editor';editor.innerHTML=`<button type="button" class="modal-close" id="close-editor" aria-label="Sluiten">×</button><p class="eyebrow">VOEG JOUW VONDST TOE</p><h2>Eigen ontdekking</h2><p>Leg zelf vast wat je tegenkomt. Jouw hoofdstuk is de eerste beschikbaarheid voor deze persoonlijke checklist.</p><form class="entry-form" id="discovery-form"><label>Naam<input name="title" maxlength="150" required></label><label>Omschrijving<textarea name="detail" maxlength="2000"></textarea></label><div class="entry-columns"><label>Gebied<select name="area">${areas.map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join('')}</select></label><label>Categorie<select name="category">${exploreTypes.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select></label></div><label>Vanaf hoofdstuk<input name="chapter" type="number" min="1" max="99" step="1" required></label><label>Bronlink (optioneel)<input name="source" type="url" maxlength="1000" placeholder="https://…"></label><p id="entry-error" role="status"></p><button type="submit" class="primary">Ontdekking opslaan</button></form>`;document.body.append(editor);
+ const viewScroll=new Map();
+ const scrollableLists='#collect-list, #activity-list, #trophy-list, .guide-category-list, .tasks, .explore-items, #progress-view .disclosure-list';
+ const viewLists=view=>[...view.querySelectorAll(scrollableLists)].map((list,index)=>{
+  const details=list.closest('details');
+  const key=list.id||details?.dataset.missionKind||details?.dataset.category||details?.dataset.group||list.closest('[data-id]')?.dataset.id||index;
+  return [key,list];
+ });
+ function go(next){if(next==='backup'){if(more.open)more.close();document.querySelector('#backup-dialog').showModal();return;}if(!['start','intro','explore','area-guide','collectibles','activities','challenges','trophies','progress','journal'].includes(next))next='start';const views={start:home,intro,explore,'area-guide':areaGuide,collectibles,activities,challenges,trophies,progress:overview,journal};
+ if(page!==next&&views[page]&&!views[page].hidden){
+  viewScroll.set(page,{top:window.scrollY,lists:new Map(viewLists(views[page]).map(([key,list])=>[key,list.scrollTop]))});
+ }
+ const previous=page;
+ page=next;nav.hidden=false;if(more.open)more.close();activeTitle.textContent=({start:"Start",intro:"Introductie",explore:"Verkennen",collectibles:"Collecties",activities:"Activiteiten","area-guide":"Gebiedsgids",challenges:"Uitdagingen",trophies:"Trofeeën",progress:"Voortgang",journal:"Fotodagboek"})[page];for(const [id,node] of Object.entries(views))node.hidden=id!==page;nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');
+ more.querySelectorAll('[data-page]').forEach(button=>{
+  if(button.dataset.page===page)button.setAttribute('aria-current','page');
+  else button.removeAttribute('aria-current');
+ });
+ if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview();
+ const saved=viewScroll.get(page);
+ if(previous!==page&&saved)for(const [key,list] of viewLists(views[page]))list.scrollTop=saved.lists.get(key)??0;
+ if(previous!==page)window.scrollTo({top:saved?.top??0,behavior:'instant'});
+ }
  document.addEventListener('click',e=>{const target=e.target.closest('[data-page]');if(target){e.preventDefault();go(target.dataset.page)}});
  document.querySelector('.brand').onclick=e=>{e.preventDefault();go('start')};
  const chapterButton=document.createElement('button');chapterButton.type='button';chapterButton.className='quiet global-chapter';document.querySelector('.top').append(chapterButton);
+ const modalClose='<button type="button" class="modal-close" data-modal-close aria-label="Sluiten">×</button>';
+ document.addEventListener('click',event=>event.target.closest('[data-modal-close]')?.closest('dialog')?.close());
  const chapterDialog=document.createElement('dialog');chapterDialog.id='global-chapter-dialog';chapterDialog.setAttribute('aria-labelledby','global-chapter-title');document.body.append(chapterDialog);
  let pendingChapter=model.chapter;
  function syncChapterSlider(){chapterButton.textContent='Hoofdstuk '+model.chapter+' ▾';}
  function applyChapter(complete){if(complete)model.checked=[...new Set([...model.checked,...core.previousMissionIds(exploreRecords(),pendingChapter)])];model.chapter=pendingChapter;persist();syncChapterSlider();chapterDialog.close();window.ExplorerApp.refresh();}
- function openChapter(){if(chapterDialog.open)return;pendingChapter=model.chapter;chapterDialog.innerHTML=`<p class="eyebrow">VERHAALVOORTGANG</p><h2 id="global-chapter-title">Waar ben je in het verhaal?</h2><p>Kies je huidige hoofdstuk.</p><div class="global-chapter-options" role="group" aria-label="Hoofdstuk">${Array.from({length:lastChapter},(_,i)=>`<button type="button" class="quiet" data-chapter="${i+1}" aria-pressed="${i+1===pendingChapter}">${i+1}</button>`).join('')}</div><button type="button" class="primary" data-continue>Verder spelen</button>`;
+ function openChapter(){if(chapterDialog.open)return;pendingChapter=model.chapter;chapterDialog.innerHTML=`${modalClose}<p class="eyebrow">VERHAALVOORTGANG</p><h2 id="global-chapter-title">Waar ben je in het verhaal?</h2><p>Kies je huidige hoofdstuk.</p><div class="global-chapter-options" role="group" aria-label="Hoofdstuk">${Array.from({length:lastChapter},(_,i)=>`<button type="button" class="quiet" data-chapter="${i+1}" aria-pressed="${i+1===pendingChapter}">${i+1}</button>`).join('')}</div><button type="button" class="primary" data-continue>Verder spelen</button>`;
  chapterDialog.querySelectorAll('[data-chapter]').forEach(btn=>btn.onclick=()=>{pendingChapter=Number(btn.dataset.chapter);chapterDialog.querySelectorAll('[data-chapter]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.chapter)===pendingChapter)))});
- chapterDialog.querySelector('[data-continue]').onclick=()=>{if(pendingChapter<=model.chapter){applyChapter(false);return;}const count=core.previousMissionIds(exploreRecords(),pendingChapter).filter(id=>!checked().includes(id)).length;chapterDialog.innerHTML=`<h2 id="global-chapter-title">Verhaalvoortgang bijwerken?</h2><p>Hoofdstuk ${pendingChapter}: wil je alle hoofdmissies uit hoofdstuk 1 t/m ${pendingChapter-1} afvinken? (${count} nog open.)</p><p>Zijmissies, collectibles en activiteiten blijven ongewijzigd.</p><div class="global-chapter-actions"><button class="primary" data-yes>Ja, hoofdmissies afvinken</button><button class="quiet" data-no>Nee, alleen hoofdstuk wijzigen</button></div>`;chapterDialog.querySelector('[data-yes]').onclick=()=>applyChapter(true);chapterDialog.querySelector('[data-no]').onclick=()=>applyChapter(false);};chapterDialog.showModal();}
+ chapterDialog.querySelector('[data-continue]').onclick=()=>{if(pendingChapter<=model.chapter){applyChapter(false);return;}const count=core.previousMissionIds(exploreRecords(),pendingChapter).filter(id=>!checked().includes(id)).length;chapterDialog.innerHTML=`${modalClose}<h2 id="global-chapter-title">Verhaalvoortgang bijwerken?</h2><p>Hoofdstuk ${pendingChapter}: wil je alle hoofdmissies uit hoofdstuk 1 t/m ${pendingChapter-1} afvinken? (${count} nog open.)</p><p>Zijmissies, collectibles en activiteiten blijven ongewijzigd.</p><div class="global-chapter-actions"><button class="primary" data-yes>Ja, hoofdmissies afvinken</button><button class="quiet" data-no>Nee, alleen hoofdstuk wijzigen</button></div>`;chapterDialog.querySelector('[data-yes]').onclick=()=>applyChapter(true);chapterDialog.querySelector('[data-no]').onclick=()=>applyChapter(false);};chapterDialog.showModal();}
  chapterButton.onclick=openChapter;
  model.chapter=Math.min(model.chapter,lastChapter);syncChapterSlider();
  window.leonidaStartupReady.then(ready=>{if(ready)openChapter()});
@@ -1428,7 +1531,7 @@
  function renderMissionHub(all){
   const opened=new Set([...missionHub.querySelectorAll('details[open]')].map(d=>d.dataset.missionKind));missionHub.replaceChildren();renderStandardWeapons(opened);
   for(const [kind,title] of [['missions','Hoofdmissies in alle gebieden'],['sidequests','Zijmissies in alle gebieden'],['loot','Overvallen & lootlocaties in alle gebieden']]){
-   const visible=core.visible(core.category(all,kind),model.chapter).sort(storySort),details=document.createElement('details');details.className='explore-category mission-overview';details.dataset.missionKind=kind;details.open=opened.has(kind);details.innerHTML=`<summary><strong>${title} <span aria-hidden="true">⌄</span></strong><span class="mission-visible-count">${visible.length} zichtbaar</span></summary><p class="mission-explanation">Alles tot en met hoofdstuk ${model.chapter}, los van je gebiedskeuze. Startvoorwaarden staan bij elk punt. ${kind==='missions'?'Inclusief kleinere verhaal- en wachttaken: het aantal kan afwijken van Story Recap. De proloog staat bij hoofdstuk 1.':kind==='loot'?'De gele locaties zijn Illegal Operations: vink een locatie af wanneer je de Key Valuables op de spelkaart hebt verzameld. De app bevat alle 39 standaardlocaties. Een rood uitroepteken betekent dat de beschikbaarheid per hoofdstuk onzeker is. Missiegebonden buit en losse kluizen zijn apart gemarkeerd. Stick Ups staan bij Activiteiten.':'Sommige uitnodigingen verschijnen pas na een bericht of wisseling van personage.'} Hoofdstuk-exclusieve verlopen punten blijven in je voortgang bewaard.</p><div class="explore-items"></div>`;
+   const visible=core.visible(core.category(all,kind),model.chapter).sort(storySort),details=document.createElement('details');details.className='explore-category mission-overview';details.dataset.missionKind=kind;details.open=opened.has(kind);details.innerHTML=`<summary><strong>${title}</strong><span class="mission-visible-count category-count">${visible.length} zichtbaar</span></summary><p class="mission-explanation">Alles tot en met hoofdstuk ${model.chapter}, los van je gebiedskeuze. Startvoorwaarden staan bij elk punt. ${kind==='missions'?'Inclusief kleinere verhaal- en wachttaken: het aantal kan afwijken van Story Recap. De proloog staat bij hoofdstuk 1.':kind==='loot'?'De gele locaties zijn Illegal Operations: vink een locatie af wanneer je de Key Valuables op de spelkaart hebt verzameld. De app bevat alle 39 standaardlocaties. Een rood uitroepteken betekent dat de beschikbaarheid per hoofdstuk onzeker is. Missiegebonden buit en losse kluizen zijn apart gemarkeerd. Stick Ups staan bij Activiteiten.':'Sommige uitnodigingen verschijnen pas na een bericht of wisseling van personage.'} Hoofdstuk-exclusieve verlopen punten blijven in je voortgang bewaard.</p><div class="explore-items"></div>`;
    const list=details.querySelector('.explore-items');if(!visible.length){const empty=document.createElement('p');empty.className='scope-note';empty.textContent='Nog geen onderdelen vastgelegd voor deze hoofdstukkeuze.';list.append(empty)}let lastChapter=null;for(const item of visible){if(lastChapter!==item.chapter){const heading=document.createElement('h3');heading.className='list-chapter-heading';heading.textContent=(item.availabilityBasis?.startsWith('afgeleid')?'In app bij hoofdstuk ':'Vanaf hoofdstuk ')+item.chapter;list.append(heading);lastChapter=item.chapter}list.append(itemRow(item,true));}missionHub.append(details);
   }
  }
@@ -1438,9 +1541,9 @@
   const target=explore.querySelector('#chosen-area'),area=areas.find(a=>a.id===model.area);if(!area){target.innerHTML=chooseAreaPrompt;return}target.style.setProperty('--area-color',area.color);
   const areaItems=all.filter(item=>inArea(item,area.id)),visible=core.visible(areaItems,model.chapter),p=core.progress(areaItems,checked());
   const opened=new Set([...target.querySelectorAll('details[open]')].map(d=>d.dataset.category));
-  target.innerHTML=`<header class="area-header"><div class="area-icon">${icon(area)}</div><div><p class="eyebrow">JOUW GEKOZEN GEBIED</p><h2>${esc(area.name)}</h2><p>${esc(area.description)}</p><div class="area-meter"><div class="meter-label"><span>Gebied · alle hoofdstukken</span><strong>${label(p)}</strong></div><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div></div></header><p class="source-notice">Hoofdstuk 1 t/m 5. Verzamelobjecten en activiteiten staan in hun eigen tabs. Binnen een hoofdstuk kunnen extra missievoorwaarden gelden; die staan bij het onderdeel.</p><div class="explore-list"></div><div class="explorer-tools"><button type="button" id="add-discovery" class="primary small">+ Eigen ontdekking</button><button type="button" class="quiet" data-page="progress">Alle voortgang bekijken ↗</button></div><p class="scope-note">Gebieds- en categorietotalen tellen alle vastgelegde hoofdstukken mee. Namen en details van latere onderdelen blijven verborgen.</p>`;
+  target.innerHTML=`<header class="area-header"><div class="area-icon">${icon(area)}</div><div><p class="eyebrow">JOUW GEKOZEN GEBIED</p><h2>${esc(area.name)}</h2><p>${esc(area.description)}</p><div class="area-meter"><div class="meter-label"><span>Gebied · alle hoofdstukken</span><strong>${progressValue(p)}</strong></div><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div></div></header><p class="source-notice">Hoofdstuk 1 t/m 5. Verzamelobjecten en activiteiten staan in hun eigen tabs. Binnen een hoofdstuk kunnen extra missievoorwaarden gelden; die staan bij het onderdeel.</p><div class="explore-list"></div><div class="explorer-tools"><button type="button" id="add-discovery" class="primary small">+ Eigen ontdekking</button><button type="button" class="quiet" data-page="progress">Alle voortgang bekijken ↗</button></div><p class="scope-note">Gebieds- en categorietotalen tellen alle vastgelegde hoofdstukken mee. Namen en details van latere onderdelen blijven verborgen.</p>`;
   const list=target.querySelector('.explore-list');let groups=0;
-  for(const type of exploreTypes){const items=core.category(visible,type.id).sort(storySort);if(!items.length)continue;groups++;const details=document.createElement('details');details.className='explore-category';details.dataset.category=type.id;details.open=opened.has(type.id);details.innerHTML=`<summary><strong>${esc(type.name)} <span aria-hidden="true">⌄</span></strong>${meter(core.category(all,type.id),'Alle gebieden',true)}</summary><div class="explore-items"></div>`;
+  for(const type of exploreTypes){const items=core.category(visible,type.id).sort(storySort);if(!items.length)continue;groups++;const details=document.createElement('details');details.className='explore-category';details.dataset.category=type.id;details.open=opened.has(type.id);details.innerHTML=`<summary><strong>${esc(type.name)}</strong>${meter(core.category(all,type.id),'Alle gebieden',true)}</summary><div class="explore-items"></div>`;
    for(const item of items)details.querySelector('.explore-items').append(itemRow(item));list.append(details)}
   if(!groups)list.innerHTML='<p class="no-items">Nog geen ontdekkingen vastgelegd voor dit gebied en hoofdstuk. Je kunt alvast een eigen vondst toevoegen.</p>';
   target.querySelector('#add-discovery').onclick=()=>openEditor(area.id);
@@ -1456,12 +1559,12 @@
   if(areaMeter){
    const areaItems=all.filter(item=>inArea(item,model.area));
    const p=core.progress(areaItems,selected);
-   areaMeter.querySelector('strong').textContent=label(p);
+   areaMeter.querySelector('strong').textContent=progressValue(p);
    areaMeter.querySelector('.neutral-track div').style.width=(p.percent??0)+'%';
   }
   for(const details of explore.querySelectorAll('details[data-category]')){
    const p=core.progress(core.category(all,details.dataset.category),selected);
-   details.querySelector('.mini-progress strong').textContent=label(p);
+   details.querySelector('.mini-progress strong').textContent=progressValue(p);
    details.querySelector('.mini-progress .neutral-track div').style.width=(p.percent??0)+'%';
   }
  }
@@ -1566,7 +1669,7 @@
   return collectibleGoalRow(title,core.progress(rows,found).done,total,goal);
  }
  function collectibleGoalRow(title,done,total,goal){
-  return `<div class="progress-row"><div class="meter-label"><span>${esc(title)} · alle gebieden</span><strong>${done} / ${total}</strong></div>${goalTrack(title,done,total,goal)}<small>Voor 100% in het spel: ${goal} van ${total}</small></div>`;
+  return `<div class="progress-row"><div class="meter-label"><span>${esc(title)} · alle gebieden</span><strong>${progressCount(done,total)}</strong></div>${goalTrack(title,done,total,goal)}<small>Voor 100% in het spel: ${goal} van ${total}</small></div>`;
  }
  const kentonId=item=>item.id+'-kenton';
  const kentonSites=trusted.filter(item=>item.kentonSet);
@@ -1644,17 +1747,17 @@
   if(trophyRows.slice(1).every(item=>found.has(item.id)||auto.has(item.id)))auto.add(trophyRows[0].id);
   const done=trophyRows.filter(item=>found.has(item.id)||auto.has(item.id)).length;
   trophies.innerHTML=`
-   <header class="page-heading page-heading--activities"><p class="eyebrow">PLAYSTATION &amp; XBOX</p><h1>Trofeeën en achievements</h1></header>
+   <header class="page-heading page-heading--activities"><p class="eyebrow">PLAYSTATION &amp; XBOX</p><h1>Trofeeën</h1></header>
    <div class="collect-controls">
     <label>Platform <select data-trophy-platform><option value="playstation">PlayStation 5</option><option value="xbox">Xbox Series X|S</option></select></label>
    </div>
    <div class="activity-progress">
     <div class="progress-row">
-     <div class="meter-label" aria-live="polite">${done} van ${trophyRows.length} behaald</div>
+     <div class="meter-label" aria-live="polite"><span>Behaald</span><strong>${progressCount(done,trophyRows.length)}</strong></div>
     <div class="neutral-track" role="progressbar" aria-label="Trofeeën en achievements" aria-valuemin="0" aria-valuenow="${done}" aria-valuemax="${trophyRows.length}"><div style="width:${100*done/trophyRows.length}%"></div></div>
     </div>
    </div>
-   <div id="trophy-list">${trophyRows.map(item=>{
+   <div id="trophy-list" tabindex="0" role="region" aria-label="Trofeeën en achievements">${trophyRows.map(item=>{
     const tracked=auto.has(item.id),goal=trophyLinks[item.id];
     const grade=trophyPlatform==='xbox'?(item.grade==='Platinum'?'Mythic':'Achievement'):trophyGrades[item.grade];
     const badge=trophyPlatform==='xbox'?(item.grade==='Platinum'?'mythic':'achievement'):item.grade.toLowerCase();
@@ -1663,9 +1766,11 @@
      <span><b>${esc(item.title)}</b><small class="trophy-grade trophy-grade--${badge}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${trophySymbols[symbol]}"/></svg>${esc(grade)}</small><small>${esc(item.detail)}</small>
      ${goal?`<small>Voortgang in app: ${Math.min(counts[goal[0]],goal[1])} / ${goal[1]}</small>`:''}
      ${tracked?'<small>Automatisch behaald via je voortgang</small>':''}</span></label>
-     <details><summary>Bron</summary><a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open de trofeeëngids</a></details></article>`;
+     <details><summary class="item-disclosure">Bron</summary><a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open de trofeeëngids</a></details></article>`;
    }).join('')}</div>`;
-  trophies.querySelector('[data-trophy-platform]').value=trophyPlatform;
+  const platform=trophies.querySelector('[data-trophy-platform]');
+  platform.value=trophyPlatform;
+  makeDownwardPicker(platform);
  }
  trophies.addEventListener('change',event=>{
   const input=event.target;
@@ -1675,9 +1780,14 @@
    model.checked=input.checked?[...new Set([...model.checked,id])]:model.checked.filter(value=>value!==id);
    persist();
   }else return;
-  const top=window.scrollY;
+  const top=window.scrollY,listTop=trophies.querySelector('#trophy-list').scrollTop;
+  const openSources=new Set([...trophies.querySelectorAll('#trophy-list details[open]')].map(details=>details.closest('article').querySelector('[data-trophy-id]').dataset.trophyId));
   renderTrophies();
-  const selector=input.dataset.trophyId?'[data-trophy-id="'+input.dataset.trophyId+'"]':'[data-trophy-platform]';
+  trophies.querySelector('#trophy-list').scrollTop=listTop;
+  for(const checkbox of trophies.querySelectorAll('[data-trophy-id]')){
+   if(openSources.has(checkbox.dataset.trophyId))checkbox.closest('article').querySelector('details').open=true;
+  }
+  const selector=input.dataset.trophyId?'[data-trophy-id="'+input.dataset.trophyId+'"]':'.downward-picker > summary';
   trophies.querySelector(selector)?.focus({preventScroll:true});
   window.scrollTo({top,behavior:'instant'});
  });
@@ -1734,7 +1844,7 @@
   updateGameSummary();
  });
  overview.addEventListener('input',event=>{if(event.target.dataset.sale)event.target.setCustomValidity('')});
- function renderOverview(){const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure"><summary>100% spelvoltooiing</summary><div class="game-completion" id="game-completion"></div></details><details class="progress-group overview-disclosure"><summary>App-voltooiing</summary><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),'Hoofdstuk '+n)).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></details>`;renderGameCompletion();}
+ function renderOverview(){const open=[...overview.querySelectorAll('.overview-disclosure')].map(section=>section.open);const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure" ${open[0]?'open':''}><summary>100% spelvoltooiing</summary><div class="game-completion disclosure-list" id="game-completion"></div></details><details class="progress-group overview-disclosure" ${open[1]?'open':''}><summary>App-voltooiing</summary><div class="disclosure-list"><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),'Hoofdstuk '+n)).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></div></details>`;renderGameCompletion();}
  function openEditor(area){const form=editor.querySelector('form');form.reset();form.elements.area.value=area||areas[0].id;form.elements.chapter.value=model.chapter;editor.querySelector('#entry-error').textContent='';editor.showModal();}
  editor.querySelector('#close-editor').onclick=()=>editor.close();editor.querySelector('form').onsubmit=e=>{e.preventDefault();const form=e.target,values=new FormData(form);const item={id:'custom-'+crypto.randomUUID(),title:String(values.get('title')).trim(),detail:String(values.get('detail')).trim(),area:String(values.get('area')),category:String(values.get('category')),chapter:Number(values.get('chapter')),source:String(values.get('source')).trim(),type:'personal'};try{const next=validModel({...model,custom:[...model.custom,item]});const previous=model;model=next;if(!persist()){model=previous;throw Error('Opslag is niet beschikbaar.')}editor.close();renderExplore();notify('Eigen ontdekking toegevoegd.')}catch(err){editor.querySelector('#entry-error').textContent=err.message}};
  const baseUpdate=update;update=function(){baseUpdate();if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()};

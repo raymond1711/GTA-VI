@@ -2,7 +2,7 @@
 
 .unlock-condition{display:inline-block;margin-top:7px;color:#d8c3dc}.expiry-condition{display:inline-block;margin-top:6px;color:#ffbd84}
 
-.mission-hub{display:grid;gap:12px;margin:0 0 25px}.mission-hub summary{background:linear-gradient(110deg,#322039,#211b30)}.mission-visible-count{font-size:11px;color:var(--orange);white-space:nowrap}.mission-explanation{padding:0 21px;font-size:11px;color:var(--muted)}.mission-location{font-size:10px;color:var(--orange);margin:0 0 9px 34px}.mission-overview>.explore-items{max-height:65dvh;overflow:auto;overscroll-behavior:contain}.mission-hub .explore-item{--area-color:var(--pink)}@media(max-width:550px){.mission-hub summary strong{font-size:12px}.mission-visible-count{font-size:10px}.mission-explanation{padding:0 17px}}
+.mission-hub{display:grid;gap:12px;margin:0 0 25px}.mission-hub summary{background:linear-gradient(110deg,#322039,#211b30)}.mission-visible-count{font-size:11px;color:var(--orange);white-space:nowrap}.mission-explanation{padding:0 21px;font-size:11px;color:var(--muted)}.mission-location{font-size:10px;color:var(--orange);margin:0 0 9px 34px}.mission-hub .explore-item{--area-color:var(--pink)}@media(max-width:550px){.mission-hub summary strong{font-size:12px}.mission-visible-count{font-size:10px}.mission-explanation{padding:0 17px}}
 
 /* v2.3: duidelijke scheiding van hoofdstukken en gele overvallen */
 .robbery-tag{display:block;color:#f7da77;font-size:.73rem;font-style:normal;letter-spacing:.03em;margin-bottom:.35rem}.list-chapter-heading{padding:.8rem 1rem;margin:0;color:var(--muted,#c7bfd3);font-size:.9rem;border-top:1px solid #ffffff20}.explore-item small{line-height:1.55}
@@ -104,7 +104,7 @@ body{
 }
 .collect-controls [aria-pressed=true]{background:#ffb7df;color:#321b35;padding-inline:10px;border-radius:8px}
 .corker-card{background:linear-gradient(120deg,#523657,#413052);border-color:#ffbce455}
-#collect-list .corker-card:nth-child(even),#activity-list .corker-card:nth-child(even),#trophy-list .corker-card:nth-child(even){background:linear-gradient(120deg,#46446a,#413052);border-color:#c3b9ff55}
+
 .corker-card summary{color:#ffd4ed}
 .progress-hero{background:linear-gradient(120deg,#654052,#5e3e64)}
 .progress-group{background:linear-gradient(135deg,#573950,#473254)}
@@ -235,7 +235,7 @@ footer span{color:#dfc4e0}
 
 .downward-picker { min-width: 0; max-width: 100%; flex: 1 1 15rem; }
 .downward-picker > summary { cursor: pointer; padding: .65rem .8rem; border: 1px solid #9876b0; border-radius: .65rem; background: #251c3a; color: #fff; }
-.downward-choices { max-height: 17rem; overflow-y: auto; margin-top: .3rem; padding: .4rem; background: #251c3a; border: 1px solid #9876b0; border-radius: .65rem; }
+.downward-choices { margin-top: .3rem; padding: .4rem; }
 .downward-choices strong { display: block; padding: .45rem; }
 .downward-choices button { display: block; width: 100%; text-align: left; padding: .5rem; color: #fff; background: transparent; border: 0; border-radius: .35rem; cursor: pointer; }
 .downward-choices button:hover, .downward-choices button[aria-pressed="true"] { background: #59366f; }
@@ -382,4 +382,207 @@ body > header.top{isolation:auto;}
  width: 100%;
  background: #397988;
  border-radius: 8px;
+}
+
+/* Use the same scroll window for item lists and category pickers. */
+details > :is(.explore-items, .disclosure-list, .downward-choices),
+.guide-category-list,
+:is(#collect-list, #activity-list, #trophy-list):has(> .corker-card) {
+  max-height: 65vh;
+  max-height: 65dvh;
+  overflow: auto;
+  overscroll-behavior-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #251c3a;
+  scrollbar-color: #b99bc7 #251c3a;
+}
+details[data-guide-scope] > .explore-category {
+  margin: 0 .75rem .75rem;
+}
+.guide-expand-count {
+  display: inline-block;
+  min-width: 1.75em;
+  margin-inline-start: .35rem;
+  padding: .2em .5em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #47314f;
+  color: #fff;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) > .corker-card {
+  margin: 0;
+  padding: .5rem .75rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) > .corker-card + .corker-card {
+  border-top: 1px solid var(--line);
+}
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) > .corker-card > .task {
+  gap: .55rem;
+  padding: .25rem 0;
+  border: 0;
+}
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) .corker-card .task small {
+  margin-top: .1rem;
+}
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) > .corker-card > details {
+  margin-top: .15rem;
+}
+:is(#collect-list, #activity-list, #trophy-list, .challenge-items) > .corker-card > details > summary {
+  width: fit-content;
+  padding-block: .3rem;
+}
+
+.challenge-items { padding: 0; }
+
+/* Shared controls for category headers and map results. */
+:is(.explore-category, .overview-disclosure, .downward-picker) > summary {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  list-style: none;
+  min-height: 44px;
+}
+:is(.explore-category, .overview-disclosure, .downward-picker) > summary::-webkit-details-marker {
+  display: none;
+}
+:is(.explore-category, .overview-disclosure, .downward-picker) > summary::after {
+  content: "";
+  flex: 0 0 .45rem;
+  height: .45rem;
+  border: solid var(--pink);
+  border-width: 0 2px 2px 0;
+  margin-inline: auto .2rem;
+  transform: rotate(45deg);
+}
+:is(.explore-category, .overview-disclosure, .downward-picker)[open] > summary::after {
+  transform: rotate(225deg);
+}
+.explore-category > summary > :is(.category-count, .mini-progress) {
+  margin-inline-start: auto;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.explore-category > summary:has(> :is(.category-count, .mini-progress))::after {
+  margin-inline-start: 0;
+}
+.explore-category > summary > .category-count {
+  flex: none;
+  color: #ffdfd2;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+.explore-category > summary > .mini-progress .meter-label {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: .15rem .5rem;
+}
+.collect-controls > .result-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  margin-inline-start: auto;
+  padding: .35rem .7rem;
+  border: 1px solid #ffc6ec66;
+  border-radius: .65rem;
+  background: #251c3a;
+  color: #fff;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.result-filter input {
+  flex: none;
+  inline-size: 1.1rem;
+  block-size: 1.1rem;
+  margin: 0;
+  accent-color: var(--pink);
+}
+.no-items {
+  margin-block: .75rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  color: #fff4f2;
+}
+
+.meter-label > strong {
+  margin-inline-start: auto;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+#trophy-list .trophy-grade {
+  display: inline-flex;
+  margin-inline-start: .45rem;
+  vertical-align: middle;
+}
+:is(.corker-card, .explore-item) details > summary.item-disclosure {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  width: fit-content;
+  min-height: 44px;
+  padding: .35rem .25rem;
+  color: #ffd4ed;
+  list-style: none;
+  cursor: pointer;
+}
+summary.item-disclosure::-webkit-details-marker { display: none; }
+summary.item-disclosure::after {
+  content: "";
+  flex: 0 0 .35rem;
+  height: .35rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+details[open] > summary.item-disclosure::after { transform: rotate(225deg); }
+
+dialog:not(#more-menu, .screenshot-viewer, #photo-view):has(.modal-close) > :is(h2, .eyebrow) { padding-inline-end: 2rem; }
+.screenshot-viewer:has(.modal-close), #photo-view:has(.modal-close) { padding-top: 3.6rem; }
+dialog .modal-close,
+dialog #close-backup,
+#more-menu .more-heading .modal-close {
+  position: absolute;
+  inset: .55rem .55rem auto auto;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff10;
+  color: #fff4f5;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+#more-menu .more-heading { padding-inline-end: 2.75rem; }
+.more-grid button[aria-current="page"] {
+  border-color: #ff84b4;
+  background: #ff84b424;
+}
+.collect-controls.filters button {
+  min-height: 44px;
+  border: 1px solid #ffc6ec66;
+  border-radius: .65rem;
+}
+.journal-empty { grid-column: 1 / -1; }
+
+#introduction-view .filters {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#introduction-view .filters > button {
+  background: #251c3a;
+  color: #fff;
+}
+#introduction-view .filters > button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: #5b3554;
 }
