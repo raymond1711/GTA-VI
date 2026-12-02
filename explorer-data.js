@@ -100372,3 +100372,3435 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "checkedOn": "2026-12-02"
   }
 });
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "guide-mission-gear-up": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-lab-fees": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-just-a-scratch": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-unwanted-attention": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-pipework": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-hey-arnold": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-island-dreams": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-feng-shui": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-shop-coastal": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · Coastal Auto Care",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-whats-in-bag": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-take-care-jason": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-overnight-charges": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-just-moved-in": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-breakfast-run": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-coffee-break": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-shop-alpha": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · tegenover Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-side-kyle": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304"
+  },
+  "guide-mission-moses": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · garage van Moses",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-mission-slam-dunk": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · trailer van Dunk",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-mission-daily-driver": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · garage van Moses",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ]
+  },
+  "guide-side-kingpin": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Kingpin Bowling",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=gang-operation#gang-operation-004"
+  },
+  "guide-loot-kingpin-safe": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Kingpin Bowling",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=gang-operation#gang-operation-004"
+  },
+  "guide-mission-welcome-to-vice-city": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City · appartement in Bayside",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Bayside"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/"
+  },
+  "guide-mission-encrypted-hard-drive": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City · appartement in Bayside",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Bayside"
+    ],
+    "detail": "Keer terug naar het appartement in Bayside voor de scène met Cal. Daarna kun je andere missies doen tot Brian belt."
+  },
+  "guide-mission-rauls-next-job": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Overal",
+    "detail": "Doe na Credit Check andere missies of slaap om de tijd vooruit te zetten. De taak eindigt zodra Raul contact opneemt via je telefoon."
+  },
+  "guide-mission-ch5-unfinished-business": {
+    "area": null,
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Overal",
+    "detail": "Na Honest Abe krijg je tijd om openstaande zaken af te ronden. Betaal Abe via BuckMe als je verder wilt met het verhaal. De aparte missie Protective Custody brengt je naar zijn kantoor."
+  },
+  "guide-service-tyrone": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "La Perle",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ]
+  },
+  "guide-service-yasmani": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Crosstown",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Crosstown"
+    ]
+  },
+  "guide-service-randy": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ]
+  },
+  "guide-side-the-last-mile-passing-the-torch": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Waning Sands · Sundown Private Airfield",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Waning Sands"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=airports#public-transport-018"
+  },
+  "guide-side-the-last-mile-backseat-pilot": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · Wild Hog Airfield",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "detail": "Open na Petes bericht de missiemarkering voor het startvliegtuig. De gids noemt Wild Hog Airfield en verwijst ook naar het vliegveld van Gellhorn. Gebruik de markering in het spel."
+  },
+  "guide-side-deliver-packages": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Leonard County · startpunt uit Petes bericht",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+    "detail": "Wacht als Jason enkele speldagen na de twee voorafgaande bezorgmissies op Petes bericht. Volg de markering in Leonard County, land bij de leverancier en bezorg alle zeven pakketten vóór 08.00 uur."
+  },
+  "guide-side-search-for-the-skunk-ape": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Moerassen van Mariana County",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen"
+    ],
+    "detail": "Lees een flyer van Kirk, bijvoorbeeld bij Skeeter’s Bar in Hamlet, en bel hem. Volg daarna ’s nachts de missiemarkering naar zijn truck in de moerassen van Mariana County."
+  },
+  "guide-side-thrillbillies": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · Thrillbilly Mud Club aan Route 32",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=540"
+  },
+  "guide-side-read-the-label-retrieve-the-cellerica-van": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Noordelijk Vice City · bestelwagen; afleveren in Belville",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken"
+    ],
+    "detail": "Wacht als Lucia op Cecilia’s bericht, haal de bestelwagen op bij de missiemarkering in noordelijk Vice City en lever hem af bij het magazijn in Belville."
+  },
+  "guide-operation-sunrise-rv-park": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Pelican Valley · Sunrise RV Park",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Pelican Valley"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/sunrise-rv-park"
+  },
+  "guide-operation-weed-grow": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Lummox County · M7 Weed Grow",
+    "mapLayers": [
+      "Mount Kalaga"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-m7-1-1.jpg"
+  },
+  "guide-operation-palmer-fishing-warehouse": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay · Palmer Fishing Warehouse",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=gang-operation#gang-operation-011"
+  },
+  "guide-operation-mill-station-radar-base": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Zuidwestkust · landinwaarts bij Watson Bay",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-9-1.jpg"
+  },
+  "guide-operation-parlor-apartments": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City vasteland · appartementen aan NW 4th Ave",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-san4san-4-1.jpg"
+  },
+  "guide-operation-cigar-import-front": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City vasteland · slijterij met verborgen sigarenhandel",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-5-1.jpg"
+  },
+  "guide-operation-vespucci-mansion": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Rialto Islands · landhuis aan Neptune Cir",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Rialto Islands"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-12-1.jpg"
+  },
+  "guide-operation-gas-station-meth-front": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · achterruimte van de tankstationswinkel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-6-1.jpg"
+  },
+  "guide-operation-walker-farm": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · Walker Farm",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-13-1.jpg"
+  },
+  "guide-operation-carter-mining-boathouse": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Bonanza · verlaten boothuis van Carter Mining",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Noordelijk Lummox",
+      "Bonanza en Moreau",
+      "Bonanza"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-8-1.jpg"
+  },
+  "bret-target-deck-05": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass"
+    ],
+    "sourceLocation": "North Kelly County en de moerassen van Grassrivers",
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County",
+        "North Kelly County"
+      ],
+      [
+        "Grassrivers",
+        "Binnenlandse moerassen"
+      ]
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-32.jpg"
+  },
+  "bret-target-deck-06": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "East Pelican Valley",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Pelican Valley"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-38.jpg"
+  },
+  "bret-target-deck-07": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · zoekcirkels ten westen van Ambrosia",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-42.jpg"
+  },
+  "bret-target-deck-08": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Grayson en Gellhorn",
+    "mapLayers": [
+      "Mount Kalaga"
+    ],
+    "extraMapRoutes": [
+      [
+        "Mount Kalaga",
+        "Westelijk Lummox",
+        "Grayson en kust",
+        "Grayson"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Gellhorn"
+      ]
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-46.jpg"
+  },
+  "bret-target-deck-09": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Bobcat Key",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-51.jpg"
+  },
+  "bret-target-deck-10": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly River in Kelly County",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-55.jpg"
+  },
+  "bret-target-deck-11": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Moerassen ten westen van Hamlet",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-59.jpg"
+  },
+  "bret-target-deck-12": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [
+      "grass"
+    ],
+    "sourceLocation": "Emerald River en de moerassen ten oosten van Watson Bay",
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Kelly County",
+        "South Kelly County",
+        "Emerald River"
+      ],
+      [
+        "Grassrivers",
+        "Binnenlandse moerassen"
+      ]
+    ],
+    "areaEvidence": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-63.jpg"
+  },
+  "guide-flamingos-02": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Zuidkust van Abismo Key",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Abismo Key"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000497",
+    "approximateLocation": true
+  },
+  "guide-swingers-12": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vespucci Beach · garage aan Neptune Cir",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Rialto Islands"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000457",
+    "approximateLocation": true
+  },
+  "guide-card-narcos-18": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ten oosten van Hamlet · Apollo Aggregates",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000106",
+    "approximateLocation": true
+  },
+  "guide-card-vcfutbol-07": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Camping ten westen van Lake Tallaloko",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox",
+      "Meren en stuwdam",
+      "Lake Tallaloko"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000396",
+    "approximateLocation": true
+  },
+  "guide-card-ed-comics-05": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Grassrivers Visitor Center",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Grassrivers-kern",
+      "Grassrivers Visitor Center"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000432",
+    "approximateLocation": true
+  },
+  "guide-card-ed-comics-13": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Buckskin Swamp · King Gator Adventure Golf",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000294",
+    "approximateLocation": true
+  },
+  "guide-card-nine1nine-32": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "South Kelly County · bij het golfbord aan US-183",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000189",
+    "approximateLocation": true
+  },
+  "guide-card-jack-of-hearts-12": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ocean Beach · Fairbanks Pharmacy",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000111",
+    "approximateLocation": true
+  },
+  "excel-fd3e6620c14789f1511f": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Cottonmouth Lake · Vibrant Pond",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Pelican Valley",
+      "Cottonmouth Lake"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000643",
+    "approximateLocation": true
+  },
+  "excel-79c7b4d9f567a31d74f3": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Manifest Canyon · Father Scrumpy’s Red Apple Orchard",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Manifest Canyon"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000604",
+    "approximateLocation": true
+  },
+  "excel-1a4f44d821664a2d606d": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-23fecdf4be4c7e038257": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-27823ff578a6ad913147": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-9acc396e4e55b5474027": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-f4534a593400bae8b1be": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-67040d5c82259823d0ac": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "North Mariana County · Goliath Global Quarry",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gta-6-map.com/place/goliath-global-quarry"
+  },
+  "excel-bb1caf00efab25e53f89": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 1",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-002",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "excel-09ba406076002d49884a": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 2",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-003",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "excel-9044fddd0f7efead42ea": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 3",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-004",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "excel-2b5145bc39e5f3995b89": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 4",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-005",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "excel-789794c1d0cf75b5e8c3": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 5",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-006",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "excel-ef9aa24ad73e7205ce9d": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · flessenpost 6",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-001",
+    "detail": "Zoek langs de waterlijn op de eilanden ten noorden van Key Lento. Gebruik de bronkaart voor dit afzonderlijke flesnummer."
+  },
+  "guide-loot-smash-grab-01": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · The Siren’s Chest",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-001"
+  },
+  "guide-loot-smash-grab-02": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay · Timeless Peculiars",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-002"
+  },
+  "guide-loot-smash-grab-05": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet · Joyeria Empenos",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-005"
+  },
+  "guide-loot-smash-grab-06": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet · Ernesto’s Pawn",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-006"
+  },
+  "guide-loot-smash-grab-07": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gloriana Key · Donovan Banks & Co.",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-007"
+  },
+  "guide-loot-smash-grab-08": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gloriana Key · Plush",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-008"
+  },
+  "guide-loot-smash-grab-09": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton · Pawn City",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-009"
+  },
+  "guide-loot-smash-grab-20": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Crosstown · Vice City Pawn",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Crosstown"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-020"
+  },
+  "guide-loot-smash-grab-21": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "La Perle · Pawn Stash",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-021"
+  },
+  "guide-loot-smash-grab-25": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Akoya Jewelers",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-025"
+  },
+  "guide-loot-smash-grab-26": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Marshal’s",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-026"
+  },
+  "guide-loot-smash-grab-27": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Casa De Empeno",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-027"
+  },
+  "guide-loot-smash-grab-28": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Rococo Rich",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-028"
+  },
+  "guide-loot-smash-grab-29": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach · Legendary Custom Jewelry",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab#smash-n-grab-029"
+  },
+  "guide-loot-stick-up-candidate-discount-liquors": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet · Discount Liquors",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=liquor-store#liquor-store-003"
+  },
+  "excel-00bfc13a7dc363b10c57": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Ocean Beach · Tech Point",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=electronics#electronics-009",
+    "detail": "Te koop bij elektronicawinkels na Gear Up. Tech Point aan Ocean Beach verkoopt koptelefoons. Controleer het assortiment van andere filialen op de spelkaart."
+  },
+  "guide-standard-weapon-7": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-11": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-12": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded of Hunting. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-13": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-14": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-15": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-17": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-18": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-19": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-20": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-21": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-22": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-23": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-24": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-25": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-26": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-27": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-28": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-29": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-31": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-33": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-35": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-36": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-37": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-39": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded of Hunting. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-40": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard of Hunting. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-41": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Ammu-Nation · Standard",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Belville"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Standard. Voorbeelden: Hamlet Traders (Hamlet); Pawn & Gun (Port Gellhorn); Tactical Outlet Guns (Belville). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-42": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-43": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-45": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "grass"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded of Hunting",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded of Hunting. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach); Guns Aplenty! (Watson Bay). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-47": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-49": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-50": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Ammu-Nation · Expanded",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Port Gellhorn",
+        "Capri en Belpoint",
+        "Capri en Belpoint",
+        "Capri"
+      ],
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "detail": "Zoek bij een Ammu-Nation-verdeler met assortiment Expanded. Voorbeelden: Big Shots (Hamlet); Woodhatch (Capri); Prestige Firearms (Vice Beach). Controleer de beschikbaarheid bij het winkelpictogram."
+  },
+  "guide-standard-weapon-61": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · bij kapotte arcadekasten",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-136",
+    "detail": "Controleer de plek bij de kapotte arcadekasten op de bronkaart voor een losse biljartkeu."
+  },
+  "excel-ee71f4c768e9643966ab": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-219",
+    "detail": "Voorlopige voertuigmelding. Kijk voor Mandy’s huis in Key Lento.",
+    "approximateLocation": true
+  },
+  "excel-a82c63b9b02fe80dc079": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Capri",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Capri"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-097",
+    "detail": "Voorlopige voertuigmelding. Kijk garage links van het huis op de bronkaart in Capri.",
+    "approximateLocation": true
+  },
+  "excel-417363dee6b79fef3053": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Capri",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Capri"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-040",
+    "detail": "Voorlopige voertuigmelding. Kijk achter het ronde roze huis in Capri.",
+    "approximateLocation": true
+  },
+  "excel-d14fb7867066fb247546": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-186",
+    "detail": "Voorlopige voertuigmelding. Kijk zoek de gemarkeerde graafmachine in Port Gellhorn.",
+    "approximateLocation": true
+  },
+  "excel-4bb5404b42675c61445e": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Capri",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Capri"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#standout-vehicle-057",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de voertuigmelding in Capri in Capri.",
+    "approximateLocation": true
+  },
+  "excel-336308dd52f3369def75": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#standout-vehicle-097",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de melding van de hoge open moerasbuggy in Watson Bay.",
+    "approximateLocation": true
+  },
+  "excel-5922b2cea8c71782de3a": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-145",
+    "detail": "Voorlopige voertuigmelding. Kijk zoek de offroad-uitvoering uit de melding in Port Gellhorn.",
+    "approximateLocation": true
+  },
+  "excel-11f68dfc93a6fadf3f6c": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Gloriana Key",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-101",
+    "detail": "Voorlopige voertuigmelding. Kijk in de garage op de bronkaart in Gloriana Key.",
+    "approximateLocation": true
+  },
+  "excel-1b8750412a4b1726e1d9": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Waning Sands",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Waning Sands"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-120",
+    "detail": "Voorlopige voertuigmelding. Kijk zoek bij de voertuigmelding in Waning Sands in Waning Sands.",
+    "approximateLocation": true
+  },
+  "excel-0db1efc904364ee2165a": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Waning Sands",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Waning Sands"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-093",
+    "detail": "Voorlopige voertuigmelding. Kijk in de garage, toegankelijk langs de zijingang in Waning Sands.",
+    "approximateLocation": true
+  },
+  "excel-e3af68b8e67de64f0fb8": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-106",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de gemarkeerde Kamacho met tracker in Port Gellhorn.",
+    "approximateLocation": true
+  },
+  "excel-91fc778589c72054dc4a": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-116",
+    "detail": "Voorlopige voertuigmelding. Kijk vóór Leroy’s, bij de gele Mesa met doodshoofd in Key Lento.",
+    "approximateLocation": true
+  },
+  "excel-d59f4dd575a1d7433f82": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-009",
+    "detail": "Voorlopige voertuigmelding. Kijk achter het hek van de kano- en kajakverhuur in Key Lento.",
+    "approximateLocation": true
+  },
+  "excel-5637bc5951390971655b": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-071",
+    "detail": "Voorlopige voertuigmelding. Kijk op een aanhanger op de oprit in Key Lento.",
+    "approximateLocation": true
+  },
+  "excel-f2e56eb9bc748a2aba14": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Moreau River",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Noordelijk Lummox",
+      "Bonanza en Moreau",
+      "Moreau River"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-045",
+    "detail": "Voorlopige voertuigmelding. Kijk bij het dok van de afgelegen huizen langs de rivier in Moreau River.",
+    "approximateLocation": true
+  },
+  "excel-dc595a7b99b7b9bf70a5": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-205",
+    "detail": "Voorlopige voertuigmelding. Kijk één gebouw ten noorden van de Manatee’s Rest in Key Lento.",
+    "approximateLocation": true
+  },
+  "excel-ed7b6d3b001b95030136": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-170",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de gemarkeerde telescooplader in Port Gellhorn.",
+    "approximateLocation": true
+  },
+  "guide-game-vehicle-65albanybuccaneer": {
+    "area": "ambrosia",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Belville",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Steden",
+      "Belville"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-188",
+    "detail": "Voorlopige voertuigmelding. Kijk op de derde of vierde verdieping van de parkeergarage in Belville.",
+    "approximateLocation": true
+  },
+  "guide-game-vehicle-ubermachtfcr1000": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice City",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-035",
+    "detail": "Voorlopige voertuigmelding. Kijk bij het gebouw met de oranje muurschildering in Vice City.",
+    "approximateLocation": true
+  },
+  "excel-d6d91bf499ea7885f04f": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-216",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de garage met het Uncle Jack’s Liquor-busje in Port Gellhorn.",
+    "approximateLocation": true
+  },
+  "excel-dae16846b1e74f9a6e75": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-130",
+    "detail": "Voorlopige voertuigmelding. Kijk bij de winkel naast Hamlet Dental Care in Hamlet.",
+    "approximateLocation": true
+  },
+  "excel-7a2bf726febc1d1f062d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vespucci Island",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Rialto Islands",
+      "Vespucci Island"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#standout-vehicle-086",
+    "detail": "Voorlopige voertuigmelding. Kijk in de garage van het huis dat op de bronkaart staat in Vespucci Island.",
+    "approximateLocation": true
+  },
+  "excel-589fdb90f97d08cd6d28": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Southwind",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Southwind"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-217",
+    "detail": "Voorlopige voertuigmelding. Kijk op het helikopterplatform in Southwind.",
+    "approximateLocation": true
+  },
+  "excel-21f16d8b1ed67bba1747": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "La Perle",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-041",
+    "approximateLocation": true
+  },
+  "excel-4b0aba3fb8a4958e2e02": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "La Perle",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-045",
+    "approximateLocation": true
+  },
+  "excel-bf2f9d606adb66cda2c2": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Balsero",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-048",
+    "approximateLocation": true
+  },
+  "excel-5bc38a9442c155857700": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Starfish Island",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Overige eilanden in de baai",
+      "Starfish Island"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-049",
+    "approximateLocation": true
+  },
+  "excel-bd6f84daa44f80ebc81b": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Waxman Island",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Overige eilanden in de baai",
+      "Waxman Island"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-051",
+    "approximateLocation": true
+  },
+  "excel-cd568300a7f4cf040bf2": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Little Cuba",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Little Cuba"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-054",
+    "approximateLocation": true
+  },
+  "excel-cf1b4bc6a360d8eb403a": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-062",
+    "approximateLocation": true
+  },
+  "excel-ef3ee002f65b2bd5f83b": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-074",
+    "approximateLocation": true
+  },
+  "excel-edb03875eff953a5f4c9": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-075",
+    "approximateLocation": true
+  },
+  "excel-4a6c42662f71e949c47d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Hamlet",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-076",
+    "approximateLocation": true
+  },
+  "excel-8f0b56f5a9e386ad80db": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Boone Speedway",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Boone Speedway"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-077",
+    "approximateLocation": true
+  },
+  "excel-fdc33faff8552b2c95dd": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Rialto Islands",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Rialto Islands"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-044",
+    "approximateLocation": true
+  },
+  "excel-40f8f1e868ef7d109516": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Capri",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Capri en Belpoint",
+      "Capri en Belpoint",
+      "Capri"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-053",
+    "approximateLocation": true
+  },
+  "excel-c0ebb9ed27b190c65316": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Bobcat Key",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-066",
+    "approximateLocation": true
+  },
+  "excel-bf4e0637a571aabea239": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-070",
+    "approximateLocation": true
+  },
+  "excel-318eb0b36bf657ba13ff": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-071",
+    "approximateLocation": true
+  },
+  "excel-93cf99aaa9d4601aa59b": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-083",
+    "approximateLocation": true
+  },
+  "excel-8acbaa334d7e8071850b": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-084",
+    "approximateLocation": true
+  },
+  "excel-51ed5dea1b0c9a4631ae": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-085",
+    "approximateLocation": true
+  },
+  "excel-5963a7874ecd5efcac31": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Vice Beach",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-042",
+    "approximateLocation": true
+  },
+  "excel-c1e71f979697053b7b46": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · woonwagenpark aan Tanglewood Ln",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-001"
+  },
+  "excel-a0ec89092d655baac332": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Zuidpunt van Port Gellhorn · achter het hutje",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-003"
+  },
+  "excel-240f8366784f59866ba9": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Shoeless Keys · verlaten tankstation aan Old Fort Rd",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-006"
+  },
+  "excel-75ebee0420275100138e": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Oostelijk Gellhorn · grijze boerderij ten noorden van de gevangenis",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-007"
+  },
+  "excel-305a80b7617511d55e23": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Kelly County · vijver oostelijk van de Thrillbilly Mud Club",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-010"
+  },
+  "excel-cce81352753e5e5764dd": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Salton · Willie’s Service Center aan SW 7th Ave",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-011"
+  },
+  "excel-66510c136e2b775535ec": {
+    "area": "port",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Wild Hog Point · container aan de kust",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Kustplaatsen",
+      "Wild Hog Point"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-013"
+  },
+  "excel-cd50e4d9b00ab1c3549c": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Watson Bay · achter Donnie’s Auto Repair aan Seabell Ave",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=wyman-car#wyman-car-014"
+  },
+  "guide-activity-pool": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · The Rusty Anchor",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek een tegenstander links in het bargedeelte van The Rusty Anchor op Key Lento."
+  },
+  "excel-151d773bf5354bf7b328": {
+    "area": "kalaga",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Bij de waterval ten noordwesten van Tallaloko",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox",
+      "Meren en stuwdam"
+    ],
+    "areaEvidence": "https://allthings.how/gta-6/map/collectibles/"
+  },
+  "guide-loot-payday-loan-02": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Zuidwestelijke rand · Payline Loans 247",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=payday-loan#payday-loan-002",
+    "approximateLocation": true
+  },
+  "guide-underwater-24": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Duikgebied bij Key Lento",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=underwater#underwater-013"
+  },
+  "guide-underwater-32": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Onder water ter hoogte van Gloriana Key",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=underwater#underwater-012"
+  },
+  "guide-sight-badger": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · Badger R&D Tower aan Sunset Dr",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=waink-landmark#waink-landmark-028"
+  },
+  "guide-sight-christmas": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · kersthuis bij Sunset Dr en Laguna Dr",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-mission-heist-planning": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Stockyard · planningsruimte",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Stockyard"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+    "detail": "Voltooi de voorbereidingen op hun eigen locaties. Heist Planning wordt afgevinkt zodra je The Cartel Heist start bij de planningsruimte in Stockyard."
+  },
+  "excel-aa80a5490254c86e7900": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Key Lento · Kenton",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+    "detail": "Speel Island Dreams met Kenton om de metaaldetector te gebruiken. De missie begint op Key Lento."
+  },
+  "excel-61e0032ed8c305e39f8d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Stadswijken van Vice City",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-baby-bonnet-cat",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-6e28c762c4f5b99121e6": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-bullworth-longhair",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-ffe79ab5878a4f46f6f6": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-chocolate-longhair",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-3c472b9d50b9fb32b09f": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-cream-longhair",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-ad3c5f50afd136467a85": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-mackerel-tabby",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-862289fa544ae99db4d0": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-russian-blue",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-8b7b74986dd162382083": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-maltese-dog",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-96e78f6f037c4142e9b6": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-bob-cut-maltese",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-f7713d9e5d3c48672441": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Stadswijken van Vice City",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-cartoon-labrador",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-0e2f9cbc765d7249d1e7": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Port Gellhorn · Vice City · Ambrosia",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-chihuahua",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-dc2e5d77b7847498e104": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-standard-poodle",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-89639d02882f64867761": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-festive-poodle",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-a128420d6e2ad3727a72": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-police-poodle",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-e18deb39b1781227e45e": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port"
+    ],
+    "sourceLocation": "Stadswijken van Vice City · Woonwijken van Port Gellhorn",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-rainbow-poodle",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-7c933f35629fce9f2795": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [
+      "port",
+      "ambrosia"
+    ],
+    "sourceLocation": "Stadswijken in Vice City en Port Gellhorn; ook bij Hamlet en Belville",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-ride-em-chihuahua",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-ee58c160f5cf50622ce3": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Bayside · Wildland Zoo",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Bayside"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-dodo",
+    "detail": "Controleer de dierentuin Wildland Zoo in Bayside of het Dodos Rising-evenement op de bronkaart.",
+    "approximateLocation": true
+  },
+  "excel-18a1b65543fd2a23514d": {
+    "area": "city",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Bayside · Wildland Zoo",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Bayside"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-polar-bear",
+    "detail": "Controleer Wildland Zoo in Bayside en de vermeldingen bij de speciale protestgebeurtenissen op de bronkaart.",
+    "approximateLocation": true
+  },
+  "excel-animal-f708ee848449bee46631": {
+    "area": "grass",
+    "extraArea": null,
+    "additionalAreas": [
+      "keys"
+    ],
+    "sourceLocation": "Gulf Coast · kustwater aan de westzijde en bij de westelijke eilanden",
+    "mapLayers": [
+      "Grassrivers"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-cobia",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-97cbfb2fc631f72b0421": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Open zee en diep water bij de riffen van de Leonida Keys",
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-atlantic-bluefin-tuna",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  },
+  "excel-animal-70b28a6b4ead9f3ab56b": {
+    "area": "keys",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Open zee en diep water bij de riffen van de Leonida Keys",
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "areaEvidence": "https://gtamap.io/gta-6-animals/#animal-atlantic-bluefin-tuna",
+    "detail": "Voorlopig zoekgebied. Bekijk de bronkaart en zoek in het genoemde leefgebied.",
+    "approximateLocation": true
+  }
+});
