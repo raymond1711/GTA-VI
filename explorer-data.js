@@ -107223,7 +107223,7 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "sourceLocation": "Stockyard · Hamlet",
     "detail": "Kijk naar geparkeerde exemplaren rond Stockyard en Hamlet. GamesDB meldt vooral daar mogelijke parkeerplekken. Scan de gewone Hermes ’50.",
     "areaEvidence": "https://gamesdb.gg/gta-6/vehicles/50-albany-hermes",
-    "screenshot": "https://www.gtabase.com/images/gta-6/vehicles/muscle/hermes-50.jpg",
+    "screenshot": "assets/vehicles/hermes-50.jpg",
     "imageSource": "https://www.gtabase.com/gta-6/vehicles/hermes-50",
     "screenshotCredit": "Rockstar Games via GTABase"
   },
@@ -107232,7 +107232,7 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "sourceLocation": "Vrachtverkeer in Leonida",
     "detail": "Kijk uit naar de Benson in het vrachtverkeer. Scan hem met WAiNK of rijd er één keer in. ViceRepère toont bij de ’95 een beeld waarop het spelmenu ’97 vermeldt. Gebruik het beeld als voorlopige herkenningshulp.",
     "areaEvidence": "https://www.powerpyx.com/gta-6-all-service-trucks/",
-    "screenshot": "https://vicerepere.com/assets/game/vr29-a42be3c3e6315c8b7a.webp",
+    "screenshot": "assets/vehicles/benson-95.webp",
     "imageSource": "https://vicerepere.com/en/catalogue/95-interstate-benson",
     "screenshotCredit": "PowerPyx via ViceRepère · in beeld: ’97 Interstate Benson"
   },
@@ -107248,7 +107248,7 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "detail": "Ga in hoofdstuk 3 tijdens The Cartel Heist via de laadruimte naar buiten. De donkere gepantserde zeswieler met wit SWAT-opschrift staat bovenaan de uitrit. Je ziet hem daar bij vier sterren. In vrij spel is de Brigade bij vier sterren onbevestigd.",
     "condition": "Bevestigde vindplek tijdens The Cartel Heist in hoofdstuk 3.",
     "areaEvidence": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
-    "screenshot": "https://leonidanavigator.com/_next/image?q=75&url=%2Fmedia%2Fcatalog%2Fhauners-brigade.jpg&w=256",
+    "screenshot": "assets/vehicles/hauners-brigade.jpg",
     "imageSource": "https://leonidanavigator.com/en/encyclopedia/vehicles/hauners-brigade",
     "screenshotCredit": "Rockstar Games · Aquish GTA via Leonida Navigator"
   },
@@ -107272,7 +107272,7 @@ for(const [id, update] of Object.entries({
     "sourceLocation": "Buslijnen in Vice City",
     "detail": "Wacht bij een bushalte of kijk langs een hoofdweg waar stadsbussen rijden. Scan een passerende Whiffler Bus met WAiNK.",
     "areaEvidence": "https://gta6guides.cc/vehicles/whiffler-bus/",
-    "screenshot": "https://www.gtabase.com/images/gta-6/vehicles/service/bus.jpg",
+    "screenshot": "assets/vehicles/whiffler-bus.jpg",
     "imageSource": "https://www.gtabase.com/vehicles/gta-6/bus",
     "screenshotCredit": "Rockstar Games via GTABase"
   },
