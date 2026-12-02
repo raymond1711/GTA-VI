@@ -100100,3 +100100,216 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000995"
   }
 });
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "excel-e450525bd195312d7b53": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · Brooks Boatworks",
+    "detail": "Voorlopige voertuigmelding. Zoek bij Brooks Boatworks aan de rechterkant van het terrein, iets voorbij het schuilhuis. Op de kaart staat hier een Caracara 4x4 zonder deuren.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-202",
+    "approximateLocation": true
+  },
+  "excel-19f5800f53f40e04f272": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · kerk",
+    "detail": "Voorlopige voertuigmelding. Controleer de parkeerplek bij de kerk in Port Gellhorn op de huur­bus.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-134",
+    "approximateLocation": true
+  },
+  "excel-e8509c1b913711a34222": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Stad en omgeving",
+      "Ambrosia-stad",
+      "Ambrosia"
+    ],
+    "sourceLocation": "Ambrosia · Andy’s Auto Garage",
+    "detail": "Voorlopige voertuigmelding. Kijk vóór Andy’s Auto Garage. Het exemplaar uit de bron is een restauratieproject.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-236",
+    "approximateLocation": true
+  },
+  "excel-4c106095697414a975ac": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Stad en omgeving",
+      "Ambrosia-stad",
+      "Ambrosia"
+    ],
+    "sourceLocation": "Ambrosia · garage",
+    "detail": "Voorlopige voertuigmelding. Kijk in de garage achter het gebouw op de bronkaart. Daar staat volgens de melding een Sungrazer uit 1961.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-152",
+    "approximateLocation": true
+  },
+  "excel-7e4f326ee1da5a99fedf": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Stad en omgeving",
+      "Ambrosia-stad",
+      "Ambrosia"
+    ],
+    "sourceLocation": "Ambrosia · onder de brug",
+    "detail": "Voorlopige voertuigmelding. Controleer de ruimte onder de brug op de bronkaart. De melding beschrijft een aangepaste quad met nitro.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-230",
+    "approximateLocation": true
+  },
+  "guide-game-vehicle-endurexaerobike": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kust en eilanden",
+      "Draper Island",
+      "Draper Island"
+    ],
+    "sourceLocation": "Draper Island",
+    "detail": "Voorlopige voertuigmelding. Zoek de Endurex Aerobike op Draper Island. De kaartmelding noemt de fiets ook als optie voor de Southwind-fietsrit.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-199",
+    "approximateLocation": true
+  },
+  "guide-standard-weapon-10": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · trailer",
+    "detail": "Controleer het bed in de trailer op de bronkaart. Het wapen is ook te koop bij Big Shots in Vice City.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-087"
+  },
+  "guide-standard-weapon-38": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · oppakplek aan het water",
+    "detail": "Benader de vindplek via het water en kijk naast de gele buitkist. De andere bronmelding, bij een kooi op een balkon, kan vroeg in hoofdstuk 1 nog onbereikbaar zijn.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-115"
+  },
+  "guide-standard-weapon-44": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Stad en omgeving",
+      "Ambrosia-stad",
+      "Ambrosia"
+    ],
+    "sourceLocation": "Ambrosia · torendak",
+    "detail": "Ga naar het dak van de toren op de bronkaart. Het geweer ligt bij de blauwe Immigrantasma-kaart.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-030"
+  },
+  "guide-standard-weapon-48": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · bovenste verdieping",
+    "detail": "Zoek op de bovenste verdieping, in het midden van het gebouw op de bronkaart.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-085"
+  },
+  "guide-standard-weapon-52": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kust en eilanden",
+      "Draper Island",
+      "Draper Island"
+    ],
+    "sourceLocation": "Draper Island · containerterrein",
+    "detail": "Zoek de houten kist bij de blauwe en rode containers.",
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-114"
+  },
+  "guide-standard-weapon-2": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · Chuck’s Tackle & Shot",
+    "detail": "Kijk in het wapenassortiment van Chuck’s Tackle & Shot, een korte rit vanaf Jasons huis.",
+    "areaEvidence": "https://gta.tech4gamers.com/gta-6/properties/chucks-tackle-and-shot/"
+  },
+  "guide-standard-weapon-3": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · Chuck’s Tackle & Shot",
+    "detail": "Kijk in het wapenassortiment van Chuck’s Tackle & Shot, een korte rit vanaf Jasons huis.",
+    "areaEvidence": "https://gta.tech4gamers.com/gta-6/properties/chucks-tackle-and-shot/"
+  },
+  "guide-standard-weapon-4": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · Chuck’s Tackle & Shot",
+    "detail": "Kijk in het wapenassortiment van Chuck’s Tackle & Shot, een korte rit vanaf Jasons huis.",
+    "areaEvidence": "https://gta.tech4gamers.com/gta-6/properties/chucks-tackle-and-shot/"
+  },
+  "guide-standard-weapon-5": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "sourceLocation": "Vice City · Big Shots",
+    "detail": "Te koop bij Big Shots Wholesale Weapons and Ammo. Gebruik de winkelnaam op de spelkaart om de vestiging te vinden.",
+    "areaEvidence": "https://tracker.gg/gta6/locations/big-shots-wholesale-weapons-and-ammo"
+  },
+  "guide-standard-weapon-6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "sourceLocation": "Vice City · Big Shots",
+    "detail": "Te koop bij Big Shots Wholesale Weapons and Ammo. Gebruik de winkelnaam op de spelkaart om de vestiging te vinden.",
+    "areaEvidence": "https://tracker.gg/gta6/locations/big-shots-wholesale-weapons-and-ammo"
+  },
+  "guide-standard-weapon-8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "sourceLocation": "Vice City · Big Shots",
+    "detail": "Te koop bij Big Shots Wholesale Weapons and Ammo. Gebruik de winkelnaam op de spelkaart om de vestiging te vinden.",
+    "areaEvidence": "https://tracker.gg/gta6/locations/big-shots-wholesale-weapons-and-ammo"
+  },
+  "guide-standard-weapon-9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "sourceLocation": "Vice City · Big Shots",
+    "detail": "Te koop bij Big Shots Wholesale Weapons and Ammo. Gebruik de winkelnaam op de spelkaart om de vestiging te vinden.",
+    "areaEvidence": "https://tracker.gg/gta6/locations/big-shots-wholesale-weapons-and-ammo"
+  }
+});
