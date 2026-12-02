@@ -96826,3 +96826,1296 @@ window.EXPLORER_ATLAS_PINS = {
     "source": "https://leonidaguide.com/map#cocaine-flamingo-090"
   }
 };
+
+// Reviewed area and map-layer corrections for existing records.
+window.EXPLORER_LOCATION_UPDATES = {
+  "guide-mission-the-missing-link-meet-andrea": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-side-hometown-heroes": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "guide-bank-2": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-operation-watson-bay-safehouse": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-corkers-01": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "guide-corkers-14": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-corkers-17": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingos-01": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-flamingos-08": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingos-15": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingos-17": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "guide-flamingos-18": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-swingers-06": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-swingers-11": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-penetrators-24": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-panic-15": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-narcos-16": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-narcos-21": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-manatees-07": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "guide-card-wrath-05": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "guide-card-wrath-10": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ]
+  },
+  "guide-card-wrath-18": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "guide-card-wrath-23": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-pounders-06": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-vcfutbol-02": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "guide-card-wrestling-06": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-wrestling-08": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "guide-card-wrestling-10": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-ratface-07": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "guide-card-ratface-14": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-ratface-23": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ]
+  },
+  "guide-card-ratface-24": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-ratface-30": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-card-ratface-35": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-right-wing-01": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "guide-card-right-wing-03": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-right-wing-25": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-right-wing-29": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "guide-card-ed-comics-22": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-card-delights-02": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-card-jack-of-hearts-09": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ]
+  },
+  "guide-card-jack-of-hearts-21": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-card-nine1nine-01": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-flamingo-watson-kingston": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingo-buckskin-drijvend": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-flamingo-watson-palm-voortuin": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-tattoo-teed-off-dino": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "top-fun-watson-bay-1": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "top-fun-watson-bay-2": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "top-fun-watson-bay-3": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Grassrivers-kern",
+      "Marshland Animal Park"
+    ]
+  },
+  "top-fun-buckskin-swamp-1": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "top-fun-buckskin-swamp-2": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "top-fun-buckskin-swamp-3": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "ordinary-race-hit-n-run-the-tunnel": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "ordinary-race-hit-n-run-port-cruise": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "ordinary-race-mud-club-trash-dash": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-sludge-rush": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-dirt-slam": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-muck-scramble": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-hog-hustle": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-big-mud": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-skid-loop": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "ordinary-race-mud-club-figure-8-blitz": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-air": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-drag": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-hill": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-dirt": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-oval": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "race-medal-mud-swamp": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "excel-97ef9e16f4970e88b042": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ]
+  },
+  "excel-8c740f1444589d4f7e21": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County"
+    ]
+  },
+  "excel-723c1f93ca7988babde6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Gloriana Key"
+    ]
+  },
+  "excel-c3d9ed7b026d551dcc60": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "excel-b31f519d691ecf7c5a62": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "excel-ba1c690b87921a200a69": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "excel-42ab3c0145f525055961": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "excel-a0e1fccf4039b5603f2d": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "excel-8ab8749b982075083d65": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "excel-e7a0de942f5d7a021ae2": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "excel-c3b8949874b93afe04d0": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "excel-ee0aa65a5190170b8de3": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ]
+  },
+  "excel-6fa3cf3f48cb8fbc3b49": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "excel-cc82ef4030c1416cbe72": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "excel-1ecc54a465d977588103": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "excel-6793d2eef66ec5f671b6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Haven en Catalan Bay",
+      "Catalan Key"
+    ]
+  },
+  "excel-3bd9fad189ffab19e92b": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "pool-opponent-7": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "minigolf-king-gator": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "minigolf-dino": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-01": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-02": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-03": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-04": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-05": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-06": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-07": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-08": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-09": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-10": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-11": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-12": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-13": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-14": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-15": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-16": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-17": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "dino-golf-hole-18": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "North Kelly County",
+      "Frogswater"
+    ]
+  },
+  "guide-loot-stick-up-16": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-loot-stick-up-19": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-loot-stick-up-20": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-underwater-2": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten"
+    ],
+    "detail": "Zoek op open zee ten zuiden van de Keys. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-3": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten"
+    ],
+    "detail": "Zoek op zee ten zuidwesten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-4": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten"
+    ],
+    "detail": "Zoek de koraalkwekerij op de zeebodem ten zuiden van de Keys. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-7": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek het vissersschip ten zuiden van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-10": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek de onderzeeër op de zeebodem ten zuidoosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-13": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek het passagiersvliegtuig ten oosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-14": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten"
+    ],
+    "detail": "Zoek het wrak op zee aan de oostkant van de Keys. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-15": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek de vissersboot op de zeebodem ten oosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-16": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten"
+    ],
+    "detail": "Zoek het vrachtschip op zee aan de oostkant van de Keys. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-17": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek de helikopter vlak ten oosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-18": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Corsair Key"
+    ],
+    "detail": "Zoek ten zuiden van Corsair Key en ten oosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-19": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek het jacht ten noordoosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-20": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Corsair Key"
+    ],
+    "detail": "Zoek het zeilbootwrak ten zuiden van Corsair Key. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-21": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Peregrine Bay"
+    ],
+    "detail": "Zoek ten zuiden van Peregrine Bay en ten noordoosten van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-23": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "detail": "Zoek het hotel vlak ten westen van Key Lento. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-28": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "Big Pine"
+    ],
+    "detail": "Vaar de zee op ten zuidwesten van Big Pine en duik naar de botten. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-underwater-31": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Kustplaatsen",
+      "Wild Hog Point"
+    ],
+    "detail": "Zoek de cirkel op de zeebodem ten zuiden van Wild Hog Point. Gebruik de bestaande bronkaart voor het duikpunt."
+  },
+  "guide-side-audit-twin-flames": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-flamingo-gtabase-030": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-standard-weapon-1": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-16": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-standard-weapon-30": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-standard-weapon-32": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-34": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  },
+  "guide-standard-weapon-54": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-56": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-57": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-60": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ]
+  },
+  "guide-standard-weapon-65": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ]
+  },
+  "guide-standard-weapon-66": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ]
+  },
+  "guide-game-vehicle-85schysterwoodland": {
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Kelly County",
+      "South Kelly County",
+      "Buckskin Swamp"
+    ]
+  },
+  "guide-game-vehicle-bomboras23css": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ]
+  }
+};
