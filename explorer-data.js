@@ -98119,3 +98119,1984 @@ window.EXPLORER_LOCATION_UPDATES = {
     ]
   }
 };
+
+Object.assign(window.EXPLORER_LOCATION_UPDATES, {
+  "excel-11bb502a1d872d7e644d": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001194"
+  },
+  "excel-9c829291e591ee6629fe": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000669"
+  },
+  "excel-9a364cff1e368db85996": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000696"
+  },
+  "excel-ab4096ac866fc8ec1be5": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001203"
+  },
+  "excel-c8e19482e881ae68f203": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000714"
+  },
+  "excel-2e151d606330da29565e": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000727"
+  },
+  "excel-8eef5d792146c20ce880": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001201"
+  },
+  "excel-2cfed806e2009ea9d752": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001362"
+  },
+  "excel-c175ec47de533dc80437": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001202"
+  },
+  "excel-f26e49f8b2e0ad9a5252": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000717"
+  },
+  "excel-6c6da62cd91096b47022": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000716"
+  },
+  "excel-36f0325a83eb979aed5a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000718"
+  },
+  "excel-bc9c9792ac2e8cbdcfa8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000721"
+  },
+  "excel-b104c8670550a0d8fe8f": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001363"
+  },
+  "excel-db27b3c2496298425c53": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000707"
+  },
+  "excel-6870c241ed4577b62515": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000708"
+  },
+  "excel-712e214d58b14ae41771": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000705"
+  },
+  "excel-08845326b218f8011b88": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000699"
+  },
+  "excel-426588dc34f0a73877ba": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000698"
+  },
+  "excel-cac87175aa729e10d81c": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001198"
+  },
+  "excel-1afe24b098dd6d2f2560": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000687"
+  },
+  "excel-08e3d211e2f688edd183": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000685"
+  },
+  "excel-e79db250fb4bd4512552": {
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Mount Kalaga National Park"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001140"
+  },
+  "excel-5f1c1fa0dca76da6bc01": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Leaf Links"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001124"
+  },
+  "excel-d00a3ac14352e0f88358": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Leaf Links"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001125"
+  },
+  "excel-af045a8c312f6e4cc7fe": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Leaf Links"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001126"
+  },
+  "excel-f509f4355b85116515a9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Leaf Links"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001127"
+  },
+  "excel-d9fa4fb700f1b502759a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Leaf Links"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001128"
+  },
+  "excel-8179aad8ee5bee6df549": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Washington Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001041"
+  },
+  "excel-a97611a6a21ca8571d2d": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Decor District"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001050"
+  },
+  "excel-60d3c645e1546d08e367": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Washington Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001042"
+  },
+  "excel-26f853b968551171336b": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Decor District"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001051"
+  },
+  "excel-b961493325cf1eb8aaae": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Decor District"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001052"
+  },
+  "excel-a04ac30eee94d616976f": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Washington Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001046"
+  },
+  "excel-70cfba7491ff92f054e0": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Washington Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001043"
+  },
+  "excel-9540816fcfee5cd0e91d": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Washington Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001045"
+  },
+  "excel-033d96f04cc6dc167e88": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Oldby Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001044"
+  },
+  "excel-65f466185c3981c7eebf": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Noordelijke eilanden",
+      "Oldby Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001047"
+  },
+  "excel-b9a74848e8355092fdc3": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001056"
+  },
+  "excel-318b9884cdaa00f4b918": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "La Perle"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001057"
+  },
+  "excel-a758e691276e2e448d44": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001063"
+  },
+  "excel-3ca119b0524e402b3b17": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Rialto Islands",
+      "Catalan Island"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001039"
+  },
+  "excel-a9bf2b3d966df16582c9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001060"
+  },
+  "excel-45d6068ff27fcebd6f2e": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001061"
+  },
+  "excel-6a6c5d30184125d8e924": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001062"
+  },
+  "excel-a406bc182fa587af1d82": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001073"
+  },
+  "excel-f2983a42ae4863881692": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001071"
+  },
+  "excel-703e696c13b617444951": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001072"
+  },
+  "excel-31084579341cc6829fbb": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001078"
+  },
+  "excel-48bd6ecd578b2acb4ca8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Crosstown"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001038"
+  },
+  "excel-aab6d40953db9a57718e": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001079"
+  },
+  "excel-abfa797c0c6f4fdf6010": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001077"
+  },
+  "excel-d7b3d082bc9baba92af7": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001025"
+  },
+  "excel-1c31b69bf62620208d69": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001024"
+  },
+  "excel-c8a1179e9c2ac07ca7cf": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001026"
+  },
+  "excel-3315f6fc559be367900d": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Little Cuba"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001028"
+  },
+  "excel-66839c35cc4c10d822d6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Little Cuba"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001029"
+  },
+  "excel-bb247b01968939c93902": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000981"
+  },
+  "excel-52542dead01631a012ed": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Eilanden en zeestraten",
+      "Shoeless Keys"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000977"
+  },
+  "excel-bad677b7a667bf05d3bf": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Permit Keys"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000974"
+  },
+  "excel-1b71269a7dc9f3b85be0": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Maroon Key"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000975"
+  },
+  "excel-4901f2e72f554a6b178a": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Southwind en de baaien",
+      "Southwind"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000973"
+  },
+  "excel-0c09010bcab7fa038aeb": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000801"
+  },
+  "excel-3c1dc0b5ef5d2fd966ad": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000800"
+  },
+  "excel-bc9196251105f771c344": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000799"
+  },
+  "excel-503fed1cf107bcb7af55": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000798"
+  },
+  "excel-c54621cc52397e23e8bc": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000797"
+  },
+  "excel-c94cf220f6f55b9d568e": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000796"
+  },
+  "excel-a31711dcd13e005e3481": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000791"
+  },
+  "excel-880bf887a92fcc526113": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000795"
+  },
+  "excel-d956b6ee501a5a49fe65": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000790"
+  },
+  "excel-cf4f27f3184385b51efa": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000789"
+  },
+  "excel-1c807fa53394903a2b16": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000788"
+  },
+  "excel-b858a03d518119995b7c": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000794"
+  },
+  "excel-3a911317f1442c470772": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000786"
+  },
+  "excel-ab3dd7935f411883e4cf": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000802"
+  },
+  "excel-bf14c47b8e98f969e910": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000793"
+  },
+  "excel-03d90729ab1d7b448ece": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000785"
+  },
+  "excel-b4bc5aff6da90faaa806": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000781"
+  },
+  "excel-9717d0cf06f355112607": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000777"
+  },
+  "excel-ecbd44ade247539d9d3b": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000783"
+  },
+  "excel-b4c8dfe3245afc7087f9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000780"
+  },
+  "excel-dbe7c4b89b1ab93c4ed7": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000778"
+  },
+  "excel-bc876cd2214c4517fc21": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000779"
+  },
+  "excel-3ffeb380acb26b9d8beb": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000784"
+  },
+  "excel-df4d9a32d7a97b6996e2": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000782"
+  },
+  "excel-23094630799e60cf314a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000772"
+  },
+  "excel-3ef73288bd3115a45695": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000770"
+  },
+  "excel-c71f48c777109c0fca60": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000771"
+  },
+  "excel-59b8fc831cca0aa84fc2": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000769"
+  },
+  "excel-123abb4368ef013f4929": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000766"
+  },
+  "excel-ef615e241440cb2d0553": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000765"
+  },
+  "excel-6764f1d741a09061572b": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000768"
+  },
+  "excel-172977b0e2a89ae1b8b1": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000546"
+  },
+  "excel-c31e7b10a718c21ed241": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000545"
+  },
+  "excel-f2813894d433f7c48cf0": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000543"
+  },
+  "excel-2b076fac5b511e50aa01": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000542"
+  },
+  "excel-3f0f40be17e790e3b099": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000541"
+  },
+  "excel-e3803e6763f1af06b5f0": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000540"
+  },
+  "excel-0b412da68340072398cc": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000539"
+  },
+  "excel-75aceccb75abfea24dfa": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000538"
+  },
+  "excel-dc755d3009d9151b0ace": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000537"
+  },
+  "excel-d2add7d107a358f83088": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000536"
+  },
+  "excel-13f7bff4a97260759bb5": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000535"
+  },
+  "excel-7875c2f0decd33394b7f": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000534"
+  },
+  "excel-2f32ed33ca797ea660c7": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000533"
+  },
+  "excel-6d02b4607bd52e9ef27a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000529"
+  },
+  "excel-507773cba117a96665ed": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000528"
+  },
+  "excel-9d86fca35632557fc491": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000526"
+  },
+  "excel-c6781e96a362388d1b14": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000527"
+  },
+  "excel-c53317e95a64e3666598": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001657"
+  },
+  "excel-5018f3288f1172ddf555": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001658"
+  },
+  "excel-fe38bc0ce4c94ce25ff5": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001659"
+  },
+  "excel-c1e774a6c1905f0a87fe": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001638"
+  },
+  "excel-4c26a745a67ddec04437": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001660"
+  },
+  "excel-be25b3ea90037972ecd6": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001661"
+  },
+  "excel-ca1196e1b632f4986a3d": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001666"
+  },
+  "excel-07386cb517ab84bb02c8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001667"
+  },
+  "excel-26bf14ecc8150e8971d4": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001668"
+  },
+  "excel-b341077b5b8de5fafb08": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001669"
+  },
+  "excel-ce7bdb98a8e77ef84d50": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001670"
+  },
+  "excel-d3c2fa088fc409d803ed": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001671"
+  },
+  "excel-26c123c6efe1fa3912e3": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001688"
+  },
+  "excel-6e12d571c0ee788bcdc5": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001689"
+  },
+  "excel-7e9ad3bdb76bc1a9c8c8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001705"
+  },
+  "excel-d4f2453396a7eee4d6d9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001706"
+  },
+  "excel-b0a3cf3628aa3e61299b": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001707"
+  },
+  "excel-7de3a59d2ea57f9538d6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001672"
+  },
+  "excel-7b29dfe339bb753f04a8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001672"
+  },
+  "excel-bfda7e21ec1924cb6017": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001672"
+  },
+  "excel-800e6117e3d32ede53e1": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001672"
+  },
+  "excel-9b5058f7e43f9287f34e": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001673"
+  },
+  "excel-c378081c4e0430ccff94": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001674"
+  },
+  "excel-600083d311ff7184a860": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001675"
+  },
+  "excel-60076b3c47ff0499639c": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001676"
+  },
+  "excel-580eb845d81e14f67671": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001677"
+  },
+  "excel-aafcfbe912995d57ce36": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001677"
+  },
+  "excel-4b386e84ff3317150b6a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001677"
+  },
+  "excel-bc499921a660a7ace4f9": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001677"
+  },
+  "excel-aca91dfe47de559038c3": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001678"
+  },
+  "excel-f7b1edbb93f200a4280b": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001679"
+  },
+  "excel-8f76f036c8f165f57160": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001690"
+  },
+  "excel-464962e82204a1667617": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001691"
+  },
+  "excel-5a095326271198d2fb94": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001692"
+  },
+  "excel-0f413528541e90012989": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001708"
+  },
+  "excel-5766b6a2aabb4b284003": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001709"
+  },
+  "excel-4bd7bf70300e3781d3e6": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001709"
+  },
+  "excel-87838cc8cab63c3325a8": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001709"
+  },
+  "excel-0c2a9d75298815c4585a": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001710"
+  },
+  "excel-f4b6f944ff6764d12065": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Washington Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001711"
+  },
+  "excel-d335d5d57e0f6dd517fa": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001712"
+  },
+  "excel-6b8980d88dea534f3034": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001713"
+  },
+  "excel-e034885451d6717e1e35": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001693"
+  },
+  "excel-618f7b239bf9241651cc": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001694"
+  },
+  "excel-5951ecd0af32f3ba6130": {
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Millport"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001682"
+  },
+  "excel-16ebc1eb9d640e4cea77": {
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001651"
+  },
+  "excel-77b5c703745f909c5983": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#labrador-retriever"
+  },
+  "excel-b847f00a5cd6563163c1": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#doberman-pinscher"
+  },
+  "excel-1f4d8c9329b03bc6b28f": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#german-shepherd"
+  },
+  "excel-f08441a36eb2ff10d90c": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Southside"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#gray-fox"
+  },
+  "excel-f20d9f9613d6c3b161fe": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#piebald-whitetail-buck"
+  },
+  "excel-307c784b5e320895b7d9": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach",
+        "Overige eilanden in de baai",
+        "Waxman Island"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#white-headed-capuchin"
+  },
+  "excel-db08f19802890a16c22e": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#gulf-coast-sheep"
+  },
+  "excel-ac46ba05e1dba19f6137": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Catalan Key"
+      ],
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#yorkshire-terrier"
+  },
+  "excel-bc5c1b3f4bac2be4a47f": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#black-fox"
+  },
+  "excel-6208e8c4389787536c49": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#marsh-rabbit"
+  },
+  "excel-fe5e61a20808722cdd00": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#alpine-goat"
+  },
+  "excel-fa5e0f7a35266b7d3a8c": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#northern-black-coyote"
+  },
+  "excel-3c60a6d09f0e1546bda0": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#house-mouse"
+  },
+  "excel-49fc72bfc293fb4055af": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#american-yorkshire-pig"
+  },
+  "excel-b617a4e4eb7de8816721": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#mottled-duck"
+  },
+  "excel-e0aad8dc23f4dbf1ae9e": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#american-white-pelican"
+  },
+  "excel-f3985f224bbf9935b3b3": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#herring-gull"
+  },
+  "excel-be1308c14a94f6aeb1f0": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#laughing-gull"
+  },
+  "excel-ee656036ba1a27421994": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#leghorn-chicken"
+  },
+  "excel-af97d4326f0325b99474": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#tricolored-heron"
+  },
+  "excel-7368a276f29ff1d753fb": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#wood-stork"
+  },
+  "excel-fe53a62a46d491e14a47": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#purple-gallinule"
+  },
+  "excel-429dacec923883a5ed91": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Westelijke Keys",
+        "Uiteinde van de eilandketen",
+        "Goose Key"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#spotted-sandpiper"
+  },
+  "excel-686187400c4df1140ebd": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#glossy-ibis"
+  },
+  "excel-f6c46592439a1cc82f64": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Peacock Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#indian-peacock"
+  },
+  "excel-d62db138ee7e5aab949b": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#magnificent-frigatebird"
+  },
+  "excel-0c27569dd2dfece5634e": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#red-tailed-hawk"
+  },
+  "excel-1c03df4907c2a3a8e983": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#red-shouldered-hawk"
+  },
+  "excel-406121a6a6d4de35ee94": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#northern-gannet"
+  },
+  "excel-e42a4aa282355384bbbf": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#killdeer"
+  },
+  "excel-cf39cffaf73d168d5f68": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#mutated-eastern-brown-pelican"
+  },
+  "excel-20fee73e74614f434cc7": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Haven en Catalan Bay",
+        "Catalan Key"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#yellow-crested-cockatoo"
+  },
+  "excel-0073da20f91ca95abafb": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#snapping-turtle"
+  },
+  "excel-13f5ae57e16653c1c9aa": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#mutated-american-crocodile"
+  },
+  "excel-b4cf58af0e551abd0444": {
+    "extraMapRoutes": [
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#green-tree-frog"
+  },
+  "excel-833b47701971f2eb123f": {
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Noordelijke wijken",
+        "Balsero"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#southern-toad"
+  },
+  "excel-29324d33936e3b57dde8": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#blacktip-shark"
+  },
+  "excel-caa161452b1492eb4546": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#spotted-eagle-ray"
+  },
+  "excel-8309b17eabf7c05fa6da": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#great-hammerhead-shark"
+  },
+  "excel-3de9a09f5ae2249a8066": {
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ]
+    ],
+    "areaEvidence": "https://game-checklists.com/gta6/animals-checklist/#atlantic-stingray"
+  },
+  "guide-card-wrestling-03": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://leonidastate.guide/wiki/locations/breakwater-quarry"
+  },
+  "guide-card-jack-of-hearts-13": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://leonidastate.guide/wiki/locations/breakwater-quarry"
+  },
+  "guide-card-nine1nine-11": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://leonidastate.guide/wiki/locations/breakwater-quarry"
+  },
+  "excel-8cc6e23d3fe1d9b62fc0": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "Nehrling River"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000679"
+  },
+  "excel-f7680c7953f878b23443": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Noord en aan het meer",
+      "Lake Leonida"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000722"
+  },
+  "excel-72b99c732c3b3708a8ae": {
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Noord en aan het meer",
+      "Lake Leonida"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000730"
+  },
+  "excel-e94280cbd3a9f3e157d4": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "Nehrling River"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001015"
+  },
+  "excel-99fbd89ba813fd2e5b97": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001018"
+  },
+  "excel-4d72976f54b00cb34375": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001014"
+  },
+  "excel-63e3a4f6e09dc275b8ec": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001005"
+  },
+  "excel-08923962a3432114c5d4": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001003"
+  },
+  "excel-0471ceb657dbf225b9ed": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001000"
+  },
+  "excel-ee084a12cabdedbad0de": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County",
+      "North Mariana County"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_001004"
+  },
+  "excel-aab211506abcd0d1072b": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000998"
+  },
+  "excel-c47105dbbdfd60631e7c": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Pelican Valley",
+      "Pelican River"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000992"
+  },
+  "excel-c0cd092fd1beb0c9a99d": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Bobcat Key"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000999"
+  },
+  "excel-2a696a884e5578c03bc0": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000994"
+  },
+  "excel-1b12f2f205b9415a8c51": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=IG6_000995"
+  }
+});
