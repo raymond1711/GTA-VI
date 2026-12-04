@@ -637,3 +637,13 @@ dialog #close-backup,
 .search-map-preview .guide-layer-map { display: block; width: 100%; max-height: 240px; }
 .search-map-preview .guide-map-badge { display: none; }
 .search-map-preview figcaption { margin-top: .35rem; color: #ffdfd2; font-size: .85rem; }
+
+#trophy-list .trophy-art {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #191428;
+}
+#app-search-results .task { min-height: 44px; margin-block: .2rem; }

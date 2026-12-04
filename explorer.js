@@ -837,7 +837,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.71',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.72',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1385,13 +1385,13 @@
  }
  function guideCard(item,found,regionalSearch=false,searchResult=false,mapControls=''){
   const id=esc(item.id);
-  const checkbox=(key,label,on)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${on?'checked':''}><span>${label}</span></label>`;
+  const checkbox=(key,label)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${searchResult?`aria-label="Afgevinkt: ${esc(item.title)} · ${label}"`:''} ${guideCheckDone(item,key,found)?'checked':''}><span>${label}</span></label>`;
   const characters=meditationCharacters.get(item.id);
   const controls=item.medal?`<fieldset class="medal-choice"><legend>Beste medaille</legend><div class="medal-options">${medalOptions.map(([value,label])=>`<label class="medal-option" data-rank="${value}"><input type="checkbox" data-guide-medal="${id}" value="${value}" ${model.medals?.[item.id]===value?'checked':''}><span class="medal-icon" aria-hidden="true"></span>${label}</label>`).join('')}</div></fieldset>`
-   :characters?characters.map(character=>checkbox(character.id,esc(character.character),found.has(character.id))).join('')
-   :checkbox(item.id,'Afgevinkt',readingChecked(item,found)||activityDone(item,found));
-  return `<article class="corker-card"><strong>${esc(item.title)}</strong>${searchResult&&item.searchContext?`<small class="search-context">${esc(item.searchContext)}</small>`:''}<small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':!searchResult&&item.collection?' · '+esc(item.collection):''}</small>
-   ${mapControls}${searchResult?'':controls+(item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):'')}
+   :characters?characters.map(character=>checkbox(character.id,esc(character.character))).join('')
+   :checkbox(item.id,'Afgevinkt');
+  return `<article class="corker-card" ${searchResult?`data-search-item="${id}"`: ''}><strong>${esc(item.title)}</strong>${searchResult&&item.searchContext?`<small class="search-context">${esc(item.searchContext)}</small>`:''}<small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':!searchResult&&item.collection?' · '+esc(item.collection):''}</small>
+   ${controls}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken'):''}${mapControls}
    <details ${item.screenshot?`data-guide-image="${id}"`:''}><summary class="item-disclosure">${item.screenshot?'Vindplek en screenshot':'Uitleg en bron'}</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
    ${item.areaEvidence?`<p><a href="${esc(item.areaEvidence)}" target="_blank" rel="noopener noreferrer">Bekijk het zoekgebied bij de bron</a></p>`:''}
    ${locationSourceLinks(item,'Open gids',{keepPrimary:searchResult||item.collection==='Stick Ups',includeExtra:searchResult})}
@@ -1474,21 +1474,33 @@
   event.preventDefault();
   event.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));
  });
- areaGuide.addEventListener('change',event=>{
-  const input=event.target;
+ function saveGuideProgress(input){
   const {guideCheck,guideMedal}=input.dataset;
-  if(input.matches('[data-guide-filter]'))guideOpenOnly=input.checked;
-  else if(guideMedal){
+  if(guideMedal){
    model.medals??={};
    if(input.checked)model.medals[guideMedal]=input.value;
    else delete model.medals[guideMedal];
-   persist();
   }else if(guideCheck){
+   if(ids.has(guideCheck)){
+    state.checked=input.checked?[...new Set([...state.checked,guideCheck])]:state.checked.filter(id=>id!==guideCheck);
+    save();
+    render();
+    return true;
+   }
    const item=trusted.find(item=>item.id===guideCheck);
    const aliases=item?[guideCheck,...readingLocations(item).map(row=>row.id),...(registrations.get(registrationKey(item))||[])]:[guideCheck];
    model.checked=input.checked?[...new Set([...model.checked,guideCheck])]:model.checked.filter(id=>!aliases.includes(id));
-   persist();
-  }else return;
+  }else return false;
+  persist();
+  return true;
+ }
+ function guideCheckDone(item,key,found){
+  return key===item.id?readingChecked(item,found)||activityDone(item,found):found.has(key);
+ }
+ areaGuide.addEventListener('change',event=>{
+  const input=event.target;
+  if(input.matches('[data-guide-filter]'))guideOpenOnly=input.checked;
+  else if(!saveGuideProgress(input))return;
   const top=window.scrollY;
   const listTop=guideResults.querySelector('.guide-category-list')?.scrollTop||0;
   renderAreaGuide();
@@ -1540,19 +1552,41 @@
   searchStatus.textContent=matches.length>items.length?`${items.length} van ${matches.length} resultaten. Zoek specifieker voor de rest.`
    :matches.length?`${matches.length} ${matches.length===1?'resultaat':'resultaten'}`:'Geen resultaten voor dit hoofdstuk.';
   activeSearchMap=null;
+  searchItems=new Map(items.map(item=>[item.id,item]));
+  const found=new Set(checked());
   searchResults.innerHTML=items.map(item=>{
    const targets=searchMapTargets(item);
    const mapControls=targets.length?`<div class="search-map-options">${targets.map(({region,key,label})=>{
     const location=label===guideRegionNames[region]?label:`${label} · ${guideRegionNames[region]}`;
     return `<button type="button" class="quiet search-map-button" data-search-map-region="${esc(region)}" data-search-map-key="${esc(key)}" aria-expanded="false">Toon op kaart · ${esc(location)}</button>`;
    }).join('')}</div><div class="search-map-preview" hidden></div>`:'';
-   return guideCard(item,new Set(),false,true,mapControls);
+   return guideCard(item,found,false,true,mapControls);
   }).join('');
   searchResults.scrollTop=0;
-  const byId=new Map(items.map(item=>[item.id,item]));
-  for(const details of searchResults.querySelectorAll('[data-guide-image]'))attachScreenshot(details,byId.get(details.dataset.guideImage));
+  for(const details of searchResults.querySelectorAll('[data-guide-image]'))attachScreenshot(details,searchItems.get(details.dataset.guideImage));
+  syncSearchChecks();
  }
- let searchRows=[],activeSearchMap=null;
+ let searchRows=[],searchItems=new Map(),activeSearchMap=null;
+ function syncSearchChecks(){
+  const found=new Set(checked());
+  const automatic=automaticChallenges(found);
+  for(const card of searchResults.querySelectorAll('[data-search-item]')){
+   const item=searchItems.get(card.dataset.searchItem);
+   for(const input of card.querySelectorAll('[data-guide-check]')){
+    const key=input.dataset.guideCheck;
+    input.disabled=automatic.has(key);
+    input.checked=input.disabled||guideCheckDone(item,key,found);
+   }
+   for(const input of card.querySelectorAll('[data-guide-medal]')){
+    input.checked=model.medals?.[item.id]===input.value;
+   }
+  }
+ }
+ searchResults.addEventListener('change',event=>{
+  if(!saveGuideProgress(event.target))return;
+  syncSearchChecks();
+  window.ExplorerApp.refresh();
+ });
  searchResults.addEventListener('click',event=>{
   const openGuide=event.target.closest('[data-search-map-open]');
   if(openGuide&&activeSearchMap){
@@ -1843,7 +1877,14 @@
   diamond:'m3 9 4-5h10l4 5-9 11-9-11Zm0 0h18M9 9l3 11 3-11M7 4l2 5 3-5 3 5 2-5',
   star:'m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z'
  };
+ const trophyImageSources={
+  playstation:'https://www.exophase.com/game/grand-theft-auto-vi-psn/trophies/',
+  xbox:'https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/'
+ };
  let trophyPlatform='playstation';
+ trophies.addEventListener('error',event=>{
+  if(event.target.matches('img.trophy-art'))event.target.hidden=true;
+ },true);
  function renderTrophies(){
   const found=new Set(checked()),counts=gameCompletionCounts();
   counts.all=gameGoalGroups.flatMap(([,rows])=>rows).filter(([,minimum,key])=>counts[key]>=minimum).length;
@@ -1867,14 +1908,16 @@
    </div>
    <div id="trophy-list" tabindex="0" role="region" aria-label="Trofeeën en achievements">${trophyRows.map(item=>{
     const tracked=auto.has(item.id),goal=trophyLinks[item.id];
+    const artwork=window.EXPLORER_TROPHY_ART?.[item.id]?.[trophyPlatform];
     const grade=trophyPlatform==='xbox'?(item.grade==='Platinum'?'Mythic':'Achievement'):trophyGrades[item.grade];
     const badge=trophyPlatform==='xbox'?(item.grade==='Platinum'?'mythic':'achievement'):item.grade.toLowerCase();
     const symbol=badge==='achievement'?'star':['platinum','mythic'].includes(badge)?'diamond':'cup';
     return `<article class="corker-card"><label class="task"><input type="checkbox" data-trophy-id="${item.id}" ${tracked||found.has(item.id)?'checked':''} ${tracked?'disabled':''}>
+     ${artwork?`<img class="trophy-art" src="${esc(artwork)}" width="48" height="48" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:''}
      <span><b>${esc(item.title)}</b><small class="trophy-grade trophy-grade--${badge}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${trophySymbols[symbol]}"/></svg>${esc(grade)}</small><small>${esc(item.detail)}</small>
      ${goal?`<small>Voortgang in app: ${Math.min(counts[goal[0]],goal[1])} / ${goal[1]}</small>`:''}
      ${tracked?'<small>Automatisch behaald via je voortgang</small>':''}</span></label>
-     <details><summary class="item-disclosure">Bron</summary><a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open de trofeeëngids</a></details></article>`;
+     <details><summary class="item-disclosure">Bron</summary><a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Open de trofeeëngids</a><p><a href="${trophyImageSources[trophyPlatform]}" target="_blank" rel="noopener noreferrer">Afbeeldingen via Exophase</a></p></details></article>`;
    }).join('')}</div>`;
   const platform=trophies.querySelector('[data-trophy-platform]');
   platform.value=trophyPlatform;

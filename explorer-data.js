@@ -107316,3 +107316,226 @@ for(const [id, update] of Object.entries({
 })) {
  Object.assign(window.EXPLORER_LOCATION_UPDATES[id], update);
 }
+
+window.EXPLORER_TROPHY_ART = {
+  "trophy-01": {
+    "playstation": "https://m.exophase.com/psn/awards/s/00g4656j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/ee40j70b.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-02": {
+    "playstation": "https://m.exophase.com/psn/awards/s/8jgdb3b4.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/13dbe8dd.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-03": {
+    "playstation": "https://m.exophase.com/psn/awards/s/ee40jbj6.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/35e1d8e8.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-04": {
+    "playstation": "https://m.exophase.com/psn/awards/s/4037jgjj.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/77eb68e1.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-05": {
+    "playstation": "https://m.exophase.com/psn/awards/s/6d64eje6.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/4037j83d.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-06": {
+    "playstation": "https://m.exophase.com/psn/awards/s/b80db5bj.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/6d64e864.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-07": {
+    "playstation": "https://m.exophase.com/psn/awards/s/gjeb8d8d.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/b80dbjj7.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-08": {
+    "playstation": "https://m.exophase.com/psn/awards/s/dg57d6de.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/gjeb866j.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-09": {
+    "playstation": "https://m.exophase.com/psn/awards/s/j0j78387.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/dg57d330.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-10": {
+    "playstation": "https://m.exophase.com/psn/awards/s/13dbe4d5.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/j0j78dd5.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-11": {
+    "playstation": "https://m.exophase.com/psn/awards/s/35e1dbe5.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/13dbe88j.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-12": {
+    "playstation": "https://m.exophase.com/psn/awards/s/77eb61e0.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/35e1d884.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-13": {
+    "playstation": "https://m.exophase.com/psn/awards/s/55401d43.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/77eb688g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-14": {
+    "playstation": "https://m.exophase.com/psn/awards/s/00g465gj.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/55401881.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-15": {
+    "playstation": "https://m.exophase.com/psn/awards/s/8jgdb3g4.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/00g4688g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-16": {
+    "playstation": "https://m.exophase.com/psn/awards/s/ee40jb46.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/8jgdb888.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-17": {
+    "playstation": "https://m.exophase.com/psn/awards/s/4037jg3j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/ee40j77b.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-18": {
+    "playstation": "https://m.exophase.com/psn/awards/s/6d64ej66.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/4037j88d.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-19": {
+    "playstation": "https://m.exophase.com/psn/awards/s/b80db50j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/6d64e884.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-20": {
+    "playstation": "https://m.exophase.com/psn/awards/s/gjeb8ded.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/b80dbj57.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-21": {
+    "playstation": "https://m.exophase.com/psn/awards/s/dg57d65e.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/gjeb86dj.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-22": {
+    "playstation": "https://m.exophase.com/psn/awards/s/j0j783j7.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/dg57d360.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-23": {
+    "playstation": "https://m.exophase.com/psn/awards/s/13dbe485.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/j0j78d35.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-24": {
+    "playstation": "https://m.exophase.com/psn/awards/s/35e1db85.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/13dbe84j.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-25": {
+    "playstation": "https://m.exophase.com/psn/awards/s/77eb6180.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/35e1d8b4.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-26": {
+    "playstation": "https://m.exophase.com/psn/awards/s/55401d83.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/77eb681g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-27": {
+    "playstation": "https://m.exophase.com/psn/awards/s/00g4658j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/554018d1.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-28": {
+    "playstation": "https://m.exophase.com/psn/awards/s/8jgdb384.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/00g4685g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-29": {
+    "playstation": "https://m.exophase.com/psn/awards/s/ee40jb76.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/8jgdb838.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-30": {
+    "playstation": "https://m.exophase.com/psn/awards/s/4037jg8j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/ee40j7bb.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-31": {
+    "playstation": "https://m.exophase.com/psn/awards/s/6d64ej86.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/4037j8gd.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-32": {
+    "playstation": "https://m.exophase.com/psn/awards/s/b80db5jj.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/6d64e8j4.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-33": {
+    "playstation": "https://m.exophase.com/psn/awards/s/gjeb8d6d.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/b80dbj17.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-34": {
+    "playstation": "https://m.exophase.com/psn/awards/s/dg57d63e.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/gjeb864j.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-35": {
+    "playstation": "https://m.exophase.com/psn/awards/s/j0j783d7.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/dg57d3e0.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-36": {
+    "playstation": "https://m.exophase.com/psn/awards/s/13dbe445.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/j0j78dg5.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-37": {
+    "playstation": "https://m.exophase.com/psn/awards/s/35e1dbb5.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/13dbe86j.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-38": {
+    "playstation": "https://m.exophase.com/psn/awards/s/77eb6110.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/35e1d8g4.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-39": {
+    "playstation": "https://m.exophase.com/psn/awards/s/55401dd3.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/77eb683g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-40": {
+    "playstation": "https://m.exophase.com/psn/awards/s/00g4655j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/554018j1.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-41": {
+    "playstation": "https://m.exophase.com/psn/awards/s/8jgdb334.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/00g468eg.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-42": {
+    "playstation": "https://m.exophase.com/psn/awards/s/ee40jbb6.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/8jgdb878.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-43": {
+    "playstation": "https://m.exophase.com/psn/awards/s/4037jggj.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/ee40j75b.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-44": {
+    "playstation": "https://m.exophase.com/psn/awards/s/6d64ejj6.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/4037j8dd.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-45": {
+    "playstation": "https://m.exophase.com/psn/awards/s/b80db55j.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/6d64e814.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-46": {
+    "playstation": "https://m.exophase.com/psn/awards/s/gjeb8ddd.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/b80dbjd7.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-47": {
+    "playstation": "https://m.exophase.com/psn/awards/s/dg57d66e.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/gjeb86bj.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-48": {
+    "playstation": "https://m.exophase.com/psn/awards/s/j0j78337.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/dg57d370.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-49": {
+    "playstation": "https://m.exophase.com/psn/awards/s/13dbe465.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/j0j78d75.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-50": {
+    "playstation": "https://m.exophase.com/psn/awards/s/35e1dbg5.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/13dbe8bj.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-51": {
+    "playstation": "https://m.exophase.com/psn/awards/s/77eb6130.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/35e1d814.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-52": {
+    "playstation": "https://m.exophase.com/psn/awards/s/4037jgd1.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/77eb68bg.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-53": {
+    "playstation": "https://m.exophase.com/psn/awards/s/6d64ej13.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/55401801.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-54": {
+    "playstation": "https://m.exophase.com/psn/awards/s/b80db513.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/00g4684g.png?974c67ac7565cb109806ffde073633ea="
+  },
+  "trophy-55": {
+    "playstation": "https://m.exophase.com/psn/awards/s/gjeb8d4g.png?7b133c88f91cf7950de14c973d102caa=",
+    "xbox": "https://m.exophase.com/xbox/awards/s/8jgdb8d8.png?974c67ac7565cb109806ffde073633ea="
+  }
+};
