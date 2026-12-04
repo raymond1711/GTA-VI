@@ -586,3 +586,45 @@ dialog #close-backup,
   border-color: var(--pink);
   background: #5b3554;
 }
+
+#open-app-search {
+  order: 2;
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+  color: #fff3e8;
+}
+#open-app-search svg { inline-size: 20px; block-size: 20px; }
+#app-search input[type="search"] {
+  inline-size: 100%;
+  min-block-size: 44px;
+  border: 1px solid #ffc6ec66;
+  border-radius: .65rem;
+  padding: .5rem .75rem;
+  background: #251c3a;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+}
+#app-search { max-block-size: 86dvh; }
+#app-search-status:empty, #app-search-results:empty { display: none; }
+#app-search-results {
+  max-block-size: 55dvh;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #251c3a;
+}
+#app-search-results > .corker-card {
+  margin: 0;
+  padding: .65rem .75rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+#app-search-results > .corker-card + .corker-card { border-top: 1px solid var(--line); }
+#app-search-results .search-context { color: #ffdfd2; }
+#map-sources a { color: #ffd4ed; }

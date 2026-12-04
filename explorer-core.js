@@ -11,6 +11,20 @@
  const unique=items=>[...new Map(items.map(i=>[i.id,i])).values()];
  function progress(items,checked){const rows=unique(items),set=new Set(checked),done=rows.filter(i=>set.has(i.id)).length;return {done,total:rows.length,percent:rows.length ? Math.min(done===rows.length ? 100 : 99,Math.round(done/rows.length*100)) : null};}
  function visible(items,chapter){return unique(items).filter(i=>i.chapter<=chapter&&(i.availableUntilChapter===undefined||chapter<=i.availableUntilChapter));}
+ function searchRecords(items,query){
+  const normalize=value=>value.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+   .replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const phrase=normalize(query);
+  if(!phrase)return [];
+  const terms=phrase.split(' ');
+  return unique(items).flatMap(item=>{
+   const title=normalize(item.title);
+   const fields=normalize([item.title,item.searchContext,item.searchLocations,item.sourceLocation,item.detail,item.condition].filter(Boolean).join(' '));
+   if(!terms.every(term=>fields.includes(term)))return [];
+   const rank=title===phrase?0:title.includes(phrase)?1:terms.every(term=>title.includes(term))?2:3;
+   return [{item,rank}];
+  }).sort((a,b)=>a.rank-b.rank).map(({item})=>item);
+ }
  const saleGoals=Object.freeze({drugs:100000,jewelry:100000,bills:250000,vehicles:200000});
  function validateSales(value={}){
   if(!value||typeof value!=='object'||Array.isArray(value))throw Error('Ongeldige verkoopbedragen');
@@ -71,6 +85,6 @@
   return nodes.map(visit).filter(n=>(keepGeography&&!hideEmpty)||n.items.length);
  }
  const previousMissionIds=(items,n)=>unique(items).filter(i=>i.category==='missions'&&i.chapter<n).map(i=>i.id);
- const api={previousMissionIds,compactGuide,layoutMapLabels,saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
+ const api={searchRecords,previousMissionIds,compactGuide,layoutMapLabels,saleGoals,validateSales,unique,progress,mergeMedals,visible,validateModel,migrateLegacy,shouldAutoExplore,chapter:(items,n)=>unique(items).filter(i=>i.chapter===n),area:(items,id)=>unique(items).filter(i=>i.area===id),category:(items,id)=>unique(items).filter(i=>i.category===id)};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ExplorerCore=api;
 })(typeof window!=='undefined'?window:this);

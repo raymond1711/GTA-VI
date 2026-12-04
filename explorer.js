@@ -109,10 +109,10 @@
  nav.innerHTML=[['explore','Verkennen'],['collectibles','Collecties'],['activities','Activiteiten'],['area-guide','Gebiedsgids']].map(([id,name])=>`<button type="button" data-page="${id}">${tabIcon(id)}<span>${name}</span></button>`).join('')+`<button type="button" id="nav-more" aria-haspopup="dialog" aria-expanded="false">${tabIcon('more')}<span>Meer</span></button>`;
  const moreIcons={start:'<path d="m3 10 9-7 9 7v11H3zM9 21v-8h6v8"/>',intro:'<path d="M4 4h7v16H4zM13 4h7v16h-7z"/>',challenges:'<path d="m13 2-9 12h7l-1 8 10-12h-8z"/>',trophies:'<path d="M7 3h10v8a5 5 0 0 1-10 0zM7 5H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4M12 16v5m-5 0h10"/>',progress:'<path d="M4 20V12m5 8V8m5 12V4m5 16V2"/>',journal:'<rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12" r="4"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>',update:'<path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/>',backup:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>'};
  const moreIcon=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${moreIcons[id]}</svg>`;
- const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML=`<div class="more-handle" aria-hidden="true"></div><header class="more-heading"><div><small>LEONIDA EXPLORER</small><h2>Meer</h2></div><button type="button" class="modal-close" data-more-close aria-label="Sluiten">×</button></header><p class="more-section-title">Onderdelen</p><div class="more-grid">${morePages.map(([id,name])=>`<button type="button" data-page="${id}">${moreIcon(id)}<span>${name}</span></button>`).join('')}</div><p class="more-section-title">Beheer</p><div class="more-actions">${[['help','Info & instellingen'],['backup','Back-upbeheer']].map(([id,name])=>`<button type="button" data-more-action="${id}">${moreIcon(id)}<span>${name}</span><b aria-hidden="true">›</b></button>`).join('')}</div>`;document.body.append(more);
+ const more=document.createElement('dialog');more.id='more-menu';more.setAttribute('aria-label','Meer onderdelen');more.innerHTML=`<div class="more-handle" aria-hidden="true"></div><header class="more-heading"><div><small>LEONIDA EXPLORER</small><h2>Meer</h2></div><button type="button" class="modal-close" data-more-close aria-label="Sluiten">×</button></header><p class="more-section-title">Onderdelen</p><div class="more-grid">${morePages.map(([id,name])=>`<button type="button" data-page="${id}">${moreIcon(id)}<span>${name}</span></button>`).join('')}</div><p class="more-section-title">Beheer</p><div class="more-actions">${[['help','Info & instellingen'],['backup','Back-upbeheer'],['map-sources','Kaartbronnen']].map(([id,name])=>`<button type="button" data-more-action="${id}">${moreIcon(id==='map-sources'?'help':id)}<span>${name}</span><b aria-hidden="true">›</b></button>`).join('')}</div>`;document.body.append(more);
  more.addEventListener('click',e=>{if(e.target===more){const r=more.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)more.close();}});
  const moreButton=nav.querySelector('#nav-more');moreButton.onclick=()=>{more.showModal();moreButton.setAttribute('aria-expanded','true')};more.addEventListener('close',()=>moreButton.setAttribute('aria-expanded','false'));
- more.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-more-close'))more.close();if(b.dataset.moreAction){more.close();if(b.dataset.moreAction==='help')document.querySelector('#help').click();else if(b.dataset.moreAction==='backup')document.querySelector('#backup-dialog').showModal();}});
+ more.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-more-close'))more.close();if(b.dataset.moreAction){more.close();if(b.dataset.moreAction==='help')document.querySelector('#help').click();else if(b.dataset.moreAction==='backup')document.querySelector('#backup-dialog').showModal();else if(b.dataset.moreAction==='map-sources')document.querySelector('#map-sources').showModal();}});
  const activeTitle=document.createElement('span');activeTitle.className='active-page-title';document.querySelector('.top').append(activeTitle);
 
  const home=document.createElement('section');home.id='start-view';home.innerHTML="<div class=\"welcome\"><h1 class=\"welcome-title\">Leonida Explorer</h1><p>Kies waar je vandaag zin in hebt.</p></div><div class=\"mode-grid\"><button type=\"button\" class=\"mode-card\" data-page=\"intro\"><strong>Introductie</strong><span>Volg de route voor je eerste middag.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"explore\"><strong>Verkennen</strong><span>Kies je hoofdstuk en gebied.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"collectibles\"><strong>Collecties</strong><span>Bekijk de verzamelobjecten en hun vindplekken.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"activities\"><strong>Activiteiten</strong><span>Vink stunts, meditaties en andere activiteiten af.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"progress\"><strong>Voortgang</strong><span>Bekijk je vinkjes per hoofdstuk, gebied en categorie.</span><em aria-hidden=\"true\">↗</em></button><button type=\"button\" class=\"mode-card\" data-page=\"journal\"><strong>Fotodagboek</strong><span>Bewaar foto’s en notities van je ontdekkingen.</span><em aria-hidden=\"true\">↗</em></button></div>";
@@ -837,7 +837,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.69',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.70',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -870,7 +870,7 @@
   }
  }
  atlasToggle.onclick=()=>{atlasReady=!atlasReady;setAtlasRoot();atlasToggle.textContent=atlasReady?'Schematische kaart gebruiken':'Geografische kaart gebruiken';renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();};
- const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.innerHTML='Yanis V18 · <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GTADB</a> · CC BY 4.0 · communitycoördinaten · regiocontouren: indicatief, op referentiekaart gebaseerd';renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();};
+ const atlasProbe=new Image();atlasProbe.onload=()=>{atlasReady=true;setAtlasRoot();atlasToggle.hidden=false;atlasStatus.hidden=true;renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();};
  atlasProbe.onerror=()=>{atlasStatus.textContent='Atlas niet beschikbaar; schematische kaart actief.';};
  atlasProbe.src=atlasURL;
  const guideResults=areaGuide.querySelector('.guide-results');
@@ -1353,18 +1353,18 @@
    details.append(list);
   }
  }
- function guideCard(item,found,regionalSearch=false){
+ function guideCard(item,found,regionalSearch=false,searchResult=false){
   const id=esc(item.id);
   const checkbox=(key,label,on)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${on?'checked':''}><span>${label}</span></label>`;
   const characters=meditationCharacters.get(item.id);
   const controls=item.medal?`<fieldset class="medal-choice"><legend>Beste medaille</legend><div class="medal-options">${medalOptions.map(([value,label])=>`<label class="medal-option" data-rank="${value}"><input type="checkbox" data-guide-medal="${id}" value="${value}" ${model.medals?.[item.id]===value?'checked':''}><span class="medal-icon" aria-hidden="true"></span>${label}</label>`).join('')}</div></fieldset>`
    :characters?characters.map(character=>checkbox(character.id,esc(character.character),found.has(character.id))).join('')
    :checkbox(item.id,'Afgevinkt',readingChecked(item,found)||activityDone(item,found));
-  return `<article class="corker-card"><strong>${esc(item.title)}</strong><small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':item.collection?' · '+esc(item.collection):''}</small>
-   ${controls}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):''}
+  return `<article class="corker-card"><strong>${esc(item.title)}</strong>${searchResult&&item.searchContext?`<small class="search-context">${esc(item.searchContext)}</small>`:''}<small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':!searchResult&&item.collection?' · '+esc(item.collection):''}</small>
+   ${searchResult?'':controls+(item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):'')}
    <details ${item.screenshot?`data-guide-image="${id}"`:''}><summary class="item-disclosure">${item.screenshot?'Vindplek en screenshot':'Uitleg en bron'}</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
    ${item.areaEvidence?`<p><a href="${esc(item.areaEvidence)}" target="_blank" rel="noopener noreferrer">Bekijk het zoekgebied bij de bron</a></p>`:''}
-   ${locationSourceLinks(item,'Open gids',{keepPrimary:item.collection==='Stick Ups',includeExtra:false})}
+   ${locationSourceLinks(item,'Open gids',{keepPrimary:searchResult||item.collection==='Stick Ups',includeExtra:searchResult})}
    ${item.mapSource?`<p><a href="${esc(item.mapSource)}" target="_blank" rel="noopener noreferrer">Open kaartpositie</a></p>`:''}
    ${item.screenshot?`<p><a href="${esc(item.screenshot)}" target="_blank" rel="noopener noreferrer">Open screenshot</a>${item.screenshotCredit?` · ${esc(item.screenshotCredit)}`:''}${item.imageSource?` · <a href="${esc(item.imageSource)}" target="_blank" rel="noopener noreferrer">Bron afbeelding</a>`:''}</p>`:''}</details></article>`;
  }
@@ -1498,6 +1498,38 @@
  const chapterButton=document.createElement('button');chapterButton.type='button';chapterButton.className='quiet global-chapter';document.querySelector('.top').append(chapterButton);
  const modalClose='<button type="button" class="modal-close" data-modal-close aria-label="Sluiten">×</button>';
  document.addEventListener('click',event=>event.target.closest('[data-modal-close]')?.closest('dialog')?.close());
+ const searchDialog=document.querySelector('#app-search');
+ const searchInput=searchDialog.querySelector('input');
+ const searchResults=searchDialog.querySelector('#app-search-results');
+ const searchStatus=searchDialog.querySelector('#app-search-status');
+ function renderSearch(){
+  const query=searchInput.value.trim();
+  if(!query){searchResults.replaceChildren();searchStatus.textContent='';return;}
+  const matches=core.searchRecords(searchRows,query);
+  const items=matches.slice(0,40);
+  searchStatus.textContent=matches.length>items.length?`${items.length} van ${matches.length} resultaten. Zoek specifieker voor de rest.`
+   :matches.length?`${matches.length} ${matches.length===1?'resultaat':'resultaten'}`:'Geen resultaten voor dit hoofdstuk.';
+  searchResults.innerHTML=items.map(item=>guideCard(item,new Set(),false,true)).join('');
+  searchResults.scrollTop=0;
+  const byId=new Map(items.map(item=>[item.id,item]));
+  for(const details of searchResults.querySelectorAll('[data-guide-image]'))attachScreenshot(details,byId.get(details.dataset.guideImage));
+ }
+ let searchRows=[];
+ searchInput.addEventListener('input',renderSearch);
+ document.querySelector('#open-app-search').onclick=()=>{
+  searchRows=core.visible([...records(),...activityRecords,...trusted.filter(item=>item.collection==='Uitdagingen')],model.chapter)
+   .filter(item=>!item.referenceOnly&&!item.meditationParent&&(!item.readingId||item.readingId===item.id))
+   .map(item=>{
+    const location=item.mapLayers?.length?item.mapLayers.join(' › '):areas.find(area=>area.id===item.area)?.name;
+    const searchContext=[item.collection||item.series||types.find(type=>type.id===item.category)?.name,location].filter(Boolean).join(' · ');
+    const extraRegions=[item.extraArea,...(item.additionalAreas||[])];
+    const searchLocations=[...(item.extraMapRoutes||[]).flat(),...areas.filter(area=>extraRegions.includes(area.id)).map(area=>area.name)].join(' ');
+    return {...item,searchContext,searchLocations};
+   });
+  renderSearch();
+  searchDialog.showModal();
+  searchInput.focus();
+ };
  const chapterDialog=document.createElement('dialog');chapterDialog.id='global-chapter-dialog';chapterDialog.setAttribute('aria-labelledby','global-chapter-title');document.body.append(chapterDialog);
  let pendingChapter=model.chapter;
  function syncChapterSlider(){chapterButton.textContent='Hoofdstuk '+model.chapter+' ▾';}
