@@ -837,7 +837,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.70',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.71',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1183,6 +1183,47 @@
  function isLocationIndependent(item){
   return /^(?:anywhere|overal)$/i.test(item.sourceLocation?.trim()||'');
  }
+ function guidePlacement(item){
+  const knownRegions=new Set(areas.filter(area=>collectibleInArea(item,area.id)).map(area=>area.id));
+  const matches=[item,...readingLocations(item)].flatMap(place=>{
+   if(isAnimalStudy(place))return animalGuideTargets(place,knownRegions);
+   const isTucker=['guide-loot-stick-up-candidate-tuckers-citrus-farms','excel-86db7b1db80f35a2fda3'].includes(place.id);
+   const fromLocation=recordGuideTargets(isTucker?{...place,sourceLocation:'Tucker’s Citrus Farms'}:place,knownRegions);
+   if(fromLocation.length||place.guideRoutesOnly)return fromLocation;
+   const fromDetail=guideFindTargets([place.title,place.detail].filter(Boolean).join(' '),knownRegions)
+    .filter(target=>knownRegions.has(target.region));
+   return fromDetail.length===1?fromDetail:[];
+  });
+  if(item.id==='guide-card-jack-of-hearts-01')matches.push(...guideFindTargets('Gullet Marsh',new Set(['grass'])));
+  if(item.id==='guide-card-wrestling-07')matches.push(...guideFindTargets('Manatee Motel',new Set(['grass'])));
+  return {knownRegions,matches};
+ }
+ function searchMapTargets(item){
+  if(item.searchArea||isLocationIndependent(item))return [];
+  const {knownRegions,matches}=guidePlacement(item);
+  const specific=matches.filter(target=>!target.regionalSearch);
+  const targets=new Map();
+  for(const {region,node} of specific){
+   if(specific.some(other=>other.region===region&&other.node.key.startsWith(node.key+'.')))continue;
+   targets.set(region+'/'+node.key,{region,key:node.key,label:node.name});
+  }
+  for(const region of knownRegions){
+   if(!specific.some(target=>target.region===region))targets.set(region,{region,key:'',label:guideRegionNames[region]});
+  }
+  return [...targets.values()];
+ }
+ function guideTrailTo(region,key){
+  const trail=[];
+  let nodes=guideBranches[region]||[];
+  const steps=key?key.split('.'):[];
+  for(let i=0;i<steps.length;i++){
+   const node=nodes.find(candidate=>candidate.key===steps.slice(0,i+1).join('.'));
+   if(!node)break;
+   trail.push(node);
+   nodes=node.children;
+  }
+  return trail;
+ }
  function renderAreaGuide(preserveOpen=true){
   const region=areas.find(item=>item.id===guideArea);
   guideMap.parentElement.hidden=Boolean(region);
@@ -1201,18 +1242,7 @@
   for(const item of visible){
    if(isLocationIndependent(item)){locationIndependent.push(item);continue;}
    if(item.searchArea){wideSearch.push(item);continue;}
-   const knownRegions=new Set(areas.filter(area=>collectibleInArea(item,area.id)).map(area=>area.id));
-   const matches=[item,...readingLocations(item)].flatMap(place=>{
-    if(isAnimalStudy(place))return animalGuideTargets(place,knownRegions);
-    const isTucker=['guide-loot-stick-up-candidate-tuckers-citrus-farms','excel-86db7b1db80f35a2fda3'].includes(place.id);
-    const fromLocation=recordGuideTargets(isTucker?{...place,sourceLocation:'Tucker’s Citrus Farms'}:place,knownRegions);
-    if(fromLocation.length||place.guideRoutesOnly)return fromLocation;
-    const fromDetail=guideFindTargets([place.title,place.detail].filter(Boolean).join(' '),knownRegions)
-     .filter(target=>knownRegions.has(target.region));
-    return fromDetail.length===1?fromDetail:[];
-   });
-   if(item.id==='guide-card-jack-of-hearts-01')matches.push(...guideFindTargets('Gullet Marsh',new Set(['grass'])));
-   if(item.id==='guide-card-wrestling-07')matches.push(...guideFindTargets('Manatee Motel',new Set(['grass'])));
+   const {knownRegions,matches}=guidePlacement(item);
    rootMembership.set(item.id,new Set([...knownRegions,...matches.map(target=>target.region)]));
    if(!rootMembership.get(item.id).size)unknownSearch.push(item);
    if(isAnimalStudy(item))regionalAnimalKeys.set(item.id,new Set(matches.filter(target=>target.region===guideArea&&target.regionalSearch).map(target=>target.node.key)));
@@ -1353,7 +1383,7 @@
    details.append(list);
   }
  }
- function guideCard(item,found,regionalSearch=false,searchResult=false){
+ function guideCard(item,found,regionalSearch=false,searchResult=false,mapControls=''){
   const id=esc(item.id);
   const checkbox=(key,label,on)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${on?'checked':''}><span>${label}</span></label>`;
   const characters=meditationCharacters.get(item.id);
@@ -1361,7 +1391,7 @@
    :characters?characters.map(character=>checkbox(character.id,esc(character.character),found.has(character.id))).join('')
    :checkbox(item.id,'Afgevinkt',readingChecked(item,found)||activityDone(item,found));
   return `<article class="corker-card"><strong>${esc(item.title)}</strong>${searchResult&&item.searchContext?`<small class="search-context">${esc(item.searchContext)}</small>`:''}<small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':!searchResult&&item.collection?' · '+esc(item.collection):''}</small>
-   ${searchResult?'':controls+(item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):'')}
+   ${mapControls}${searchResult?'':controls+(item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken',found.has(kentonId(item))):'')}
    <details ${item.screenshot?`data-guide-image="${id}"`:''}><summary class="item-disclosure">${item.screenshot?'Vindplek en screenshot':'Uitleg en bron'}</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
    ${item.areaEvidence?`<p><a href="${esc(item.areaEvidence)}" target="_blank" rel="noopener noreferrer">Bekijk het zoekgebied bij de bron</a></p>`:''}
    ${locationSourceLinks(item,'Open gids',{keepPrimary:searchResult||item.collection==='Stick Ups',includeExtra:searchResult})}
@@ -1504,17 +1534,63 @@
  const searchStatus=searchDialog.querySelector('#app-search-status');
  function renderSearch(){
   const query=searchInput.value.trim();
-  if(!query){searchResults.replaceChildren();searchStatus.textContent='';return;}
+  if(!query){activeSearchMap=null;searchResults.replaceChildren();searchStatus.textContent='';return;}
   const matches=core.searchRecords(searchRows,query);
   const items=matches.slice(0,40);
   searchStatus.textContent=matches.length>items.length?`${items.length} van ${matches.length} resultaten. Zoek specifieker voor de rest.`
    :matches.length?`${matches.length} ${matches.length===1?'resultaat':'resultaten'}`:'Geen resultaten voor dit hoofdstuk.';
-  searchResults.innerHTML=items.map(item=>guideCard(item,new Set(),false,true)).join('');
+  activeSearchMap=null;
+  searchResults.innerHTML=items.map(item=>{
+   const targets=searchMapTargets(item);
+   const mapControls=targets.length?`<div class="search-map-options">${targets.map(({region,key,label})=>{
+    const location=label===guideRegionNames[region]?label:`${label} · ${guideRegionNames[region]}`;
+    return `<button type="button" class="quiet search-map-button" data-search-map-region="${esc(region)}" data-search-map-key="${esc(key)}" aria-expanded="false">Toon op kaart · ${esc(location)}</button>`;
+   }).join('')}</div><div class="search-map-preview" hidden></div>`:'';
+   return guideCard(item,new Set(),false,true,mapControls);
+  }).join('');
   searchResults.scrollTop=0;
   const byId=new Map(items.map(item=>[item.id,item]));
   for(const details of searchResults.querySelectorAll('[data-guide-image]'))attachScreenshot(details,byId.get(details.dataset.guideImage));
  }
- let searchRows=[];
+ let searchRows=[],activeSearchMap=null;
+ searchResults.addEventListener('click',event=>{
+  const openGuide=event.target.closest('[data-search-map-open]');
+  if(openGuide&&activeSearchMap){
+   const {region,key}=activeSearchMap;
+   searchDialog.close();
+   guideArea=region;
+   guideTrail=guideTrailTo(region,key);
+   go('area-guide');
+   const map=guideResults.querySelector('.guide-map-stage')||guideResults;
+   map.scrollIntoView({block:'start',behavior:'instant'});
+   guideResults.querySelector('[data-guide-back]')?.focus({preventScroll:true});
+   return;
+  }
+  const button=event.target.closest('[data-search-map-region]');
+  if(!button)return;
+  const previous=activeSearchMap;
+  if(previous){
+   previous.button.setAttribute('aria-expanded','false');
+   previous.preview.hidden=true;
+   previous.preview.replaceChildren();
+   activeSearchMap=null;
+   if(previous.button===button)return;
+  }
+  const {searchMapRegion:region,searchMapKey:key}=button.dataset;
+  const area=areas.find(candidate=>candidate.id===region);
+  const trail=guideTrailTo(region,key);
+  const node=trail.at(-1);
+  const preview=button.closest('article').querySelector('.search-map-preview');
+  const map=guideLayerMap(area,node?[node]:[],()=>0,node,trail,guideBranches[region])
+   .replaceAll('guide-layer-grid','search-preview-grid');
+  const label=[area.name,...trail.map(entry=>entry.name)].filter((name,i,names)=>name!==names[i-1]).join(' › ');
+  preview.innerHTML=`<figure><div inert aria-hidden="true">${map}</div><figcaption>${esc(label)}</figcaption></figure>
+   <button type="button" class="quiet" data-search-map-open>Open in Gebiedsgids</button>`;
+  preview.hidden=false;
+  button.setAttribute('aria-expanded','true');
+  activeSearchMap={button,preview,region,key};
+ });
+
  searchInput.addEventListener('input',renderSearch);
  document.querySelector('#open-app-search').onclick=()=>{
   searchRows=core.visible([...records(),...activityRecords,...trusted.filter(item=>item.collection==='Uitdagingen')],model.chapter)
