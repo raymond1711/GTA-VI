@@ -31,7 +31,10 @@
 .corker-card summary{cursor:pointer}
 .corker-card img{max-width:100%;height:auto;border-radius:8px;margin-top:.75rem}
 
-.screenshot-zoom{display:block;max-width:100%;padding:0;background:none;border:0;cursor:zoom-in}
+.screenshot-preview{margin:.45rem 0}
+.screenshot-zoom{display:block;width:min(100%,14rem);padding:0;overflow:hidden;background:#191428;border:0;border-radius:8px;cursor:zoom-in}
+.screenshot-zoom img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.screenshot-credit,.screenshot-fallback{margin:.5rem 0 0;font-size:.85rem}
 .screenshot-viewer{max-width:94vw;max-height:94dvh;padding:.6rem;color:#fff;background:#21182c;border:1px solid #ff8eb6;border-radius:12px}
 .screenshot-viewer::backdrop{background:#090711dd}
 .screenshot-viewer form{display:flex;justify-content:flex-end;margin-bottom:.5rem}
