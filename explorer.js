@@ -44,7 +44,9 @@
    return location?{...situated,...location}:situated;
   }).map(item=>{
    const picture=window.EXPLORER_ITEM_PICTURES?.[item.id];
-   return picture&&!item.screenshot?{...item,...picture}:item;
+   const withPicture=picture&&!item.screenshot?{...item,...picture}:item;
+   const fix=window.EXPLORER_IMAGE_LINK_FIXES?.[withPicture.screenshot];
+   return fix?{...withPicture,...fix}:withPicture;
   });
  const trusted=catalog.filter(item=>!item.duplicateOf);
  const progressCatalog=[...catalog,...trusted.filter(item=>item.kentonSet).map(item=>({id:item.id+'-kenton'}))];
@@ -847,7 +849,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.75',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.77',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
