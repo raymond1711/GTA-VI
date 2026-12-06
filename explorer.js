@@ -296,7 +296,7 @@
  const themedOptions=groups.filter(([,names])=>names.length).map(([label,names])=>`<optgroup label="${esc(label)}">${names.map(name=>`<option value="${esc(name)}">${esc(collectibleLabels[name]||name)}</option>`).join("")}</optgroup>`).join("");
  collectibles.innerHTML=`<header class="page-heading page-heading--collect"><p class="eyebrow">VIND EN VERZAMEL</p><h1>Collecties</h1></header>${evidenceLegend}<div class="collect-controls">
  <label>Collectie <select id="collect-series"><optgroup label="Verzamelkaartjes">${collectionOptions(cardSeries)}</optgroup>${themedOptions}</select></label>
- <label class="result-filter"><input type="checkbox" id="collect-missing"><span>Alleen ontbrekende</span></label>
+ <label class="result-filter"><input type="checkbox" class="sr-only" id="collect-missing"><span class="result-filter-track" aria-hidden="true"></span><span>Alleen openstaand</span></label>
  </div>
  <div id="collect-map"></div><p id="collect-empty" class="no-items" hidden></p><p id="collect-status" aria-live="polite"></p><div id="collect-game-goal" hidden></div><p id="collect-coverage" class="scope-note" hidden></p><div id="collect-list" role="region" aria-label="Vindplekken"></div>`;
  function makeDownwardPicker(select){
@@ -577,7 +577,7 @@
  };
  activities.innerHTML=`<header class="page-heading page-heading--activities"><p class="eyebrow">KIES JE VOLGENDE ACTIVITEIT</p><h1>Activiteiten</h1></header>${evidenceLegend}<div class="collect-controls">
  <label>Activiteit <select id="activity-kind">${collectionOptions(activityNames)}</select></label>
-  <label class="result-filter"><input type="checkbox" id="activity-missing"><span id="activity-missing-label">Alleen ontbrekende</span></label>
+  <label class="result-filter"><input type="checkbox" class="sr-only" id="activity-missing"><span class="result-filter-track" aria-hidden="true"></span><span>Alleen openstaand</span></label>
  </div><div id="activity-map"></div><h2 id="activity-area-heading" class="map-result-heading" hidden></h2><p id="activity-empty" class="no-items" hidden></p><div id="activity-progress" class="activity-progress" aria-live="polite"></div>
  <p id="activity-note" class="scope-note" hidden></p>
  <div id="activity-list" role="region" aria-label="Activiteiten in dit gebied"></div>
@@ -705,7 +705,6 @@
   note.textContent=activityNotes[activityKind.value]||'';
   note.hidden=!note.textContent;
   updateActivityProgress(items);
-  activities.querySelector('#activity-missing-label').textContent=items.some(item=>item.medal)?'Zonder goud':'Alleen ontbrekende';
   activityList.replaceChildren();
   for(const item of matches){
    if(activityMissing.checked&&activityDone(item,found))continue;
@@ -844,12 +843,12 @@
  home.querySelector('[data-page=progress]').before(challengeButton);
  const areaGuide=document.createElement('section');
  areaGuide.id='area-guide-view';
- areaGuide.innerHTML=`<header class="page-heading page-heading--explore"><h1>Gebiedsgids</h1></header>${evidenceLegend}<div class="collect-controls"><label class="result-filter"><input type="checkbox" data-guide-filter checked><span>Alleen openstaand</span></label></div><div class="guide-region-map"></div><div class="guide-results"></div>`;
+ areaGuide.innerHTML=`<header class="page-heading page-heading--explore"><h1>Gebiedsgids</h1></header>${evidenceLegend}<div class="collect-controls"><label class="result-filter"><input type="checkbox" class="sr-only" data-guide-filter checked><span class="result-filter-track" aria-hidden="true"></span><span>Alleen openstaand</span></label></div><div class="guide-region-map"></div><div class="guide-results"></div>`;
  const guideMap=cloneAreaMap('guide');
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.77',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.78',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1546,28 +1545,54 @@
  const modalClose='<button type="button" class="modal-close" data-modal-close aria-label="Sluiten">×</button>';
  document.addEventListener('click',event=>event.target.closest('[data-modal-close]')?.closest('dialog')?.close());
  const searchDialog=document.querySelector('#app-search');
- const searchInput=searchDialog.querySelector('input');
+ const searchInput=searchDialog.querySelector('input[type="search"]');
+ const searchOpenOnly=searchDialog.querySelector('#search-open-only');
  const searchResults=searchDialog.querySelector('#app-search-results');
  const searchStatus=searchDialog.querySelector('#app-search-status');
- function renderSearch(){
+ function searchItemDone(item,found){
+  if(item.medal||meditationCharacters.has(item.id))return activityDone(item,found);
+  return guideCheckDone(item,item.id,found)&&(!item.kentonSet||found.has(kentonId(item)));
+ }
+ function renderSearch(keepView=false){
   const query=searchInput.value.trim();
   if(!query){activeSearchMap=null;searchResults.replaceChildren();searchStatus.textContent='';return;}
-  const matches=core.searchRecords(searchRows,query);
+  const found=new Set(checked());
+  const complete=new Set([...found,...automaticChallenges(found)]);
+  const ranked=core.searchRecords(searchRows,query);
+  const matches=searchOpenOnly.checked?ranked.filter(item=>!searchItemDone(item,complete)):ranked;
   const items=matches.slice(0,40);
   searchStatus.textContent=matches.length>items.length?`${items.length} van ${matches.length} resultaten. Zoek specifieker voor de rest.`
-   :matches.length?`${matches.length} ${matches.length===1?'resultaat':'resultaten'}`:'Geen resultaten voor dit hoofdstuk.';
-  activeSearchMap=null;
+   :matches.length?`${matches.length} ${matches.length===1?'resultaat':'resultaten'}`
+    :ranked.length?'Geen openstaande resultaten.':'Geen resultaten voor dit hoofdstuk.';
   searchItems=new Map(items.map(item=>[item.id,item]));
-  const found=new Set(checked());
-  searchResults.innerHTML=items.map(item=>{
+  const renderCard=item=>{
    const targets=searchMapTargets(item);
    const mapControls=targets.length?`<div class="search-map-options">${targets.map(({region,key,label})=>{
     const location=label===guideRegionNames[region]?label:`${label} · ${guideRegionNames[region]}`;
     return `<button type="button" class="quiet search-map-button" data-search-map-region="${esc(region)}" data-search-map-key="${esc(key)}" aria-expanded="false">Toon op kaart · ${esc(location)}</button>`;
    }).join('')}</div><div class="search-map-preview" hidden></div>`:'';
    return guideCard(item,found,false,true,mapControls);
-  }).join('');
-  searchResults.scrollTop=0;
+  };
+  if(keepView){
+   const scrollTop=searchResults.scrollTop;
+   const focused=document.activeElement;
+   for(const card of [...searchResults.children]){
+    if(!searchItems.has(card.dataset.searchItem))card.remove();
+   }
+   let next=searchResults.firstElementChild;
+   for(const item of items){
+    if(next?.dataset.searchItem===item.id)next=next.nextElementSibling;
+    else if(next)next.insertAdjacentHTML('beforebegin',renderCard(item));
+    else searchResults.insertAdjacentHTML('beforeend',renderCard(item));
+   }
+   if(activeSearchMap&&!searchResults.contains(activeSearchMap.button))activeSearchMap=null;
+   searchResults.scrollTop=scrollTop;
+   if(focused&&!focused.isConnected)searchOpenOnly.focus({preventScroll:true});
+  }else{
+   activeSearchMap=null;
+   searchResults.innerHTML=items.map(renderCard).join('');
+   searchResults.scrollTop=0;
+  }
   syncSearchChecks();
  }
  let searchRows=[],searchItems=new Map(),activeSearchMap=null;
@@ -1588,7 +1613,8 @@
  }
  searchResults.addEventListener('change',event=>{
   if(!saveGuideProgress(event.target))return;
-  syncSearchChecks();
+  if(searchOpenOnly.checked)renderSearch(true);
+  else syncSearchChecks();
   window.ExplorerApp.refresh();
  });
  searchResults.addEventListener('click',event=>{
@@ -1629,7 +1655,8 @@
   activeSearchMap={button,preview,region,key};
  });
 
- searchInput.addEventListener('input',renderSearch);
+ searchInput.addEventListener('input',()=>renderSearch());
+ searchOpenOnly.addEventListener('change',()=>renderSearch());
  document.querySelector('#open-app-search').onclick=()=>{
   searchRows=core.visible([...records(),...activityRecords,...trusted.filter(item=>item.collection==='Uitdagingen')],model.chapter)
    .filter(item=>!item.referenceOnly&&!item.meditationParent&&(!item.readingId||item.readingId===item.id))
