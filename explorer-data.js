@@ -107539,3 +107539,626 @@ window.EXPLORER_TROPHY_ART = {
     "xbox": "https://m.exophase.com/xbox/awards/s/8jgdb8d8.png?974c67ac7565cb109806ffde073633ea="
   }
 };
+
+// Broncontrole 3 t/m 6 december 2026. Bestaande checklist-ID’s blijven behouden.
+Object.assign(window.EXPLORER_COLLECTIBLE_UPDATE.patches, {
+  "guide-side-ch4-bad-driver": {
+    "id": "guide-side-ch4-bad-driver",
+    "title": "Bad Driver! (Find Felipe)",
+    "chapter": 4,
+    "category": "sidequests",
+    "area": "kalaga",
+    "sourceLocation": "Lummox County · Millport",
+    "detail": "Zoek Felipe in Millport en rond de optionele rit af. Spaar Felipe als je later zijn auto wilt ophalen via Collect Felipe’s Gift.",
+    "source": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+    "condition": "Doe dit vóór Power Play.",
+    "type": "verified",
+    "sourceName": "PowerPyx",
+    "availabilityBasis": "Hoofdstuk of voorwaarden uit de gekoppelde gids",
+    "checkedOn": "2026-11-23",
+    "availableUntilChapter": 4,
+    "extraSource": "https://gta6.house/library/activities/collect-felipes-gift",
+    "extraSourceLabel": "Ontgrendel de vervolgtaak"
+  },
+  "guide-mission-new-look": {
+    "id": "guide-mission-new-look",
+    "title": "New Look",
+    "detail": "Ga naar de kapper in Port Gellhorn, spreek de medewerker aan en kies een nieuw kapsel voor Lucia.",
+    "area": "port",
+    "category": "missions",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Na Girl’s Trip; spelen als Lucia. Rond deze taak af vóór Checking Out.",
+    "sourceLocation": "Kelly County > Port Gellhorn",
+    "availabilityBasis": "expliciet hoofdstuk en startvoorwaarde in individuele walkthrough; proloog bij hoofdstuk 1 getoond",
+    "checkedOn": "2026-11-22",
+    "storyOrder": 6,
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-mission-how-do-i-look": {
+    "id": "guide-mission-how-do-i-look",
+    "title": "How Do I Look?",
+    "detail": "Koop voor Lucia een nieuwe boven- en onderkant. Alleen een accessoire kopen rondt deze kledingtaak niet af.",
+    "area": "port",
+    "category": "missions",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Na Girl’s Trip; spelen als Lucia. Rond deze taak af vóór Checking Out.",
+    "sourceLocation": "Kelly County > Port Gellhorn",
+    "availabilityBasis": "expliciet hoofdstuk en startvoorwaarde in individuele walkthrough; proloog bij hoofdstuk 1 getoond",
+    "checkedOn": "2026-11-22",
+    "storyOrder": 7,
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-side-audit-pick-up-a-gun": {
+    "id": "guide-side-audit-pick-up-a-gun",
+    "title": "Pick Up a Gun",
+    "area": "port",
+    "chapter": 2,
+    "category": "sidequests",
+    "type": "verified",
+    "sourceName": "PowerPyx",
+    "sourceLocation": "Kelly County > Port Gellhorn > Gellhorn Outfitters (Ammu-Nation Gun Shop)",
+    "source": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+    "detail": "Ga naar Gellhorn Outfitters en voltooi het optionele wapendoel.",
+    "condition": "Als Lucia, na Girls’ Trip. Rond deze taak af vóór Checking Out.",
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-side-kingpin": {
+    "id": "guide-side-kingpin",
+    "title": "Hit Kingpin Bowling",
+    "detail": "Volg de optionele overvalopdracht bij Kingpin Bowling en verlaat het terrein met de buit. Het aparte locatievinkje registreert alle Key Valuables.",
+    "area": "port",
+    "category": "sidequests",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Wordt gemarkeerd na Coffee Break. Rond deze taak af vóór Checking Out.",
+    "availabilityBasis": "expliciet hoofdstuk in missie-/ontgrendelgids",
+    "checkedOn": "2026-11-22",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Kingpin Bowling",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://www.gtabase.com/gta-6/map/?feature=gang-operation#gang-operation-004",
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-side-hit-avery-pawn": {
+    "id": "guide-side-hit-avery-pawn",
+    "title": "Hit Avery Pawn",
+    "detail": "Beroof Avery Pawn en raak daarna de politie kwijt. Verkoop de gestolen goederen vervolgens bij een beschikbare heler.",
+    "area": "port",
+    "category": "sidequests",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Na Coffee Break; volg de optionele marker. Rond deze taak af vóór Checking Out.",
+    "sourceLocation": "Kelly County > Port Gellhorn",
+    "availabilityBasis": "hoofdstuk en startvoorwaarden gecontroleerd in individuele gids",
+    "checkedOn": "2026-11-22",
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-side-impounded-vehicle": {
+    "id": "guide-side-impounded-vehicle",
+    "title": "Impounded Vehicle",
+    "detail": "Haal Lucia’s persoonlijke voertuig terug uit de impound. Zoek de auto op het terrein en ontsnap ermee.",
+    "area": "port",
+    "category": "sidequests",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Na Coffee Break; volg de optionele taak voor Lucia’s voertuig. Rond deze taak af vóór Checking Out.",
+    "sourceLocation": "Kelly County > Port Gellhorn",
+    "availabilityBasis": "hoofdstuk en startvoorwaarden gecontroleerd in individuele gids",
+    "checkedOn": "2026-11-22",
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  },
+  "guide-mission-overnight-charges": {
+    "id": "guide-mission-overnight-charges",
+    "title": "Overnight Charges",
+    "detail": "Ga naar de receptie en spreek Linda over jullie motelverblijf. Bekijk daar ook de wandkaart voor je oriëntatie.",
+    "area": "port",
+    "category": "missions",
+    "chapter": 2,
+    "source": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+    "sourceName": "PowerPyx",
+    "type": "verified",
+    "condition": "Na What’s in the Bag?; ga naar de motelreceptie. Rond deze taak af vóór Behind on Payments.",
+    "availabilityBasis": "expliciet hoofdstuk in missie-/ontgrendelgids",
+    "checkedOn": "2026-11-22",
+    "storyOrder": 2,
+    "mapLabel": "See Linda, The Manager",
+    "extraArea": null,
+    "additionalAreas": [],
+    "sourceLocation": "Port Gellhorn · Starlet Motel",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "areaEvidence": "https://gtadb.net/gta-6-map/interactive/?marker=L304",
+    "extraSource": "https://gtahowto.com/gta6/gta-6-chapter-2-missable-side-missions-every-optional-job-and-when-it-expires",
+    "extraSourceLabel": "Tijdslimiet van de optionele taak"
+  }
+});
+const dailyLocationUpdates373 = {
+  "excel-7e91df4465a12c784d16": {
+    "title": "Albany DriveShaft Devanity “Christine”",
+    "approximateLocation": false,
+    "area": "ambrosia",
+    "mapLayers": [
+      "Ambrosia",
+      "Leonard County",
+      "Noord en aan het meer",
+      "North Leonard County"
+    ],
+    "sourceLocation": "North Leonard County · Erfbebouwing bij Butter Collins’s Farm",
+    "detail": "Zoek ongeveer 110 meter ten zuidwesten van de Free State of Henry Perculay, ten zuiden van de SCOOP-container. De rood-witte auto staat in de kleine garage tegenover de boerderij van Butter Collins, naast een graafmachine. Neem zo nodig een Slim Jim of Key Cloner mee.",
+    "extraSource": "https://gta6-japan.com/en/discoveries/christine-driveshaft-devanity-north-leonard-farmhouse/",
+    "extraSourceLabel": "Route en afbeeldingen van Christine",
+    "checkedOn": "2026-12-06",
+    "areaEvidence": "https://gtatown.com/map?m=albany-driveshaft-devanity"
+  },
+  "excel-00bfc13a7dc363b10c57": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City"
+    ],
+    "sourceLocation": "Ocean Beach · Hamlet · Tequesta · Waning Sands · Port Gellhorn",
+    "detail": "Na Gear Up te koop bij elektronicawinkels. Probeer Tech Point in Ocean Beach of Tequesta, Zeke’s Gadgets in Hamlet, Empowered Electronics in Waning Sands of Game Horde in Port Gellhorn. De bronkaart toont alle vijftien elektronicawinkels.",
+    "extraSource": "https://www.gtabase.com/gta-6/map/?feature=electronics",
+    "extraSourceLabel": "Kaart met elektronicawinkels",
+    "checkedOn": "2026-12-06",
+    "additionalAreas": [
+      "ambrosia",
+      "port"
+    ],
+    "extraArea": null,
+    "extraMapRoutes": [
+      [
+        "Vice City",
+        "Vice Beach",
+        "Strandwijken",
+        "Ocean Beach"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidwestelijke rand",
+        "Hamlet"
+      ],
+      [
+        "Vice City",
+        "Vice City vasteland",
+        "Zuidelijke wijken",
+        "Tequesta"
+      ],
+      [
+        "Ambrosia",
+        "Leonard County",
+        "Steden",
+        "Waning Sands"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    ],
+    "guideRoutesOnly": true
+  },
+  "excel-bebf1d27cf40b5ce69bc": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "sourceLocation": "Key Lento · Port Gellhorn · Vice City en andere winkelplaatsen",
+    "detail": "Kijk na Gear Up bij Chuck’s Tackle & Shot in Key Lento of bij Gellhorn Outfitters in Port Gellhorn. GTABase noemt ook winkels in Vice City en elders, waaronder Vice City Firearms, Stock 305, Suburban en Richardson Hunting Supplies. Kijk in de winkel onder Masks, Sports Masks of Neckwear.",
+    "extraSource": "https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies",
+    "extraSourceLabel": "Winkels en uitleg over maskers",
+    "checkedOn": "2026-12-06",
+    "additionalAreas": [
+      "port",
+      "city"
+    ],
+    "extraArea": null,
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ]
+    ],
+    "guideRoutesOnly": true
+  },
+  "excel-animal-e176cf8671720e8bc2cf": {
+    "approximateLocation": true,
+    "searchArea": null,
+    "areaEvidence": "https://www.gtabase.com/gta-6/animals/eastern-diamondback-rattlesnake",
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Gellhorn International Raceway · Millport · Grassrivers",
+    "detail": "Begin op het terrein rond Gellhorn International Raceway. Zoek ook bij Millport of in Grassrivers, onder meer in de buurt van bomen ten westen van LTF Airfield. Luister naar het geratel.",
+    "extraSource": "https://www.gtabase.com/gta-6/animals/eastern-diamondback-rattlesnake",
+    "extraSourceLabel": "Vindgebieden van de ratelslang",
+    "checkedOn": "2026-12-06",
+    "additionalAreas": [
+      "kalaga",
+      "grass"
+    ],
+    "extraArea": null,
+    "extraMapRoutes": [
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Mount Kalaga",
+        "Millport",
+        "Stad en bassin",
+        "Millport"
+      ]
+    ],
+    "guideRoutesOnly": true
+  },
+  "excel-animal-d3b4d2ebca9a6e2574e6": {
+    "approximateLocation": true,
+    "searchArea": null,
+    "areaEvidence": "https://gtadb.io/gta-6/animals/giant-oceanic-manta-ray",
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys"
+    ],
+    "sourceLocation": "Diep water bij Key Lento · Voor de oostkust van Lummox County",
+    "detail": "Zoektip: vertrek bij de noordoostelijke haven van Key Lento, bij Kenton’s Fence, en zwem zuidoostwaarts naar dieper water. Probeer ook de diepe zee voor East Lummox County. Dit zijn zoekgebieden zonder vaste ontmoetingsplek.",
+    "extraSource": "https://gta6guides.cc/guides/gta-6-aquatic-animals/",
+    "extraSourceLabel": "Zoekroute voor de reuzenmanta",
+    "checkedOn": "2026-12-06",
+    "additionalAreas": [
+      "kalaga"
+    ],
+    "extraArea": null,
+    "extraMapRoutes": [
+      [
+        "Leonida Keys",
+        "Oostelijke Keys",
+        "Key Lento",
+        "Key Lento"
+      ],
+      [
+        "Mount Kalaga",
+        "Oostelijk Lummox",
+        "Oostkust",
+        "East Lummox County"
+      ]
+    ],
+    "guideRoutesOnly": true
+  },
+  "excel-258ecda41e4d5e6df547": {
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Binnenlandse moerassen",
+      "Pelican Valley",
+      "Wetman Bay"
+    ],
+    "sourceLocation": "Wetman Bay · Fishing Shacks Illegal Op",
+    "detail": "Zoek de grote vissershut bij de steiger. Het unieke geweer ligt binnen op het aanrecht in de keuken.",
+    "extraSource": "https://tracker.gg/gta6/unique-weapon-variants",
+    "extraSourceLabel": "Bekijk de vindhint bij de bron",
+    "checkedOn": "2026-12-06"
+  },
+  "excel-536786038bc6630004b1": {
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "sourceLocation": "Balsero · Ondergrondse wapenkamer",
+    "detail": "Zoek het vloerluik in de stacaravan. Daal af naar de wapenkamer onder de trailer en zoek daar de Type 9.",
+    "extraSource": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en",
+    "extraSourceLabel": "Bekijk de vindhint bij de bron",
+    "checkedOn": "2026-12-06"
+  },
+  "excel-866fda5c6114f73b7f07": {
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Westelijke Keys",
+      "Uiteinde van de eilandketen",
+      "Riquezas Keys"
+    ],
+    "sourceLocation": "Riquezas Keys · Gezonken speedboot",
+    "detail": "Zoek in het water ten noorden van de Riquezas Keys en ten noordwesten van Mile Zero Air Station naar drijvende pakketten. Duik bij de pakketten naar de gezonken speedboot en kijk onder het wrak.",
+    "extraSource": "https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59",
+    "extraSourceLabel": "Bekijk de vindhint bij de bron",
+    "checkedOn": "2026-12-06"
+  }
+};
+for (const [id, update] of Object.entries(dailyLocationUpdates373)) {
+ window.EXPLORER_LOCATION_UPDATES[id] = {...window.EXPLORER_LOCATION_UPDATES[id], ...update};
+}
+window.EXPLORER_RELEASE_ADDITIONS.added.push(...[
+  {
+    "id": "guide-weapon-daily-patriarch-drx",
+    "title": "The Patriarch DRX",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox",
+      "Meren en stuwdam",
+      "Kalaga Reservoir"
+    ],
+    "sourceLocation": "Kalaga Reservoir · Zuidwestelijke oever",
+    "detail": "Zoek verspreide koffers aan de zuidwestelijke oever. Duik daar het water in en kijk naast de gezonken auto.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-twins-laird-350",
+    "title": "Twin’s Laird 350",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox",
+      "Meren en stuwdam",
+      "Kalaga Reservoir"
+    ],
+    "sourceLocation": "Bos ten oosten van Kalaga Reservoir",
+    "detail": "Zoek de kleine jachtstellage in het bos. Het geweer ligt op de grond onder de stellage.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-little-friend-w-10",
+    "title": "Little Friend W-10",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice Beach",
+      "Strandwijken",
+      "Ocean Beach"
+    ],
+    "sourceLocation": "Ocean Beach · Sunlite Motel · Kamer 3C",
+    "detail": "Zoek het Sunlite Motel aan Shore Drive. Ga naar kamer 3C, één verdieping omhoog. Het wapen hoort bij een scène rond die kamer. Probeer later terug te komen als de scène uitblijft. Het precieze tijdstip en de hoofdstukvoorwaarde zijn nog onzeker.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-cockroach-xtreme-556",
+    "title": "Cockroach Xtreme 556",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Tequesta"
+    ],
+    "sourceLocation": "Tequesta · Sunrise Motel",
+    "detail": "Ga naar de garage aan de binnenplaats van het Sunrise Motel. Zoek achter de stapel toiletpapier.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-redneck-w-22",
+    "title": "Redneck W-22",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Noordelijk Lummox",
+      "Bonanza en Moreau",
+      "Moreau"
+    ],
+    "sourceLocation": "Moreau · Noordoever van de rivier",
+    "detail": "Zoek de verlaten gele treinwagon aan de noordoever. Het geweer ligt achterin de wagon.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-kolt-and-associates-vatra",
+    "title": "Kolt & Associates Vatra",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · June Warehouse",
+    "detail": "Ga bij June Warehouse door de opening in het hek links van de poort. Zoek binnen naar de Vatra in een wapenkoffer.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-scrapper-vf5c",
+    "title": "Scrapper VF5C",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "port",
+    "mapLayers": [
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn",
+      "Port Gellhorn"
+    ],
+    "sourceLocation": "Port Gellhorn · La Cascara Motel",
+    "detail": "Doorzoek La Cascara Motel tijdens de Illegal Op. De Scrapper VF5C ligt in een wapenkoffer op het terrein.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-spangled-vatra",
+    "title": "Spangled Vatra",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "sourceLocation": "Balsero · Jackson Firearms",
+    "detail": "Koop deze variant bij Jackson Firearms. Volgens de gids kost hij GTA$ 2.520.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6-japan.com/en/discoveries/unique-weapon-locations/?lang=en"
+  },
+  {
+    "id": "guide-weapon-daily-black-eagle-import-m306-tmr",
+    "title": "Black Eagle Import M306 TMR",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "sourceLocation": "Balsero · Black Eagle Warehouse",
+    "detail": "Zoek in het Black Eagle-magazijn de smalle doorgang waar Lucia doorheen kan. Achter die doorgang ligt het geweer.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6.house/guides/gta-6-black-eagle-import-m306-tmr-rifle"
+  },
+  {
+    "id": "guide-weapon-daily-shack-attack-w-14",
+    "title": "Wortham Shack Attack W-14",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Noordelijke rand",
+      "Big Pine en North Mariana County"
+    ],
+    "sourceLocation": "North Mariana County · Richardson Hunting Supplies",
+    "detail": "Koop deze W-14 bij Richardson Hunting Supplies, bij Gator Shack aan de weg ten noordwesten van Big Pine. Controleer het assortiment als je Gear Up hebt afgerond.",
+    "checkedOn": "2026-12-06",
+    "source": "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14"
+  },
+  {
+    "id": "guide-side-daily-ring-the-bell",
+    "title": "Ring the Bell!",
+    "chapter": 1,
+    "category": "sidequests",
+    "optionalTask": true,
+    "type": "verified",
+    "condition": "Na Day Release en vóór je Brian ontmoet om Swamped te starten.",
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · The Rusty Anchor",
+    "detail": "Lees Cals bericht als Jason, ga iets drinken bij The Rusty Anchor en breng Cal daarna naar huis.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta.guide/gta-6/missions/ring-the-bell"
+  },
+  {
+    "id": "guide-side-daily-repair-jasons-house",
+    "title": "Repair Jason’s House",
+    "chapter": 1,
+    "category": "sidequests",
+    "optionalTask": true,
+    "type": "verified",
+    "condition": "Na Gone Fishing en vóór je Coming Home (Lucia’s Release) start.",
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Key Lento"
+    ],
+    "sourceLocation": "Key Lento · Jason’s House",
+    "detail": "Repareer de voortrap, het dak, de reling aan de achterkant en de slaapkamermuur. Verf daarna de gerepareerde muur.",
+    "checkedOn": "2026-12-06",
+    "source": "https://www.gtabase.com/gta-6/articles/how-to-repair-jasons-house-in-gta-6"
+  },
+  {
+    "id": "guide-side-daily-collect-felipes-gift",
+    "title": "Collect Felipe’s Gift",
+    "chapter": 4,
+    "category": "sidequests",
+    "optionalTask": true,
+    "type": "verified",
+    "condition": "Spaar Felipe tijdens Bad Driver! en wacht tot je zijn bericht krijgt.",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Millport",
+      "Stad en bassin",
+      "Millport"
+    ],
+    "sourceLocation": "Millport · Kapel bij Lost Heaven Cemetery",
+    "detail": "Haal de zwarte ’80 Declasse Impaler op bij de kapel naast de begraafplaats.",
+    "checkedOn": "2026-12-06",
+    "source": "https://gta6.house/library/activities/collect-felipes-gift"
+  }
+]);
