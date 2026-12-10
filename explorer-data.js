@@ -107220,9 +107220,14 @@ Object.assign(window.EXPLORER_LOCATION_UPDATES, {
     ],
     "guideRoutesOnly": true,
     "approximateLocation": true,
-    "sourceLocation": "Stockyard · Hamlet",
-    "detail": "Kijk naar geparkeerde exemplaren rond Stockyard en Hamlet. GamesDB meldt vooral daar mogelijke parkeerplekken. Scan de gewone Hermes ’50.",
-    "areaEvidence": "https://gamesdb.gg/gta-6/vehicles/50-albany-hermes",
+    "detail": "Ga naar het zuidelijke onverharde parkeerterrein van Boone Speedway in Hamlet. Zoek de gewone Hermes ’50 op de autotrailer naast de gele zeecontainer. De wagen kan wisselen. Ook rond Stockyard zijn parkeerspawns gemeld.",
+    "sourceLocation": "Hamlet · Boone Speedway",
+    "source": "https://www.gtabase.com/gta-6/vehicles/hermes-50",
+    "sourceName": "GTABase",
+    "extraSource": "https://gamesdb.gg/gta-6/vehicles/50-albany-hermes",
+    "extraSourceLabel": "Alternatieve parkeerspawns",
+    "areaEvidence": "https://www.gtabase.com/gta-6/vehicles/hermes-50",
+    "checkedOn": "2026-12-10",
     "screenshot": "https://www.gtabase.com/images/gta-6/vehicles/muscle/hermes-50.jpg",
     "imageSource": "https://www.gtabase.com/gta-6/vehicles/hermes-50",
     "screenshotCredit": "Rockstar Games via GTABase"
@@ -111253,3 +111258,60 @@ window.EXPLORER_IMAGE_LINK_FIXES = {
     "imageKind": "Spelkaart"
   }
 };
+
+window.EXPLORER_RELEASE_ADDITIONS.added.push(...[
+  {
+    "id": "guide-watch-crowex-ambassador-sprunk",
+    "title": "Crowex Ambassador ‘Sprunk’ – White Gold & Green",
+    "category": "collectibles",
+    "collection": "Luxe horloges",
+    "character": "Jason",
+    "chapter": 1,
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Oostelijk Lummox",
+      "Meren en stuwdam",
+      "Lake Tallaloko"
+    ],
+    "sourceLocation": "Tallaloko · westelijke oever van Lake Tallaloko",
+    "detail": "Volg de westelijke oeverweg naar de bruine hut, ongeveer 50 meter ten zuidwesten van Evergreen Cabin. Ga via de rechter balkondeur naar binnen, sla linksaf en neem de trap. Het horloge ligt in de slaapkamer op het nachtkastje tussen het bed en het raam.",
+    "source": "https://gta6-pocket.com/en/spot/crowex-ambassador-sprunk-platinum-1099405",
+    "sourceName": "GTA 6 Pocket",
+    "extraSource": "https://gta6legit.com/gta-6-accessories/",
+    "extraSourceLabel": "Tweede vindgids",
+    "screenshot": "https://media.mapgenie.io/storage/media/a328ce28-2af5-4897-8aa4-728671748dcf.png",
+    "imageSource": "https://gta6-pocket.com/en/spot/crowex-ambassador-sprunk-platinum-1099405",
+    "imageKind": "Vindplek",
+    "screenshotCredit": "MapGenie via GTA 6 Pocket",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "guide-style-hipster-mustache",
+    "title": "Hipster Mustache",
+    "category": "collectibles",
+    "collection": "Tijdschriftstijlen Jason en Lucia",
+    "character": "Jason",
+    "chapter": 1,
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Tequesta"
+    ],
+    "sourceLocation": "Tequesta · Eternity Apartments",
+    "detail": "Neem in Eternity Apartments de lift naar het terras. Zoek het magazine bij de zitplaatsen op het verhoogde houten platform en scan het met WAiNK. In sommige gidsen heet dit magazine Walrus Mustache.",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=Hipster%20Mustache",
+    "sourceName": "PowerPyx",
+    "extraSource": "https://map.informant.gg/places/styling-magazine-hipster-mustache",
+    "extraSourceLabel": "Kaart en naam in de gids",
+    "screenshot": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-22.jpg",
+    "imageSource": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/#:~:text=Hipster%20Mustache",
+    "imageKind": "Vindplek",
+    "screenshotCredit": "PowerPyx",
+    "checkedOn": "2026-12-10"
+  }
+]);
