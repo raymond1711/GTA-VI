@@ -90,12 +90,26 @@
  const activityReferences=info.filter(item=>item.pendingActivity&&item.referenceOnly);
  const records=()=>core.unique([...legacy,...activeDiscoveries,...model.custom]);
  const exploreTypes=types.filter(type=>!['collectibles','activities'].includes(type.id));
- const exploreRecords=()=>records().filter(item=>!['collectibles','activities'].includes(item.category)&&!item.collection&&!item.series);
+ const exploreRecords=()=>records().filter(item=>!['collectibles','activities'].includes(item.category)&&(!item.collection||item.collection==='Garages')&&!item.series);
  const storySort=(a,b)=>a.chapter-b.chapter||(a.storyOrder??1000)-(b.storyOrder??1000);
+ const automaticGarages=trusted.filter(item=>item.garageAutomatic);
+ const automaticGarageIds=new Set(automaticGarages.map(item=>item.id));
+ function garageProgress(item,found){
+  const done=item.garageRequires.filter(id=>found.has(id)).length;
+  return `${item.garageRequirementLabel} · ${done}/${item.garageRequires.length} afgevinkt`;
+ }
+ function garageSummary(item,found){
+  const slots=item.garageSlots===1?'1 parkeerplek':`${item.garageSlots} parkeerplekken`;
+  const price=item.garagePrice===undefined?'':` · $${item.garagePrice.toLocaleString('nl-NL')} ($${item.garageDiscount.toLocaleString('nl-NL')} met 20% korting)`;
+  return `<p class="scope-note">${slots}${price}</p>${item.garageRequires?`<p class="scope-note" data-garage-progress>${esc(garageProgress(item,found))}${item.garageAutomatic?' · Automatisch afgevinkt':''}</p>`:''}`;
+ }
  const checked=()=>{
   const ids=new Set([...state.checked,...model.checked,...Object.keys(model.medals||{})]);
   for(const [spot,characters] of meditationCharacters){
    if(characters.every(item=>ids.has(item.id)))ids.add(spot);
+  }
+  for(const item of automaticGarages){
+   if(item.garageRequires.length&&item.garageRequires.every(id=>ids.has(id)))ids.add(item.id);
   }
   return [...ids];
  };
@@ -281,7 +295,7 @@
     "Tijdschrifttatoeages",
     "Luxe horloges"
   ],
-  "Voertuigen": ["Standout-voertuigen", "Wyman’s Cars"],
+  "Voertuigen": ["Garages", "Standout-voertuigen", "Wyman’s Cars"],
   "Wapens en uitrusting": ["Unieke wapenvarianten", "Uitrusting"],
   "Persoonlijk": ["Eigen verzamelobjecten"],
 };
@@ -457,16 +471,17 @@
  function renderCollectibles(){
   const selection=collectibles.querySelector('#collect-series').value;
   const isFlamingo=selection===flamingoCollection;
+  const isGarage=selection==='Garages';
   const coverageLine=collectibles.querySelector('#collect-coverage');
   coverageLine.textContent=isFlamingo?release.coverage:coverage[selection]||'';
   coverageLine.hidden=!coverageLine.textContent;
-  const list=[...records(),...activeReferences].filter(item=>collectionOf(item)===selection&&(item.chapter!==lastChapter||model.chapter===lastChapter));
+  const list=[...records(),...activeReferences].filter(item=>collectionOf(item)===selection&&(isGarage||item.chapter!==lastChapter||model.chapter===lastChapter));
   const collectMap=collectibles.querySelector('#collect-map');
   if(collectibleArea&&!list.some(item=>collectibleInArea(item,collectibleArea)))collectibleArea=null;
   markEmptyRegions(collectMap,area=>list.some(item=>collectibleInArea(item,area)));
   collectMap.querySelector('.map-unassigned').hidden=!list.some(item=>collectibleInArea(item,'unknown'));
   const scope=filteredMap(collectibles,collectMap,collectibleArea,list,collectibleInArea,item=>readingChecked(item,new Set(checked()))&&(!item.kentonSet||checked().includes(kentonId(item))));
-  const matches=list.filter(item=>scope(item)&&(!item.readingId||item.readingId===item.id)&&collectibleArea&&collectibleInArea(item,collectibleArea));
+  const matches=list.filter(item=>scope(item)&&(!item.readingId||item.readingId===item.id)&&(collectibleArea?collectibleInArea(item,collectibleArea):isGarage));
   const found=new Set(checked());
   const collectibleDone=item=>readingChecked(item,found)&&(!item.kentonSet||found.has(kentonId(item)));
   showRemainingByArea(collectMap,core.unique(list).filter(item=>!item.readingId||item.readingId===item.id),collectibleInArea,collectibleDone);
@@ -475,7 +490,7 @@
   const areaName=areas.find(area=>area.id===collectibleArea)?.name||(collectibleArea==='unknown'?'Overige vindplekken':'Alle vindplekken');
   const actionable=list.filter(item=>!item.referenceOnly);
   const done=core.progress(actionable,found).done;
-  const areaStatus=areaName+' · '+core.progress(matches,found).done+'/'+matches.length+(isFlamingo?' afgevinkt':' gevonden');
+  const areaStatus=(isGarage&&!collectibleArea?'Alle garages':areaName)+' · '+core.progress(matches,found).done+'/'+matches.length+(isFlamingo||isGarage?' afgevinkt':' gevonden');
   const provisionalCount=isFlamingo?list.filter(item=>item.provisionalTip).length:0;
   collectibles.querySelector('#collect-status').textContent=isFlamingo
    ? `${areaStatus} · ${done}/${actionable.length} in de app · ${provisionalCount} voorlopige zoektips`
@@ -485,20 +500,20 @@
   const opened=new Set([...target.querySelectorAll('details[open]')].map(node=>node.dataset.card));
   target.replaceChildren();
   target.tabIndex=visible.length?0:-1;
-  collectibles.querySelector('#collect-status').hidden=!collectibleArea;
+  collectibles.querySelector('#collect-status').hidden=!collectibleArea&&!isGarage;
   coverageLine.hidden=!collectibleArea||!coverageLine.textContent;
   const goalPanel=collectibles.querySelector('#collect-game-goal');
   goalPanel.innerHTML=collectibleArea?collectibleGoal(selection,found):'';
   goalPanel.hidden=!goalPanel.innerHTML;
   const empty=collectibles.querySelector('#collect-empty');
   empty.hidden=visible.length>0;
-  if(!visible.length)empty.textContent=!collectibleArea?chooseAreaMessage
+  if(!visible.length)empty.textContent=!collectibleArea&&!isGarage?chooseAreaMessage
    :missing&&matches.length?'Alle opgenomen vindplekken afgevinkt.':'Geen vindplekken voor deze collectie in dit gebied.';
   for(const item of visible){
    const row=document.createElement('article');
    row.className='corker-card';
-   row.innerHTML=`<label class="task"><input ${item.referenceOnly?'hidden disabled':''} type="checkbox" data-collect-record="${esc(item.id)}" ${readingChecked(item,found)?'checked':''}><span><b>${esc(item.title)}</b>${sourceEvidence(item)}<small>${esc(item.sourceLocation)}${item.workbookStatus?' · '+esc(item.workbookStatus):''}${item.provisionalTip?' · Voorlopige zoektip':item.approximateLocation?' · Voorlopige vindplek':''}</small></span></label>
-   ${item.kentonSet?`<label class="task"><input type="checkbox" data-collect-record="${esc(kentonId(item))}" ${found.has(kentonId(item))?'checked':''}><span>Alle schatten opgedoken · Kenton-set ${item.kentonSet}</span></label>`:''}${picturePreview(item)}<details data-card="${esc(item.id)}"><summary class="item-disclosure">Vindplek</summary><p>${esc(item.detail)}</p>
+   row.innerHTML=`<label class="task"><input ${item.referenceOnly?'hidden disabled':item.garageAutomatic?'disabled':''} type="checkbox" data-collect-record="${esc(item.id)}" ${readingChecked(item,found)?'checked':''}><span><b>${esc(item.title)}</b>${sourceEvidence(item)}<small>${esc(item.sourceLocation)}${item.workbookStatus?' · '+esc(item.workbookStatus):''}${item.provisionalTip?' · Voorlopige zoektip':item.approximateLocation?' · Voorlopige vindplek':''}</small></span></label>
+   ${isGarage?garageSummary(item,found):''}${item.kentonSet?`<label class="task"><input type="checkbox" data-collect-record="${esc(kentonId(item))}" ${found.has(kentonId(item))?'checked':''}><span>Alle schatten opgedoken · Kenton-set ${item.kentonSet}</span></label>`:''}${picturePreview(item)}<details data-card="${esc(item.id)}"><summary class="item-disclosure">${isGarage?'Vrijspelen en vindplek':'Vindplek'}</summary><p ${item.detail?'':'hidden'}>${esc(item.detail)}</p>
    ${locationSourceLinks(item,isFlamingo&&/#(?:hidden-package|cocaine-flamingo)-/.test(item.source||'')?'Open kaartpin':'Bron')}</details>`;
    const details=row.querySelector('details');
    appendLocationEvidence(details,item);
@@ -531,6 +546,7 @@
   const input=event.target;
   if(input.matches('[data-collect-record]')){
    const id=input.dataset.collectRecord;
+   if(automaticGarageIds.has(id))return;
    const reading=trusted.find(item=>item.id===id&&item.readingId);
    const aliases=reading?[id,...readingLocations(reading).map(item=>item.id)]:[id];
    model.checked=input.checked?[...new Set([...model.checked,id])]:model.checked.filter(value=>!aliases.includes(value));
@@ -848,7 +864,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.80',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.81',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1344,6 +1360,7 @@
   if(event.target.matches('details[data-guide-group], details[data-guide-scope]'))syncGuideDisclosureButton();
  },true);
  function guideGroup(item){
+  if(item.collection==='Garages')return 'Garages';
   if(isAnimalStudy(item))return 'Dieren bestuderen';
   if(item.optionalTask||optionalMissionIds.has(item.id))return 'Optionele taken';
   if(item.pendingActivity)return 'Activiteiten';
@@ -1389,13 +1406,13 @@
  }
  function guideCard(item,found,regionalSearch=false,searchResult=false,mapControls=''){
   const id=esc(item.id);
-  const checkbox=(key,label)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${searchResult?`aria-label="Afgevinkt: ${esc(item.title)} · ${label}"`:''} ${guideCheckDone(item,key,found)?'checked':''}><span>${label}</span></label>`;
+  const checkbox=(key,label)=>`<label class="task"><input type="checkbox" data-guide-check="${esc(key)}" ${item.garageAutomatic?'disabled':''} ${searchResult?`aria-label="Afgevinkt: ${esc(item.title)} · ${label}"`:''} ${guideCheckDone(item,key,found)?'checked':''}><span>${label}</span></label>`;
   const characters=meditationCharacters.get(item.id);
   const controls=item.medal?`<fieldset class="medal-choice"><legend>Beste medaille</legend><div class="medal-options">${medalOptions.map(([value,label])=>`<label class="medal-option" data-rank="${value}"><input type="checkbox" data-guide-medal="${id}" value="${value}" ${model.medals?.[item.id]===value?'checked':''}><span class="medal-icon" aria-hidden="true"></span>${label}</label>`).join('')}</div></fieldset>`
    :characters?characters.map(character=>checkbox(character.id,esc(character.character))).join('')
-   :checkbox(item.id,'Afgevinkt');
+   :checkbox(item.id,item.collection==='Garages'?'Vrijgespeeld':'Afgevinkt');
   return `<article class="corker-card" ${searchResult?`data-search-item="${id}"`: ''}><strong>${esc(item.title)}</strong>${searchResult&&item.searchContext?`<small class="search-context">${esc(item.searchContext)}</small>`:''}<small>${esc(item.sourceLocation||'')}${regionalSearch?' · Zoekgebied geldt voor de regio':!searchResult&&item.collection?' · '+esc(item.collection):''}</small>
-   ${controls}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken'):''}${mapControls}
+   ${controls}${item.collection==='Garages'?garageSummary(item,found):''}${item.kentonSet?checkbox(kentonId(item),'Alle schatten opgedoken'):''}${mapControls}
    ${picturePreview(item)}<details><summary class="item-disclosure">Uitleg en bron</summary><p>${esc(item.detail||'')}</p>${item.condition?`<p>${esc(item.condition)}</p>`:''}
    ${item.areaEvidence?`<p><a href="${esc(item.areaEvidence)}" target="_blank" rel="noopener noreferrer">Bekijk het zoekgebied bij de bron</a></p>`:''}
    ${locationSourceLinks(item,'Open gids',{keepPrimary:searchResult||item.collection==='Stick Ups',includeExtra:searchResult})}
@@ -1492,6 +1509,7 @@
     return true;
    }
    const item=trusted.find(item=>item.id===guideCheck);
+   if(item?.garageAutomatic)return false;
    const aliases=item?[guideCheck,...readingLocations(item).map(row=>row.id),...(registrations.get(registrationKey(item))||[])]:[guideCheck];
    model.checked=input.checked?[...new Set([...model.checked,guideCheck])]:model.checked.filter(id=>!aliases.includes(id));
   }else return false;
@@ -1603,9 +1621,10 @@
    const item=searchItems.get(card.dataset.searchItem);
    for(const input of card.querySelectorAll('[data-guide-check]')){
     const key=input.dataset.guideCheck;
-    input.disabled=automatic.has(key);
-    input.checked=input.disabled||guideCheckDone(item,key,found);
+    input.disabled=automatic.has(key)||Boolean(item.garageAutomatic);
+    input.checked=automatic.has(key)||guideCheckDone(item,key,found);
    }
+   if(item.garageRequires)card.querySelector('[data-garage-progress]').textContent=garageProgress(item,found)+(item.garageAutomatic?' · Automatisch afgevinkt':'');
    for(const input of card.querySelectorAll('[data-guide-medal]')){
     input.checked=model.medals?.[item.id]===input.value;
    }
@@ -1684,7 +1703,7 @@
  function selectArea(id){if(!areas.some(a=>a.id===id))return;model.area=id;persist();renderExplore();}
  explore.addEventListener('click',e=>{const area=e.target.closest('[data-area]');if(area)selectArea(area.dataset.area)});
  explore.querySelectorAll('.map-region').forEach(p=>p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectArea(p.dataset.area)}}));
- function itemRow(item,showLocation=false){const row=document.createElement('div');row.className='explore-item';row.innerHTML=`<label class="task"><input type="checkbox" data-record="${esc(item.id)}" ${checked().includes(item.id)?'checked':''}><span>${item.locationType==='illegal-operation'?'<em class="robbery-tag">● Gele overvallocatie</em>':''}<b>${esc(item.title)}</b>${sourceEvidence(item)}${item.unlockUncertain?'<small class="unlock-uncertain"><span aria-hidden="true">!</span> Beschikbaarheid per hoofdstuk onzeker</small>':''}<small>${esc(item.detail)}${item.mapLabel?'<br><span class="unlock-condition">Op de kaart: '+esc(item.mapLabel)+'</span>':''}${item.condition?'<br><span class="unlock-condition">Voorwaarde: '+esc(item.condition)+'</span>':''}${item.availableUntilChapter?'<br><span class="expiry-condition">Alleen t/m hoofdstuk '+item.availableUntilChapter+'</span>':''}${!item.unlockUncertain&&item.availabilityBasis?.startsWith('afgeleid')?'<br><span class="unlock-condition">Indeling: '+esc(item.availabilityBasis)+'.</span>':''}</small></span></label><div class="item-meta">${item.locationType==='mission-loot'?'Missiegebonden buit · ':item.locationType==='safe'?'Losse kluis · ':item.locationType==='bank-job'||item.locationType==='bank-vault'?'Bankoverval · ':''}${item.type==='verified'?'Gidsbron: '+esc(item.sourceName||'bronlink'):'Persoonlijke opdracht'}${item.sourceNote?' · Bronnotitie: '+esc(item.sourceNote):''}${item.source?` · <a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Bron ↗</a>`:''}</div><button type="button" class="quiet" data-note="${esc(item.id)}">Opmerking</button><button type="button" class="quiet" data-photo="${esc(item.id)}">Foto toevoegen</button><textarea class="item-note" aria-label="Opmerking bij ${esc(item.title)}" maxlength="3000" hidden></textarea>`;const textarea=row.querySelector('textarea');textarea.value=model.notes[item.id]||'';textarea.oninput=()=>{model.notes[item.id]=textarea.value;persist()};row.querySelector('[data-note]').onclick=()=>{textarea.hidden=!textarea.hidden;if(!textarea.hidden)textarea.focus()};row.querySelector('[data-photo]').onclick=()=>{go('journal');const title=document.querySelector('#photo-title'),category=document.querySelector('#photo-category');title.value=item.title.slice(0,100);category.value=item.area||item.extraArea||model.area||'';document.querySelector('#photo-note').value=(model.notes[item.id]||'').slice(0,2000);window.leonidaPhotoContext=item.id;title.focus()};if(showLocation||item.locationType==='illegal-operation'){const location=document.createElement('p');location.className='mission-location';location.textContent=(item.unlockUncertain?'Hoofdstuk onbekend':item.id==='guide-mission-prologue'?'Proloog':(item.availabilityBasis?.startsWith('afgeleid')?'In app bij hoofdstuk ':'Vanaf hoofdstuk ')+item.chapter)+' · '+(item.sourceLocation||areas.find(a=>a.id===item.area)?.name||'Algemene opdracht')+(item.area||isLocationIndependent(item)?'':' · kaartgebied nog niet bevestigd');row.prepend(location)}
+ function itemRow(item,showLocation=false){const row=document.createElement('div');row.className='explore-item';row.innerHTML=`<label class="task"><input type="checkbox" data-record="${esc(item.id)}" ${item.garageAutomatic?'disabled':''} ${checked().includes(item.id)?'checked':''}><span>${item.locationType==='illegal-operation'?'<em class="robbery-tag">● Gele overvallocatie</em>':''}<b>${esc(item.title)}</b>${sourceEvidence(item)}${item.unlockUncertain?'<small class="unlock-uncertain"><span aria-hidden="true">!</span> Beschikbaarheid per hoofdstuk onzeker</small>':''}<small>${esc(item.detail)}${item.mapLabel?'<br><span class="unlock-condition">Op de kaart: '+esc(item.mapLabel)+'</span>':''}${item.condition?'<br><span class="unlock-condition">Voorwaarde: '+esc(item.condition)+'</span>':''}${item.availableUntilChapter?'<br><span class="expiry-condition">Alleen t/m hoofdstuk '+item.availableUntilChapter+'</span>':''}${!item.unlockUncertain&&item.availabilityBasis?.startsWith('afgeleid')?'<br><span class="unlock-condition">Indeling: '+esc(item.availabilityBasis)+'.</span>':''}</small></span></label><div class="item-meta">${item.locationType==='mission-loot'?'Missiegebonden buit · ':item.locationType==='safe'?'Losse kluis · ':item.locationType==='bank-job'||item.locationType==='bank-vault'?'Bankoverval · ':''}${item.type==='verified'?'Gidsbron: '+esc(item.sourceName||'bronlink'):'Persoonlijke opdracht'}${item.sourceNote?' · Bronnotitie: '+esc(item.sourceNote):''}${item.source?` · <a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">Bron ↗</a>`:''}</div><button type="button" class="quiet" data-note="${esc(item.id)}">Opmerking</button><button type="button" class="quiet" data-photo="${esc(item.id)}">Foto toevoegen</button><textarea class="item-note" aria-label="Opmerking bij ${esc(item.title)}" maxlength="3000" hidden></textarea>`;const textarea=row.querySelector('textarea');textarea.value=model.notes[item.id]||'';textarea.oninput=()=>{model.notes[item.id]=textarea.value;persist()};row.querySelector('[data-note]').onclick=()=>{textarea.hidden=!textarea.hidden;if(!textarea.hidden)textarea.focus()};row.querySelector('[data-photo]').onclick=()=>{go('journal');const title=document.querySelector('#photo-title'),category=document.querySelector('#photo-category');title.value=item.title.slice(0,100);category.value=item.area||item.extraArea||model.area||'';document.querySelector('#photo-note').value=(model.notes[item.id]||'').slice(0,2000);window.leonidaPhotoContext=item.id;title.focus()};if(showLocation||item.locationType==='illegal-operation'){const location=document.createElement('p');location.className='mission-location';location.textContent=(item.unlockUncertain?'Hoofdstuk onbekend':item.id==='guide-mission-prologue'?'Proloog':(item.availabilityBasis?.startsWith('afgeleid')?'In app bij hoofdstuk ':'Vanaf hoofdstuk ')+item.chapter)+' · '+(item.sourceLocation||areas.find(a=>a.id===item.area)?.name||'Algemene opdracht')+(item.area||isLocationIndependent(item)?'':' · kaartgebied nog niet bevestigd');row.prepend(location)}
   row.querySelector('.task').insertAdjacentHTML('afterend',picturePreview(item));
   return row;
  }
@@ -1724,11 +1743,10 @@
   if(!groups)list.innerHTML='<p class="no-items">Nog geen ontdekkingen vastgelegd voor dit gebied en hoofdstuk. Je kunt alvast een eigen vondst toevoegen.</p>';
   target.querySelector('#add-discovery').onclick=()=>openEditor(area.id);
  }
- function refreshExploreChecks(id,on){
-  for(const checkbox of explore.querySelectorAll('[data-record]')){
-   if(checkbox.dataset.record===id)checkbox.checked=on;
-  }
+ function refreshExploreChecks(){
   const all=exploreRecords(), selected=checked();
+  const done=new Set(selected);
+  for(const checkbox of explore.querySelectorAll('[data-record]'))checkbox.checked=done.has(checkbox.dataset.record);
   explore.querySelector('#chapter-stats').innerHTML=meter(core.chapter(all,model.chapter),'Hoofdstuk '+model.chapter)+
    '<small>Eenmalig aan dit hoofdstuk toegewezen, inclusief vastgelegde hoofdmissies.</small>';
   const areaMeter=explore.querySelector('.area-meter');
@@ -1747,6 +1765,7 @@
  explore.addEventListener('change',e=>{
   if(!e.target.matches('[data-record]'))return;
   const id=e.target.dataset.record,on=e.target.checked;
+  if(automaticGarageIds.has(id))return;
   if(ids.has(id)){
    state.checked=on?[...new Set([...state.checked,id])]:state.checked.filter(x=>x!==id);
    save();baseUpdate();
@@ -1754,7 +1773,7 @@
    model.checked=on?[...new Set([...model.checked,id])]:model.checked.filter(x=>x!==id);
    persist();
   }
-  refreshExploreChecks(id,on);
+  refreshExploreChecks();
  });
  const salesLabels={drugs:'Drugs',jewelry:'Juwelen',bills:'Gemarkeerde biljetten',vehicles:'Voertuigen'};
  const dollars=new Intl.NumberFormat('nl-NL',{style:'currency',currency:'USD',currencyDisplay:'narrowSymbol',maximumFractionDigits:0});
