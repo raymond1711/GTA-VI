@@ -13,7 +13,8 @@
   return item.source||item.extraSource?evidenceIcon(1):'';
  }
  const evidenceLegend=`<div class="evidence-legend" aria-label="Bronstatus"><span>${evidenceIcon(1)} Vermeld in bronnen</span><span>${evidenceIcon(2)} Bevestigd in het spel</span></div>`;
- const lastChapter=5;
+ const lastChapter=5, afterStory=lastChapter+1;
+ const chapterLabel=chapter=>chapter===afterStory?'Verhaal afgerond':'Hoofdstuk '+chapter;
  const {added,overrides,info,coverage}=window.EXPLORER_RELEASE_ADDITIONS;
  const release=window.EXPLORER_COLLECTIBLE_UPDATE;
  const countyRegion=item=>{
@@ -312,7 +313,7 @@
  <label>Collectie <select id="collect-series"><optgroup label="Verzamelkaartjes">${collectionOptions(cardSeries)}</optgroup>${themedOptions}</select></label>
  <label class="result-filter"><input type="checkbox" class="sr-only" id="collect-missing"><span class="result-filter-track" aria-hidden="true"></span><span>Alleen openstaand</span></label>
  </div>
- <div id="collect-map"></div><p id="collect-empty" class="no-items" hidden></p><p id="collect-status" aria-live="polite"></p><div id="collect-game-goal" hidden></div><p id="collect-coverage" class="scope-note" hidden></p><div id="collect-list" role="region" aria-label="Vindplekken"></div>`;
+ <p id="collect-later" class="scope-note" aria-live="polite" hidden></p><div id="collect-map"></div><p id="collect-empty" class="no-items" hidden></p><p id="collect-status" aria-live="polite"></p><div id="collect-game-goal" hidden></div><p id="collect-coverage" class="scope-note" hidden></p><div id="collect-list" role="region" aria-label="Vindplekken"></div>`;
  function makeDownwardPicker(select){
   const label=select.closest('label');
   const picker=document.createElement('details');
@@ -468,6 +469,25 @@
  const inArea=(item,area)=>item.area===area||item.extraArea===area||Boolean(item.additionalAreas?.includes(area));
  const hasNoRegion=item=>!item.area&&!item.extraArea&&!item.additionalAreas?.length;
  let collectibleArea=null;
+ const collectionItems=selection=>[...records(),...activeReferences].filter(item=>collectionOf(item)===selection);
+ const selectedCollectibles=selection=>core.visible(collectionItems(selection),model.chapter);
+ function futureContentNote(items,chapter){
+  const firstChapter=new Map();
+  for(const item of items){
+   if(item.referenceOnly||item.meditationParent)continue;
+   const key=item.readingId||item.id;
+   firstChapter.set(key,Math.min(firstChapter.get(key)??Infinity,item.chapter));
+  }
+  const future=[...firstChapter.values()].filter(start=>start>chapter);
+  const later=future.filter(start=>start<afterStory).length;
+  const postStory=future.filter(start=>start===afterStory).length;
+  const text=(count,when)=>count?`${count} ${count===1?'onderdeel komt':'onderdelen komen'} beschikbaar ${when}.`:'';
+  return [text(later,'in een later hoofdstuk'),text(postStory,'na het verhaal')].filter(Boolean).join(' ');
+ }
+ function showFutureContent(element,items){
+  element.textContent=futureContentNote(items,model.chapter);
+  element.hidden=!element.textContent;
+ }
  function renderCollectibles(){
   const selection=collectibles.querySelector('#collect-series').value;
   const isFlamingo=selection===flamingoCollection;
@@ -475,7 +495,8 @@
   const coverageLine=collectibles.querySelector('#collect-coverage');
   coverageLine.textContent=isFlamingo?release.coverage:coverage[selection]||'';
   coverageLine.hidden=!coverageLine.textContent;
-  const list=[...records(),...activeReferences].filter(item=>collectionOf(item)===selection&&(isGarage||item.chapter!==lastChapter||model.chapter===lastChapter));
+  const list=selectedCollectibles(selection);
+  showFutureContent(collectibles.querySelector('#collect-later'),collectionItems(selection));
   const collectMap=collectibles.querySelector('#collect-map');
   if(collectibleArea&&!list.some(item=>collectibleInArea(item,collectibleArea)))collectibleArea=null;
   markEmptyRegions(collectMap,area=>list.some(item=>collectibleInArea(item,area)));
@@ -594,7 +615,7 @@
  activities.innerHTML=`<header class="page-heading page-heading--activities"><p class="eyebrow">KIES JE VOLGENDE ACTIVITEIT</p><h1>Activiteiten</h1></header>${evidenceLegend}<div class="collect-controls">
  <label>Activiteit <select id="activity-kind">${collectionOptions(activityNames)}</select></label>
   <label class="result-filter"><input type="checkbox" class="sr-only" id="activity-missing"><span class="result-filter-track" aria-hidden="true"></span><span>Alleen openstaand</span></label>
- </div><div id="activity-map"></div><h2 id="activity-area-heading" class="map-result-heading" hidden></h2><p id="activity-empty" class="no-items" hidden></p><div id="activity-progress" class="activity-progress" aria-live="polite"></div>
+ </div><p id="activity-later" class="scope-note" aria-live="polite" hidden></p><div id="activity-map"></div><h2 id="activity-area-heading" class="map-result-heading" hidden></h2><p id="activity-empty" class="no-items" hidden></p><div id="activity-progress" class="activity-progress" aria-live="polite"></div>
  <p id="activity-note" class="scope-note" hidden></p>
  <div id="activity-list" role="region" aria-label="Activiteiten in dit gebied"></div>
  <details id="activity-references" class="corker-card" hidden><summary>Extra basketbalverwijzingen</summary><ul class="disclosure-list"></ul></details>`;
@@ -612,11 +633,12 @@
  function matchesActivityArea(item){
   return (activityArea==='unknown'?hasNoRegion(item):activityArea&&inArea(item,activityArea))&&activityScope(item);
  }
- const selectedActivities=()=>activityKind.value==='Optionele taken'
-  ? core.visible(optionalTasks.filter(item=>!item.referenceOnly&&item.collection!=='Meditaties'&&!item.meditationParent),model.chapter)
+ const currentActivityItems=()=>activityKind.value==='Optionele taken'
+  ? optionalTasks.filter(item=>!item.referenceOnly&&item.collection!=='Meditaties'&&!item.meditationParent)
   : activityKind.value==='Overige activiteiten'
-  ? [...activeDiscoveries,...model.custom].filter(item=>item.category==='activities')
-  : activityRecords.filter(item=>item.collection===activityKind.value);
+   ? [...activeDiscoveries,...model.custom].filter(item=>item.category==='activities')
+   : activityRecords.filter(item=>item.collection===activityKind.value);
+ const selectedActivities=()=>core.visible(currentActivityItems(),model.chapter);
  const stuntCollections=new Set(['Stuntsprongen','Onder bruggen door','Mesvluchten','BASE-sprongen']);
  const gameTargets=new Map([
   ['Meditaties',15],['Basketbalringen',90],['Gewone races',30],['Race-uitdagingen',10],
@@ -702,11 +724,13 @@
  }
  function renderActivities(){
   const items=selectedActivities();
-  const mapItems=activityKind.value==='Basketbalringen'?[...items,...activityReferences]:items;
+  showFutureContent(activities.querySelector('#activity-later'),currentActivityItems());
+  const visibleReferences=activityKind.value==='Basketbalringen'?core.visible(activityReferences,model.chapter):[];
+  const mapItems=[...items,...visibleReferences];
   if(activityArea&&!mapItems.some(item=>activityArea==='unknown'?hasNoRegion(item):inArea(item,activityArea)))activityArea=null;
   markEmptyRegions(activityMap,area=>mapItems.some(item=>inArea(item,area)));
   for(const control of activities.querySelectorAll('[data-area],[data-activity-area]'))control.setAttribute('aria-pressed',String((control.dataset.area||control.dataset.activityArea)===activityArea));
-  activityMap.querySelector('.map-unassigned').hidden=!items.some(hasNoRegion)&&!(activityKind.value==='Basketbalringen'&&activityReferences.some(hasNoRegion));
+  activityMap.querySelector('.map-unassigned').hidden=!mapItems.some(hasNoRegion);
   refreshActivityMapCounts=()=>{};
   activityChecked=new Set(checked());
   activityScope=filteredMap(activities,activityMap,activityArea,mapItems,inArea,item=>activityDone(item,activityChecked));
@@ -752,7 +776,7 @@
   }
   setActivityEmpty(matches);
   const references=activities.querySelector('#activity-references');
-  const links=activityKind.value==='Basketbalringen'?activityReferences.filter(matchesActivityArea):[];
+  const links=visibleReferences.filter(matchesActivityArea);
   references.hidden=!links.length;
   references.querySelector('ul').innerHTML=links.map(item=>`<li><a href="${esc(item.source)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></li>`).join('');
  }
@@ -864,7 +888,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.81',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.82',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1692,13 +1716,13 @@
  };
  const chapterDialog=document.createElement('dialog');chapterDialog.id='global-chapter-dialog';chapterDialog.setAttribute('aria-labelledby','global-chapter-title');document.body.append(chapterDialog);
  let pendingChapter=model.chapter;
- function syncChapterSlider(){chapterButton.textContent='Hoofdstuk '+model.chapter+' ▾';}
+ function syncChapterSlider(){chapterButton.textContent=chapterLabel(model.chapter)+' ▾';}
  function applyChapter(complete){if(complete)model.checked=[...new Set([...model.checked,...core.previousMissionIds(exploreRecords(),pendingChapter)])];model.chapter=pendingChapter;persist();syncChapterSlider();chapterDialog.close();window.ExplorerApp.refresh();}
- function openChapter(){if(chapterDialog.open)return;pendingChapter=model.chapter;chapterDialog.innerHTML=`${modalClose}<p class="eyebrow">VERHAALVOORTGANG</p><h2 id="global-chapter-title">Waar ben je in het verhaal?</h2><p>Kies je huidige hoofdstuk.</p><div class="global-chapter-options" role="group" aria-label="Hoofdstuk">${Array.from({length:lastChapter},(_,i)=>`<button type="button" class="quiet" data-chapter="${i+1}" aria-pressed="${i+1===pendingChapter}">${i+1}</button>`).join('')}</div><button type="button" class="primary" data-continue>Verder spelen</button>`;
+ function openChapter(){if(chapterDialog.open)return;pendingChapter=model.chapter;chapterDialog.innerHTML=`${modalClose}<p class="eyebrow">VERHAALVOORTGANG</p><h2 id="global-chapter-title">Waar ben je in het verhaal?</h2><p>Kies waar je bent gebleven.</p><div class="global-chapter-options" role="group" aria-label="Hoofdstuk of verhaal afgerond">${Array.from({length:lastChapter},(_,i)=>`<button type="button" class="quiet" data-chapter="${i+1}" aria-pressed="${i+1===pendingChapter}">${i+1}</button>`).join('')}<button type="button" class="quiet" data-chapter="${afterStory}" aria-pressed="${pendingChapter===afterStory}">Verhaal afgerond</button></div><button type="button" class="primary" data-continue>Verder spelen</button>`;
  chapterDialog.querySelectorAll('[data-chapter]').forEach(btn=>btn.onclick=()=>{pendingChapter=Number(btn.dataset.chapter);chapterDialog.querySelectorAll('[data-chapter]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.chapter)===pendingChapter)))});
- chapterDialog.querySelector('[data-continue]').onclick=()=>{if(pendingChapter<=model.chapter){applyChapter(false);return;}const count=core.previousMissionIds(exploreRecords(),pendingChapter).filter(id=>!checked().includes(id)).length;chapterDialog.innerHTML=`${modalClose}<h2 id="global-chapter-title">Verhaalvoortgang bijwerken?</h2><p>Hoofdstuk ${pendingChapter}: wil je alle hoofdmissies uit hoofdstuk 1 t/m ${pendingChapter-1} afvinken? (${count} nog open.)</p><p>Zijmissies, collectibles en activiteiten blijven ongewijzigd.</p><div class="global-chapter-actions"><button class="primary" data-yes>Ja, hoofdmissies afvinken</button><button class="quiet" data-no>Nee, alleen hoofdstuk wijzigen</button></div>`;chapterDialog.querySelector('[data-yes]').onclick=()=>applyChapter(true);chapterDialog.querySelector('[data-no]').onclick=()=>applyChapter(false);};chapterDialog.showModal();}
+ chapterDialog.querySelector('[data-continue]').onclick=()=>{if(pendingChapter<=model.chapter||pendingChapter===afterStory){applyChapter(false);return;}const count=core.previousMissionIds(exploreRecords(),pendingChapter).filter(id=>!checked().includes(id)).length;chapterDialog.innerHTML=`${modalClose}<h2 id="global-chapter-title">Verhaalvoortgang bijwerken?</h2><p>Hoofdstuk ${pendingChapter}: wil je alle hoofdmissies uit hoofdstuk 1 t/m ${pendingChapter-1} afvinken? (${count} nog open.)</p><p>Zijmissies, collectibles en activiteiten blijven ongewijzigd.</p><div class="global-chapter-actions"><button class="primary" data-yes>Ja, hoofdmissies afvinken</button><button class="quiet" data-no>Nee, alleen hoofdstuk wijzigen</button></div>`;chapterDialog.querySelector('[data-yes]').onclick=()=>applyChapter(true);chapterDialog.querySelector('[data-no]').onclick=()=>applyChapter(false);};chapterDialog.showModal();}
  chapterButton.onclick=openChapter;
- model.chapter=Math.min(model.chapter,lastChapter);syncChapterSlider();
+ model.chapter=Math.min(model.chapter,afterStory);syncChapterSlider();
  window.leonidaStartupReady.then(ready=>{if(ready)openChapter()});
  function selectArea(id){if(!areas.some(a=>a.id===id))return;model.area=id;persist();renderExplore();}
  explore.addEventListener('click',e=>{const area=e.target.closest('[data-area]');if(area)selectArea(area.dataset.area)});
@@ -1726,12 +1750,12 @@
  function renderMissionHub(all){
   const opened=new Set([...missionHub.querySelectorAll('details[open]')].map(d=>d.dataset.missionKind));missionHub.replaceChildren();renderStandardWeapons(opened);
   for(const [kind,title] of [['missions','Hoofdmissies in alle gebieden'],['sidequests','Zijmissies in alle gebieden'],['loot','Overvallen & lootlocaties in alle gebieden']]){
-   const visible=core.visible(core.category(all,kind),model.chapter).sort(storySort),details=document.createElement('details');details.className='explore-category mission-overview';details.dataset.missionKind=kind;details.open=opened.has(kind);details.innerHTML=`<summary><strong>${title}</strong><span class="mission-visible-count category-count">${visible.length} zichtbaar</span></summary><p class="mission-explanation">Alles tot en met hoofdstuk ${model.chapter}, los van je gebiedskeuze. Startvoorwaarden staan bij elk punt. ${kind==='missions'?'Inclusief kleinere verhaal- en wachttaken: het aantal kan afwijken van Story Recap. De proloog staat bij hoofdstuk 1.':kind==='loot'?'De gele locaties zijn Illegal Operations: vink een locatie af wanneer je de Key Valuables op de spelkaart hebt verzameld. De app bevat alle 39 standaardlocaties. Een rood uitroepteken betekent dat de beschikbaarheid per hoofdstuk onzeker is. Missiegebonden buit en losse kluizen zijn apart gemarkeerd. Stick Ups staan bij Activiteiten.':'Sommige uitnodigingen verschijnen pas na een bericht of wisseling van personage.'} Hoofdstuk-exclusieve verlopen punten blijven in je voortgang bewaard.</p><div class="explore-items"></div>`;
+   const visible=core.visible(core.category(all,kind),model.chapter).sort(storySort),details=document.createElement('details');details.className='explore-category mission-overview';details.dataset.missionKind=kind;details.open=opened.has(kind);details.innerHTML=`<summary><strong>${title}</strong><span class="mission-visible-count category-count">${visible.length} zichtbaar</span></summary><p class="mission-explanation">${model.chapter===afterStory?'Onderdelen die je na het verhaal nog kunt doen':'Alles tot en met hoofdstuk '+model.chapter}, los van je gebiedskeuze. Startvoorwaarden staan bij elk punt. ${kind==='missions'?'Inclusief kleinere verhaal- en wachttaken: het aantal kan afwijken van Story Recap. De proloog staat bij hoofdstuk 1.':kind==='loot'?'De gele locaties zijn Illegal Operations: vink een locatie af wanneer je de Key Valuables op de spelkaart hebt verzameld. De app bevat alle 39 standaardlocaties. Een rood uitroepteken betekent dat de beschikbaarheid per hoofdstuk onzeker is. Missiegebonden buit en losse kluizen zijn apart gemarkeerd. Stick Ups staan bij Activiteiten.':'Sommige uitnodigingen verschijnen pas na een bericht of wisseling van personage.'} Hoofdstuk-exclusieve verlopen punten blijven in je voortgang bewaard.</p><div class="explore-items"></div>`;
    const list=details.querySelector('.explore-items');if(!visible.length){const empty=document.createElement('p');empty.className='scope-note';empty.textContent='Nog geen onderdelen vastgelegd voor deze hoofdstukkeuze.';list.append(empty)}let lastChapter=null;for(const item of visible){if(lastChapter!==item.chapter){const heading=document.createElement('h3');heading.className='list-chapter-heading';heading.textContent=(item.availabilityBasis?.startsWith('afgeleid')?'In app bij hoofdstuk ':'Vanaf hoofdstuk ')+item.chapter;list.append(heading);lastChapter=item.chapter}list.append(itemRow(item,true));}missionHub.append(details);
   }
  }
  function renderExplore(){
-  const all=exploreRecords();renderMissionHub(all);explore.querySelector('#chapter-stats').innerHTML=meter(core.chapter(all,model.chapter),'Hoofdstuk '+model.chapter)+`<small>Eenmalig aan dit hoofdstuk toegewezen, inclusief vastgelegde hoofdmissies.</small>`;
+  const all=exploreRecords();renderMissionHub(all);explore.querySelector('#chapter-stats').innerHTML=meter(core.chapter(all,model.chapter),chapterLabel(model.chapter))+`<small>Eenmalig aan dit hoofdstuk toegewezen, inclusief vastgelegde hoofdmissies.</small>`;
   explore.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.area===model.area)));
   const target=explore.querySelector('#chosen-area'),area=areas.find(a=>a.id===model.area);if(!area){target.innerHTML=chooseAreaPrompt;return}target.style.setProperty('--area-color',area.color);
   const areaItems=all.filter(item=>inArea(item,area.id)),visible=core.visible(areaItems,model.chapter),p=core.progress(areaItems,checked());
@@ -1747,7 +1771,7 @@
   const all=exploreRecords(), selected=checked();
   const done=new Set(selected);
   for(const checkbox of explore.querySelectorAll('[data-record]'))checkbox.checked=done.has(checkbox.dataset.record);
-  explore.querySelector('#chapter-stats').innerHTML=meter(core.chapter(all,model.chapter),'Hoofdstuk '+model.chapter)+
+  explore.querySelector('#chapter-stats').innerHTML=meter(core.chapter(all,model.chapter),chapterLabel(model.chapter))+
    '<small>Eenmalig aan dit hoofdstuk toegewezen, inclusief vastgelegde hoofdmissies.</small>';
   const areaMeter=explore.querySelector('.area-meter');
   if(areaMeter){
@@ -2048,11 +2072,11 @@
   updateGameSummary();
  });
  overview.addEventListener('input',event=>{if(event.target.dataset.sale)event.target.setCustomValidity('')});
- function renderOverview(){const open=[...overview.querySelectorAll('.overview-disclosure')].map(section=>section.open);const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure" ${open[0]?'open':''}><summary>100% spelvoltooiing</summary><div class="game-completion disclosure-list" id="game-completion"></div></details><details class="progress-group overview-disclosure" ${open[1]?'open':''}><summary>App-voltooiing</summary><div class="disclosure-list"><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),'Hoofdstuk '+n)).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></div></details>`;renderGameCompletion();}
+ function renderOverview(){const open=[...overview.querySelectorAll('.overview-disclosure')].map(section=>section.open);const chapterRecords=exploreRecords(),all=[...records(),...activityRecords],p=core.progress(all,[...checked(),...automaticChallenges(checked())]);const chapters=[...new Set([model.chapter,...chapterRecords.filter(x=>x.chapter<=model.chapter).map(x=>x.chapter)])].sort((a,b)=>a-b);overview.innerHTML=`<header class="page-heading page-heading--progress"><p class="eyebrow">JOUW REIS IN CIJFERS</p><h1>Voortgang</h1></header><details class="progress-group overview-disclosure" ${open[0]?'open':''}><summary>100% spelvoltooiing</summary><div class="game-completion disclosure-list" id="game-completion"></div>${model.chapter===afterStory?'<p class="scope-note">Na de finale vind je de 100%-checklist en cheats in het voortgangsmenu van GTA VI. Had je vóór de finale $2.000.000 in Family Savings, controleer dan je BuckMe-berichten voor de gemelde rentebetaling van $200.000. <a href="https://thegameswiki.com/gta6/wiki/post-game-content" target="_blank" rel="noopener noreferrer">Bron</a></p>':''}</details><details class="progress-group overview-disclosure" ${open[1]?'open':''}><summary>App-voltooiing</summary><div class="disclosure-list"><div class="progress-hero"><strong class="big-percent">${label(p)}</strong><p>${p.done} van ${p.total} unieke onderdelen afgevinkt</p><div class="neutral-track"><div style="width:${p.percent??0}%"></div></div></div><p class="app-scope">Hier zie je hoeveel checklistonderdelen je in Leonida Explorer hebt afgevinkt, uitgesplitst per hoofdstuk, gebied en categorie.</p><div class="progress-columns"><section class="progress-group"><h2>Hoofdstukken</h2>${chapters.map(n=>meter(core.chapter(chapterRecords,n),chapterLabel(n))).join('')}<p class="scope-note">Alleen hoofdstukken tot en met jouw keuze worden getoond.</p></section><section class="progress-group"><h2>Gebieden</h2>${areas.map(a=>meter(core.area(all,a.id),a.name)).join('')}${meter(all.filter(x=>!x.area),'Algemeen / regio nog onbevestigd')}</section><section class="progress-group"><h2>Categorieën</h2>${types.map(t=>meter(core.category(all,t.id),t.name)).join('')}</section></div></div></details>`;renderGameCompletion();}
  function openEditor(area){const form=editor.querySelector('form');form.reset();form.elements.area.value=area||areas[0].id;form.elements.chapter.value=model.chapter;editor.querySelector('#entry-error').textContent='';editor.showModal();}
  editor.querySelector('#close-editor').onclick=()=>editor.close();editor.querySelector('form').onsubmit=e=>{e.preventDefault();const form=e.target,values=new FormData(form);const item={id:'custom-'+crypto.randomUUID(),title:String(values.get('title')).trim(),detail:String(values.get('detail')).trim(),area:String(values.get('area')),category:String(values.get('category')),chapter:Number(values.get('chapter')),source:String(values.get('source')).trim(),type:'personal'};try{const next=validModel({...model,custom:[...model.custom,item]});const previous=model;model=next;if(!persist()){model=previous;throw Error('Opslag is niet beschikbaar.')}editor.close();renderExplore();notify('Eigen ontdekking toegevoegd.')}catch(err){editor.querySelector('#entry-error').textContent=err.message}};
  const baseUpdate=update;update=function(){baseUpdate();if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()};
- function merge(incoming){const clean=validModel(incoming),items=new Map(model.custom.map(x=>[x.id,x]));for(const x of clean.custom)if(!items.has(x.id))items.set(x.id,x);model=validModel({...model,chapter:Math.min(lastChapter,Math.max(model.chapter,clean.chapter)),custom:[...items.values()],checked:[...new Set([...model.checked,...clean.checked])],notes:{...clean.notes,...model.notes},medals:core.mergeMedals(model.medals||{},clean.medals||{}),sales:{...model.sales,...clean.sales}});persist();syncChapterSlider();if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()}
+ function merge(incoming){const clean=validModel(incoming),items=new Map(model.custom.map(x=>[x.id,x]));for(const x of clean.custom)if(!items.has(x.id))items.set(x.id,x);model=validModel({...model,chapter:Math.min(afterStory,Math.max(model.chapter,clean.chapter)),custom:[...items.values()],checked:[...new Set([...model.checked,...clean.checked])],notes:{...clean.notes,...model.notes},medals:core.mergeMedals(model.medals||{},clean.medals||{}),sales:{...model.sales,...clean.sales}});persist();syncChapterSlider();if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()}
  window.ExplorerApp={exportData:()=>structuredClone(model),validate:validModel,merge,refresh:()=>{if(!nav.querySelector('[aria-current=page]'))moreButton.setAttribute('aria-current','page');if(page==='explore')renderExplore();if(page==='area-guide')renderAreaGuide();if(page==='collectibles')renderCollectibles();if(page==='activities')renderActivities();if(page==='challenges')renderChallenges();if(page==='trophies')renderTrophies();if(page==='progress')renderOverview()},reset:()=>{model=initial();persist();syncChapterSlider();window.leonidaPhotoContext=null;go('start')}};
  document.querySelectorAll('footer p').forEach(p=>{if(p.textContent.includes('VERSIE 1.1'))p.innerHTML='LEONIDA EXPLORER <span>· VERSIE 2.4 · BOUWVERSIE</span>'});
  // Stil omschakelen bij een volgende opening; niet tijdens het laatste afvinken.

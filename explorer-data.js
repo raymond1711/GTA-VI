@@ -111837,7 +111837,7 @@ window.EXPLORER_RELEASE_ADDITIONS.added.push(...[
   {
     "id": "guide-garage-mcclane",
     "title": "McClane Garage · Brian",
-    "chapter": 5,
+    "chapter": 6,
     "category": "collectibles",
     "collection": "Garages",
     "type": "verified",
@@ -111966,3 +111966,27 @@ window.EXPLORER_LOCATION_UPDATES["guide-home-garage"] = {
   "garageRequirementLabel": "Daily Driver",
   "garageAutomatic": true,
 };
+
+window.EXPLORER_RELEASE_ADDITIONS.added.push({
+  "id": "guide-weapon-brians-1922",
+  "title": "Brian’s 1922",
+  "chapter": 6,
+  "category": "collectibles",
+  "collection": "Unieke wapenvarianten",
+  "type": "verified",
+  "area": "city",
+  "mapLayers": [
+    "Vice City",
+    "Vice City vasteland",
+    "Zuidwestelijke rand",
+    "Hamlet"
+  ],
+  "sourceLocation": "Hamlet · McClane Ventilation",
+  "condition": "Aangetoonde route: weiger Méndez’ deal tijdens Protective Custody, speel het verhaal uit en open McClane Garage.",
+  "detail": "Neem bij Big Shots in oostelijk Hamlet de steeg links naar het achterste rolluik van McClane Ventilation. Ga achter in de garage door de blauwe dubbele deuren en kijk op het bureau in het kantoor.",
+  "source": "https://gta6-japan.com/en/discoveries/brians-1922-pistol-postgame-location/",
+  "sourceName": "GTA6 Japan",
+  "extraSource": "https://gtaafterdark.com/guides/garage-021/",
+  "extraSourceLabel": "Garage en vindroute",
+  "checkedOn": "2026-12-11"
+});
