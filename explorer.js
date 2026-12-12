@@ -665,13 +665,14 @@
  const isCountedStickUp=item=>item.locationType==='stick-up'||item.locationType==='stick-up-community';
  function stickUpProgress(items){
   const found=new Set(checked());
-  const done=core.progress(items.filter(isCountedStickUp),found).done;
+  const {done,total}=core.progress(items.filter(isCountedStickUp),found);
   const community=items.filter(item=>item.locationType==='stick-up-community'&&found.has(item.id)).length;
-  const total=91, goal=50;
+  const goal=50;
   return `<div class="progress-row">
-   <div class="meter-label"><span>Stick Ups · alle gebieden</span><strong>${progressCount(done,total)}</strong></div>
-   ${goalTrack("Stick Ups",done,total,goal)}
-   <small>Voor 100% in het spel: ${goal} van ${total} · ${items.length} locaties afvinkbaar in de app · ${community} vinkjes op communitylocaties.</small>
+   <div class="meter-label"><span>Stick Ups in dit hoofdstuk · alle gebieden</span><strong>${progressCount(done,total)}</strong></div>
+   ${goalTrack("Voortgang naar 50 Stick Ups",done,goal)}
+   <small>Speldoel voor 100%: ${goal} · ${community} vinkjes op communitylocaties. De kaartlijst groeit tijdens het verhaal. Het eindtotaal is onbevestigd.</small>
+   <small><a href="https://allthings.how/gta-6-stick-up-locations/" target="_blank" rel="noopener noreferrer">Kaartlijst en winkeltellers in GTA VI</a></small>
   </div>`;
  }
  function updateActivityProgress(items){
@@ -888,7 +889,7 @@
  areaGuide.querySelector('.guide-region-map').append(guideMap);
  // Load the optional atlas independently; never block the application.
  let atlasReady=false;
- const atlasURL=new URL('atlas.jpg?v=3.82',document.baseURI).href;
+ const atlasURL=new URL('atlas.jpg?v=3.83',document.baseURI).href;
  const atlasStatus=document.createElement('p');atlasStatus.className='scope-note';
  atlasStatus.textContent='Kaart laden…';areaGuide.querySelector('.guide-region-map').before(atlasStatus);
  const atlasToggle=document.createElement('button');atlasToggle.className='quiet';atlasToggle.textContent='Schematische kaart gebruiken';atlasToggle.hidden=true;atlasStatus.after(atlasToggle);
@@ -1739,7 +1740,7 @@
   details.className='explore-category mission-overview';
   details.dataset.missionKind='standard-weapons';
   details.open=opened.has('standard-weapons');
-  details.innerHTML='<summary><strong>Standaardwapens · Wapens &amp; uitrusting</strong></summary><div class="explore-items"></div>';
+  details.innerHTML='<summary><strong>Standaardwapens · Wapens &amp; uitrusting</strong></summary><p class="scope-note"><strong>Expanded-wapenwinkels</strong> · Big Shots (oostelijk Hamlet), Woodhatch (Capri), Phil’s Ammu-Nation (Southside), Black Eagle (Balsero), Iron &amp; Oak (Stockyard) en Prestige Firearms (noordelijk Ocean Beach). De voorraad groeit door wapens te kopen en bij sommige wapens door verhaalvoortgang. <a href="https://www.gta-companion.com/ammu-nation-locations/woodhatch" target="_blank" rel="noopener noreferrer">Winkelassortiment</a></p><div class="explore-items"></div>';
   const list=details.querySelector('.explore-items');
   for(const group of ['Vuurwapens','Slagwapens','Explosieven']){
    const heading=document.createElement('h3');heading.className='list-chapter-heading';heading.textContent=group;list.append(heading);

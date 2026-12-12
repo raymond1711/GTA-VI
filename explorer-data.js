@@ -111990,3 +111990,230 @@ window.EXPLORER_RELEASE_ADDITIONS.added.push({
   "extraSourceLabel": "Garage en vindroute",
   "checkedOn": "2026-12-11"
 });
+
+window.EXPLORER_RELEASE_ADDITIONS.added.push({
+  "id": "guide-weapon-hellspawn-comshot-12",
+  "title": "Goodwin Hellspawn Comshot 12",
+  "category": "collectibles",
+  "collection": "Unieke wapenvarianten",
+  "chapter": 2,
+  "type": "verified",
+  "area": "port",
+  "mapLayers": [
+    "Port Gellhorn",
+    "Kelly County",
+    "North Kelly County",
+    "Manifest Canyon"
+  ],
+  "sourceLocation": "North Kelly County · kamp bij Manifest Canyon",
+  "condition": "Vanaf hoofdstuk 2. Start Circles of Hell bij de rode, open garage in noordelijk Port Gellhorn. Probeer rond middernacht, binnen de overlap van de gemelde tijden.",
+  "detail": "Zoek het huis met Welcome to Hellhole op de gevel, één blok ten zuiden van de watertoren. Praat met de twee mannen in de garage, stem in en ga mee in de bus. Start bij het kampvuur de ontmoeting en versla Satan. Raap na afloop de shotgun naast de houten troon op voordat je het kamp verlaat.",
+  "source": "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/",
+  "sourceName": "VICE",
+  "extraSource": "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12",
+  "extraSourceLabel": "Wapen en kaartpositie",
+  "screenshot": "https://content.heistbook.com/sized/1080/media/wiki/weapons/hellspawn-comshot-12-spot.1f480ac98b65.webp",
+  "imageSource": "https://heistbook.com/wiki/weapons/hellspawn-comshot-12/",
+  "imageKind": "Vindplek",
+  "screenshotCredit": "Heistbook",
+  "checkedOn": "2026-12-12"
+});
+
+window.EXPLORER_RELEASE_ADDITIONS.added.push(...[
+  {
+    "id": "guide-weapon-marabunta-grande-kz-59",
+    "title": "Kozlov Marabunta Grande KZ-59",
+    "chapter": 2,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidwestelijke rand",
+      "Hamlet"
+    ],
+    "sourceLocation": "Hamlet · Nova Auto Junkyard",
+    "detail": "Ga in het spel naar Nova Auto Junkyard achter Sara’s Unisex Salon en Maximo Grill. Zoek de noordelijke metalen overkapping bij de grote blauwe container tegenover het gele kantoor. Het gouden geweer ligt in een open wapenkoffer op de werkbank.",
+    "source": "https://gta6-japan.com/en/guides/marabunta-grande-kz-59-nova-auto-junkyard/",
+    "sourceName": "GTA6 Japan",
+    "extraSource": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-kz-59",
+    "extraSourceLabel": "Model en kaartpositie",
+    "checkedOn": "2026-12-12"
+  },
+  {
+    "id": "guide-style-fairyland-forest-gnome",
+    "title": "Fairyland Forest Gnome",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Tijdschrifttatoeages",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Mount Kalaga National Park",
+      "Park en zuidwestelijke rand",
+      "South West Lummox County"
+    ],
+    "sourceLocation": "Fairy Lane · ten zuiden van Grayson",
+    "detail": "Volg het spoor bij Fairy Lane naar de verlaten camper. Klim op het dak en scan het tijdschrift naast de blauwe klapstoel en koelbox met WAiNK.",
+    "source": "https://gta6-pocket.com/en/spot/tattoo-fairyland-forest-gnome-1099466",
+    "sourceName": "GTA 6 Pocket",
+    "extraSource": "https://gta6-japan.com/en/discoveries/fairy-lane-gnome-village-grayson/",
+    "extraSourceLabel": "Tweede vindgids",
+    "screenshot": "https://media.gta6-pocket.com/spots/ee68ef12-706f-495d-9398-22e012580853.webp",
+    "imageSource": "https://gta6-pocket.com/en/spot/tattoo-fairyland-forest-gnome-1099466",
+    "imageKind": "Vindplek",
+    "screenshotCredit": "GTA 6 Pocket",
+    "checkedOn": "2026-12-12"
+  },
+  {
+    "id": "guide-vehicle-montagne-xl-rawwrr",
+    "title": "Vapid Montagne XL · RAWWRR (Jurassic Park)",
+    "chapter": 2,
+    "category": "collectibles",
+    "collection": "Standout-voertuigen",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Millport",
+      "Stad en bassin",
+      "Millport"
+    ],
+    "sourceLocation": "Millport · huizen naast de snelweg",
+    "detail": "Volg aan de oostkant van Millport het onverharde weggetje langs de huizen naast de snelweg. Zoek de gelijkvloerse woning met veranda, kinderbadje en kas. De geel-groene Montagne XL met rood dak en kenteken RAWWRR staat op het gazon.",
+    "condition": "Registreer de auto bij Moses vanaf hoofdstuk 2. Een afzonderlijke spelregistratie voor deze uitvoering is nog onbevestigd.",
+    "source": "https://gtafieldguide.com/discoveries/jurassic-park-explorer-rawwrr-millport/",
+    "sourceName": "GTA VI Field Guide",
+    "checkedOn": "2026-12-12"
+  },
+  {
+    "id": "guide-encounter-caden-o",
+    "title": "Caden O redden",
+    "chapter": 1,
+    "category": "activities",
+    "collection": "Overige activiteiten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Bayside"
+    ],
+    "sourceLocation": "Bayside · bovenste rijbaan van het Catalan Boulevard-viaduct",
+    "detail": "Zoek op het viaduct net voorbij Palaestra Tower een man in een felroze broek bij de vangrail. Maak eerst de gevraagde foto. Kies daarna Help en houd Pull ingedrukt. De ontmoeting verschijnt willekeurig.",
+    "condition": "Vroegste hoofdstuk en afzonderlijke registratie in Progress zijn onbevestigd.",
+    "workbookStatus": "Willekeurige ontmoeting · spelregistratie onbevestigd",
+    "unlockUncertain": true,
+    "source": "https://gtaafterdark.com/guides/random-event-249/",
+    "sourceName": "GTA After Dark",
+    "extraSource": "https://gta6-japan.com/en/discoveries/caden-o-overpass-photo-rescue/?lang=en",
+    "extraSourceLabel": "Tweede vindgids",
+    "checkedOn": "2026-12-12"
+  }
+]);
+
+for (const [id, update] of Object.entries({
+  "bret-target-deck-15": {
+    "area": "port",
+    "mapLayers": ["Port Gellhorn", "Kelly County", "South Kelly County", "Emerald Springs"],
+    "sourceLocation": "Emerald Springs · Howe Dairy",
+    "detail": "Zoek bij de kleine vijvers rond Howe Dairy, ten noorden van Emerald Springs.",
+    "condition": "Speel solo als Jason. Rond de vorige opdracht af, wacht op Brets sms en zoek bij droog weer.",
+    "extraSource": "https://gtadojo.com/guides/snapmatic-animal-locations",
+    "extraSourceLabel": "Gids met vindplek",
+    "checkedOn": "2026-12-12"
+  },
+  "excel-d33773c7eadf2069e9d4": {
+    "area": "port",
+    "mapLayers": ["Port Gellhorn", "Kelly County", "South Kelly County", "Emerald Springs"],
+    "detail": "Controleer bij droog weer de kleine vijvers rond Howe Dairy, ten noorden van Emerald Springs, nadat Bret zijn aanwijzing heeft gestuurd.",
+    "extraSource": "https://gtadojo.com/guides/snapmatic-animal-locations",
+    "extraSourceLabel": "Gids met vindplek",
+    "checkedOn": "2026-12-12"
+  },
+  "excel-b36c6914bede5703a9ce": {
+    "area": "grass",
+    "mapLayers": ["Grassrivers", "Binnenlandse moerassen", "Pelican Valley"],
+    "detail": "Ga met een boot naar het kleine eiland tussen Wetman Bay en Cottonmouth Lake. Zoek bij droog weer nadat Bret zijn aanwijzing heeft gestuurd.",
+    "extraSource": "https://vicecityreload.com/en/missions/hunting-guide/",
+    "extraSourceLabel": "Gids met vindplek",
+    "checkedOn": "2026-12-12"
+  },
+  "excel-c02e11c5e8bf56a68509": {
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga"
+    ],
+    "extraMapRoutes": [
+      [
+        "Mount Kalaga",
+        "Millport",
+        "Stad en bassin",
+        "Millport"
+      ],
+      [
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn",
+        "Port Gellhorn"
+      ],
+      [
+        "Grassrivers",
+        "Zuidwestkust",
+        "Watson Bay",
+        "Watson Bay"
+      ],
+      [
+        "Ambrosia",
+        "Stad en omgeving",
+        "Ambrosia-stad",
+        "Ambrosia"
+      ]
+    ],
+    "guideRoutesOnly": true,
+    "additionalAreas": [
+      "port",
+      "grass",
+      "ambrosia"
+    ],
+    "sourceLocation": "Millport · overige zoekgebieden: Port Gellhorn, Watson Bay en Ambrosia",
+    "detail": "Zoek naar een gewone Vapid Montagne XL in het verkeer of op parkeerplaatsen. In Millport staat ook de opvallende RAWWRR-uitvoering op een gazon langs de snelweg. Controleer in Progress → Vehicles of je scan het basismodel toevoegt.",
+    "extraSource": "https://gtafieldguide.com/discoveries/jurassic-park-explorer-rawwrr-millport/",
+    "extraSourceLabel": "Vindplek RAWWRR-uitvoering",
+    "areaEvidence": "https://gtafieldguide.com/discoveries/jurassic-park-explorer-rawwrr-millport/",
+    "checkedOn": "2026-12-12"
+  },
+  "excel-0ea6ae1722d9c41fd4eb": {
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Noordelijk Lummox",
+      "Bonanza en Moreau",
+      "Moreau"
+    ],
+    "sourceLocation": "Moreau · kust ten noordoosten van Grayson",
+    "detail": "Begin bij de afgelegen zendmast in Manifest Canyon. Kom na een paar speldagen terug als de deur nog dicht is en lees code 6156 op het computerscherm. Rijd naar Nancy’s kustgarage ten noordoosten van Grayson, bij Moreau. Voer 6156 in en haal de witte Canis Crawler op.",
+    "source": "https://maps.gta6.rarethief.com/m/ce1u5a/nancys-crawler-nancys-garage",
+    "sourceName": "Rare Thief",
+    "extraSource": "https://map.informant.gg/places/canis-nancys-crawler",
+    "extraSourceLabel": "Tweede vindgids",
+    "checkedOn": "2026-12-12"
+  },
+  "guide-standard-weapon-38": {
+    "detail": "Benader de gemelde oppakplek op Key Lento via het water en kijk naast de gele buitkist. De twee Hunting-winkels die de Wortham W-22 verkopen zijn Guns Aplenty! in Watson Bay en Rusty Willis Jr. Hunting Supplies bij Dawson Dam.",
+    "extraSource": "https://thegameswiki.com/gta6/wiki/wortham-w-22",
+    "extraSourceLabel": "Verkooppunten",
+    "checkedOn": "2026-12-12"
+  },
+  "guide-standard-weapon-45": {
+    "detail": "Rond Brets negende jachtopdracht af. Bekijk daarna het actuele winkelassortiment bij een Ammu-Nation met Expanded- of Hunting-voorraad.",
+    "condition": "Vrijspeelvoorwaarde voor verkoop: Brets negende jachtopdracht.",
+    "checkedOn": "2026-12-12"
+  }
+})) {
+ window.EXPLORER_LOCATION_UPDATES[id] = {...window.EXPLORER_LOCATION_UPDATES[id], ...update};
+}
