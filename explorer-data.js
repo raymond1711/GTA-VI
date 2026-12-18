@@ -112217,3 +112217,224 @@ for (const [id, update] of Object.entries({
 })) {
  window.EXPLORER_LOCATION_UPDATES[id] = {...window.EXPLORER_LOCATION_UPDATES[id], ...update};
 }
+
+window.EXPLORER_RELEASE_ADDITIONS.added.push(...[
+  {
+    "id": "guide-vehicle-alpha-bison",
+    "title": "Bravado Alpha Bison",
+    "chapter": 2,
+    "category": "collectibles",
+    "collection": "Standout-voertuigen",
+    "type": "verified",
+    "area": "kalaga",
+    "mapLayers": [
+      "Mount Kalaga",
+      "Noordelijk Lummox",
+      "Bonanza en Moreau",
+      "Moreau"
+    ],
+    "sourceLocation": "Oost-Moreau · Leonida Highway Patrol aan US-628",
+    "detail": "Zoek bij de linker garagedeur van de Highway Patrol-post naar de zwarte Alpha Bison. De bronnen plaatsen hem in of vlak voor de garage. Controleer de modelnaam met WAiNK en kijk onder Progress → Vehicles → Standout → Law & Order.",
+    "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "De Slim Jim van Moses is vanaf hoofdstuk 2 beschikbaar als je de bestuurdersdeur wilt openen.",
+    "extraSource": "https://gta6-japan.com/en/guides/alpha-bison-moreau-highway-patrol/?lang=en",
+    "extraSourceLabel": "Vindroute en herkenning"
+  },
+  {
+    "id": "guide-vehicle-cold-case-l35p",
+    "title": "Lure Predator Cold Case L35P",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Standout-voertuigen",
+    "type": "verified",
+    "area": "grass",
+    "mapLayers": [
+      "Grassrivers",
+      "Zuidwestkust",
+      "Watson Bay",
+      "Watson Bay"
+    ],
+    "sourceLocation": "Watson Bay · moerassen ten zuiden van de baai",
+    "detail": "Vaar vanuit Watson Bay naar de smalle inhammen in de zuidelijke moerassen. Zoek de zwarte politieboot bij kaartcoördinaten −4718, −3940. Scan hem met WAiNK voor Law & Order.",
+    "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "De precieze startvoorwaarde voor de spawn is onbevestigd. De boot is niet als persoonlijk voertuig te registreren.",
+    "extraSource": "https://gtatown.com/locations/lure-predator-cold-case-l35p",
+    "extraSourceLabel": "Kaartpositie"
+  },
+  {
+    "id": "guide-vehicle-lacewing-maverick",
+    "title": "Buckingham Lacewing Maverick",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Standout-voertuigen",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Crosstown"
+    ],
+    "sourceLocation": "Crosstown · dak van het politiebureau",
+    "detail": "Ga naar het helikopterplatform op het dak van het politiebureau. De lift in het gebouw gaat naar verdieping 5. Scan de Lacewing op het dak met WAiNK voor Law & Order.",
+    "source": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "extraSource": "https://guslok.com/en/lacewing-maverick-location-gta-6/",
+    "extraSourceLabel": "Route naar het helikopterplatform"
+  },
+  {
+    "id": "guide-weapon-nitepower-az1200",
+    "title": "Nitepower AZ1200",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Noordelijke wijken",
+      "Balsero"
+    ],
+    "sourceLocation": "Balsero · Black Eagle Ammu-Nation",
+    "detail": "Koop deze variant bij Black Eagle Ammu-Nation in Balsero. Gidsprijs: $4.830.",
+    "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "Controleer het winkelassortiment zodra de winkel beschikbaar is. Het vroegste hoofdstuk voor deze variant is onbevestigd.",
+    "extraSource": "https://gtadojo.com/guides/all-legendary-weapons",
+    "extraSourceLabel": "Tweede bron en winkelprijs"
+  },
+  {
+    "id": "guide-weapon-neon-sunset-type-9",
+    "title": "Neon Sunset Type 9",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Centrum en west",
+      "Salton"
+    ],
+    "sourceLocation": "Salton · Vice City Firearms",
+    "detail": "Koop deze variant bij Vice City Firearms in Salton. Gidsprijs: $2.310.",
+    "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "Controleer het winkelassortiment zodra de winkel beschikbaar is. Het vroegste hoofdstuk voor deze variant is onbevestigd.",
+    "extraSource": "https://gtadojo.com/guides/all-legendary-weapons",
+    "extraSourceLabel": "Tweede bron en winkelprijs"
+  },
+  {
+    "id": "guide-weapon-moneymaker-w-10",
+    "title": "Moneymaker W-10",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Tequesta"
+    ],
+    "sourceLocation": "Tequesta · Tequesta Guns & Ammo",
+    "detail": "Koop deze variant bij Tequesta Guns & Ammo in Tequesta. Gidsprijs: $1.730.",
+    "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "Controleer het winkelassortiment zodra de winkel beschikbaar is. Het vroegste hoofdstuk voor deze variant is onbevestigd.",
+    "extraSource": "https://gtadojo.com/guides/all-legendary-weapons",
+    "extraSourceLabel": "Tweede bron en winkelprijs"
+  },
+  {
+    "id": "guide-weapon-honky-tonk-mustang-357",
+    "title": "Honky Tonk Mustang .357",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Southside"
+    ],
+    "sourceLocation": "Southside · Phil’s Ammu-Nation",
+    "detail": "Koop deze variant bij Phil’s Ammu-Nation in Southside. Gidsprijs: $3.780.",
+    "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "Controleer het winkelassortiment zodra de winkel beschikbaar is. Het vroegste hoofdstuk voor deze variant is onbevestigd.",
+    "extraSource": "https://gtadojo.com/guides/all-legendary-weapons",
+    "extraSourceLabel": "Tweede bron en winkelprijs"
+  },
+  {
+    "id": "guide-weapon-star-spangled-556",
+    "title": "Star Spangled 556",
+    "chapter": 1,
+    "category": "collectibles",
+    "collection": "Unieke wapenvarianten",
+    "type": "verified",
+    "area": "city",
+    "mapLayers": [
+      "Vice City",
+      "Vice City vasteland",
+      "Zuidelijke wijken",
+      "Southside"
+    ],
+    "sourceLocation": "Southside · Phil’s Ammu-Nation",
+    "detail": "Koop deze variant bij Phil’s Ammu-Nation in Southside. Gidsprijs: $3.050.",
+    "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "sourceName": "PowerPyx",
+    "checkedOn": "2026-12-18",
+    "condition": "Controleer het winkelassortiment zodra de winkel beschikbaar is. Het vroegste hoofdstuk voor deze variant is onbevestigd.",
+    "extraSource": "https://www.gtabase.com/gta-6/weapons/star-spangled-556",
+    "extraSourceLabel": "Tweede bron en winkelprijs"
+  },
+  {
+    "id": "guide-jewelry-bancrofts-bracelet",
+    "title": "Bancroft’s Bracelet",
+    "chapter": 3,
+    "category": "collectibles",
+    "collection": "Sieraden",
+    "type": "verified",
+    "area": "keys",
+    "mapLayers": [
+      "Leonida Keys",
+      "Oostelijke Keys",
+      "Key Lento",
+      "Gambit Bay"
+    ],
+    "sourceLocation": "Gambit Bay · wrak van de Gabriella uit Maritime Disputes",
+    "detail": "Voltooi Maritime Disputes van Kenton in hoofdstuk 3. Keer met duikuitrusting terug naar de Gabriella. Gebruik het gele deel dat boven water uitsteekt als herkenningspunt. Duik naar de scheepsbrug en open de kluis in de achterkamer met code 0521.",
+    "source": "https://gta6-japan.com/en/discoveries/bancroft-bracelet-sunken-freighter-safe/",
+    "sourceName": "GTA6 Japan",
+    "checkedOn": "2026-12-18",
+    "condition": "De kluis kan alleen geld bevatten. De precieze voorwaarde voor de armband is onbevestigd. Een speler vond hem bij een volgende poging als Lucia.",
+    "provisionalTip": true,
+    "extraSource": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough",
+    "extraSourceLabel": "Missieroute naar Gambit Bay"
+  }
+]);
+
+for (const [id, update] of Object.entries({
+  "excel-5922b2cea8c71782de3a": {
+    "detail": "Zoek de gewone Vapid Dominator ASP in het verkeer of op parkeerplaatsen. Een speler zag een verhoogde offroad-uitvoering bij Pawn & Gun in Port Gellhorn tussen 08.00 en 10.00 uur in het spel. Of die daar vaker verschijnt of apart meetelt, is onbevestigd.",
+    "extraSource": "https://gta6-japan.com/en/discoveries/port-gellhorn-lifted-dominator-asp/",
+    "extraSourceLabel": "Voorlopige vindhint voor de offroad-uitvoering",
+    "checkedOn": "2026-12-18"
+  }
+})) {
+ window.EXPLORER_LOCATION_UPDATES[id] = {...window.EXPLORER_LOCATION_UPDATES[id], ...update};
+}
